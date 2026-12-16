@@ -1,0 +1,1 @@
+Sitemap: https://ifc-gender-data-hub.github.io/technical-notes/sitemap.xml
