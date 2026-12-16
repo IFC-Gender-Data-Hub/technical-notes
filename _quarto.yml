@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Gender Data Technical Notes"
+  description: "Methodological notes for the IFC Private Sector Gender and Inclusion Data Hub"
+  # These produce the "View source" and "Report an issue" links.
+  # If you name the repo something other than "technical-notes", change it here.
+  site-url: https://ifc-gender-data-hub.github.io/technical-notes/
+  repo-url: https://github.com/ifc-gender-data-hub/technical-notes
+  repo-actions: [source, issue]
+  search: true
+  page-footer: "Gender Data Team, World Bank Group / IFC"
+  sidebar:
+    style: floating
+    search: true
+    contents:
+      - text: "Home"
+        href: index.qmd
+      - section: "Notes"
+        contents:
+          - indicator-selection.qmd
+          - harmonization.qmd
+
+# Declaring both formats here is what gives every note a downloadable PDF
+# alongside the web page. The PDF link appears under "Other Formats".
+format:
+  html:
+    theme: cosmo
+    toc: true
+    number-sections: true
+    css: styles.css
+  pdf:
+    toc: true
+    number-sections: true
+    documentclass: scrartcl
+    papersize: letter
+    geometry: margin=1in
+
+bibliography: references.bib

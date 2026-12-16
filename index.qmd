@@ -1,0 +1,13 @@
+---
+title: "Gender Data Technical Notes"
+format: html
+---
+
+Methodological documentation for the IFC Private Sector Gender and Inclusion
+Data Hub. These notes record how indicators are selected, defined, and
+aggregated across country, region, income group, and world levels.
+
+## Notes
+
+- [Indicator Selection](indicator-selection.qmd)
+- [Harmonization and Aggregation](harmonization.qmd)

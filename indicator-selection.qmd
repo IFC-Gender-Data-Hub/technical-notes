@@ -1,0 +1,38 @@
+---
+title: "Indicator Selection"
+subtitle: "Technical note"
+author:
+  - name: "Gender Data Team, World Bank Group / IFC"
+date: last-modified
+abstract: |
+  One-paragraph summary of the criteria used to select indicators for the
+  Gender Data Hub, and the process for adding or retiring them.
+---
+
+## Introduction
+
+State the purpose of the note and the scope of the indicator set.
+
+## Framework for assessing indicators
+
+### Quantitative criteria
+
+Coverage, frequency, timeliness, and comparability thresholds an indicator
+must meet before it is published at a given level of aggregation.
+
+### Qualitative criteria
+
+Relevance to the private-sector gender agenda, interpretability, and
+source credibility.
+
+## Sources
+
+Describe the source universe (for example Revelio, Bloomberg, Enterprise
+Surveys) and what each covers.
+
+## Conclusion
+
+## References
+
+::: {#refs}
+:::
