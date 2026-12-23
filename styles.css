@@ -138,20 +138,32 @@ a:hover {
    5. ABSTRACT
    --------------------------------------------------------- */
 
-#abstract {
+/* Abstract heading */
+main.content h2#abstract {
   color: var(--hub-navy);
   font-size: 1.65rem;
-  font-weight: 700;
-  margin-top: 1rem;
+  font-weight: 650;
+  margin-top: 1.5rem;
   margin-bottom: 1rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--hub-border);
 }
 
-#abstract + p {
+/* Abstract paragraph */
+main.content .abstract-text,
+main.content .abstract-text p {
   color: var(--hub-text);
-  font-size: 1.04rem;
-  line-height: 1.8;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.75;
+  text-align: left;
+  margin-bottom: 1.1rem;
+}
+
+/* Prevent inherited heading formatting */
+main.content .abstract-text p {
+  font-style: normal;
+  text-transform: none;
 }
 
 
