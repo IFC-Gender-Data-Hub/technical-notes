@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Gender Data Technical Notes</title>
+<title>Gender Data Hub | Technical Notes – Gender Data Technical Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-294c318918178e6644cc5b7826cf49fd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-eda6d349c1577040fd99b649042f7ccb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -98,7 +98,7 @@ ul.task-list li input[type="checkbox"] {
   </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
@@ -144,26 +144,18 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#notes" id="toc-notes" class="nav-link active" data-scroll-target="#notes"><span class="header-section-number">1</span> Notes</a></li>
-  </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content column-page-right" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Gender Data Technical Notes</h1>
+<h1 class="title">Gender Data Hub | Technical Notes</h1>
 </div>
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page-right">
 
     
   
@@ -175,16 +167,166 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Methodological documentation for the IFC Private Sector Gender and Inclusion Data Hub. These notes record how indicators are selected, defined, and aggregated across country, region, income group, and world levels.</p>
-<section id="notes" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="notes"><span class="header-section-number">1</span> Notes</h2>
-<ul>
-<li><a href="./indicator-selection.html">Indicator Selection</a></li>
-<li><a href="./harmonization.html">Harmonization and Aggregation</a></li>
-</ul>
+<style>
+/* Main page */
+.page-layout-full .content {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.quarto-title {
+  display: none;
+}
+
+/* Header */
+.hub-header {
+  text-align: center;
+  padding: 35px 20px 25px;
+}
+
+.hub-logo {
+  max-width: 360px;
+  width: 90%;
+  height: auto;
+  margin-bottom: 25px;
+}
+
+.hub-title {
+  color: #183B68;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hub-subtitle {
+  color: #526477;
+  font-size: 1.08rem;
+  max-width: 780px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Section heading */
+.section-title {
+  color: #183B68;
+  font-size: 1.55rem;
+  font-weight: 650;
+  margin: 35px 0 20px;
+}
+
+/* Note cards */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.note-card {
+  background: #ffffff;
+  border: 1px solid #dce5ee;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.note-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.10);
+}
+
+.note-card h3 {
+  color: #183B68;
+  font-size: 1.25rem;
+  font-weight: 650;
+  margin-bottom: 15px;
+}
+
+.note-card p {
+  color: #526477;
+  line-height: 1.65;
+  font-size: 0.97rem;
+  margin-bottom: 22px;
+}
+
+.note-link {
+  display: inline-block;
+  background: #007DBA;
+  color: white !important;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.93rem;
+}
+
+.note-link:hover {
+  background: #005F91;
+  text-decoration: none;
+}
+
+/* Footer */
+.hub-footer {
+  text-align: center;
+  border-top: 1px solid #e2e8f0;
+  padding: 22px 10px;
+  color: #6b7785;
+  font-size: 0.88rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hub-title {
+    font-size: 1.7rem;
+  }
+
+  .hub-header {
+    padding-top: 20px;
+  }
+}
+</style>
+<div class="hub-header">
+<p><img src="images/gender-hub-logo.png" alt="Private Sector Gender and Inclusion Data Hub" class="hub-logo"></p>
+<div class="hub-title">
+<p>Gender Data Hub Technical Notes</p>
+</div>
+<div class="hub-subtitle">
+<p>Methodological documentation supporting the World Bank Group’s Private Sector Gender &amp; Inclusion Data Hub. These notes explain how indicators are selected, assessed, harmonized, and aggregated to support consistent and transparent data analysis.</p>
+</div>
+</div>
+<h2 class="section-title anchored">
+Methodological Notes
+</h2>
+<div class="notes-grid">
+<div class="note-card">
+<h3 class="anchored">
+Indicator Selection
+</h3>
+<p>
+Describes the framework for assessing and selecting indicators, including relevance, data quality, coverage, accessibility, and the approaches used to integrate different data sources into the Hub.
+</p>
+<p><a href="indicator-selection.html" class="note-link"> Read Technical Note → </a></p>
+</div>
+<div class="note-card">
+<h3 class="anchored">
+Harmonization and Aggregation
+</h3>
+<p>
+Explains the methodology for combining comparable firm-level gender indicators across data providers, including company matching, source-priority rules, aggregation, and cross-source comparability.
+</p>
+<p><a href="harmonization.html" class="note-link"> Read Technical Note → </a></p>
+</div>
+</div>
+<div class="hub-footer">
+<p>World Bank Group | Private Sector Gender &amp; Inclusion Data Hub</p>
+</div>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -671,7 +813,7 @@ ul.task-list li input[type="checkbox"] {
     </div>   
     <div class="nav-footer-center">
 <p>Gender Data Team, World Bank Group / IFC</p>
-<div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+<div class="toc-actions"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
       &nbsp;
     </div>
