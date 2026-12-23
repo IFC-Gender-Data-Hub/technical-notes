@@ -464,8 +464,6 @@ World Bank Group. 2024. *World Bank Group Gender Strategy 2024–2030: Accelerat
 
 **Table A1: Assessing Indicator Suitability for the Data Hub**
 
-::: 
-
 <div style="overflow-x: auto; width: 100%;">
 
 | Area | Qualitative Metrics | Quantitative Metrics |
@@ -478,6 +476,5 @@ World Bank Group. 2024. *World Bank Group Gender Strategy 2024–2030: Accelerat
 
 </div>
 
-:::
 
 
