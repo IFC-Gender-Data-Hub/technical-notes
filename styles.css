@@ -92,7 +92,7 @@ a:hover {
   margin-bottom: 1.5rem;
 }
 
-/* Author and date information */
+/* Author information */
 
 .quarto-title-meta {
   color: var(--hub-muted);
@@ -162,8 +162,6 @@ main.content .abstract-text p {
   margin-bottom: 1.1rem;
 }
 
-/* Prevent inherited heading formatting */
-
 main.content .abstract-text p {
   font-style: normal;
   text-transform: none;
@@ -174,7 +172,7 @@ main.content .abstract-text p {
    6. LEFT SIDEBAR AND TABLE OF CONTENTS
    --------------------------------------------------------- */
 
-/* Sidebar text */
+/* Website sidebar */
 
 .sidebar {
   font-size: 0.93rem;
@@ -194,22 +192,7 @@ main.content .abstract-text p {
   font-weight: 600;
 }
 
-/* Allow the website sidebar to scroll */
-
-#quarto-sidebar {
-  max-height: 100vh;
-  overflow-y: auto;
-  overflow-x: hidden;
-}
-
-/* Ensure sidebar contents are accessible */
-
-#quarto-sidebar .sidebar-menu-container {
-  max-height: none;
-  overflow: visible;
-}
-
-/* Allow long sidebar titles to wrap */
+/* Allow long sidebar headings to wrap */
 
 #quarto-sidebar .sidebar-item-text,
 #quarto-sidebar .sidebar-link {
@@ -222,8 +205,6 @@ main.content .abstract-text p {
 
 #TOC {
   font-size: 0.9rem;
-  max-height: none;
-  overflow: visible;
 }
 
 #TOC a {
@@ -239,28 +220,24 @@ main.content .abstract-text p {
   color: var(--hub-blue);
 }
 
-/* Document-level table of contents sidebar */
+/* Document-level TOC links */
 
-#quarto-margin-sidebar {
-  max-height: 100vh;
-  overflow-y: auto;
-  overflow-x: hidden;
+#quarto-margin-sidebar .nav-link {
+  white-space: normal;
+  overflow-wrap: break-word;
+  line-height: 1.5;
 }
 
-#quarto-margin-sidebar nav {
-  max-height: none;
-}
+/*
+   IMPORTANT:
+   Quarto manages sidebar positioning, height,
+   overflow, and scrolling automatically.
 
-#quarto-margin-sidebar #TOC {
-  max-height: none;
-  overflow: visible;
-}
-
-/* Smooth scrolling */
-
-html {
-  scroll-behavior: smooth;
-}
+   Do not override these properties on:
+   #quarto-sidebar
+   #quarto-margin-sidebar
+   #TOC
+*/
 
 
 /* ---------------------------------------------------------
@@ -321,10 +298,125 @@ html {
 
 
 /* ---------------------------------------------------------
-   9. MOBILE RESPONSIVENESS
+   9. TABLES
+   --------------------------------------------------------- */
+
+table {
+  width: 100%;
+  font-size: 0.9rem;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+thead {
+  background-color: var(--hub-table-header);
+}
+
+th {
+  color: var(--hub-navy);
+  font-weight: 650;
+}
+
+td, th {
+  padding: 10px 12px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--hub-border);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--hub-light);
+}
+
+/* Table captions */
+
+table caption {
+  caption-side: top;
+  color: var(--hub-navy);
+  font-weight: 650;
+  font-size: 1rem;
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+/* Responsive tables */
+
+.table-responsive {
+  overflow-x: auto;
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+
+/* ---------------------------------------------------------
+   10. FIGURES
+   --------------------------------------------------------- */
+
+.quarto-figure {
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.quarto-figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  color: var(--hub-muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin-top: 0.75rem;
+}
+
+
+/* ---------------------------------------------------------
+   11. REFERENCES
+   --------------------------------------------------------- */
+
+.references-list p {
+  padding-left: 2em;
+  text-indent: -2em;
+  margin-bottom: 1rem;
+  line-height: 1.65;
+}
+
+.references-list a {
+  color: var(--hub-blue);
+  overflow-wrap: anywhere;
+}
+
+.references-list a:hover {
+  color: var(--hub-blue-dark);
+  text-decoration: underline;
+}
+
+
+/* ---------------------------------------------------------
+   12. FOOTER
+   --------------------------------------------------------- */
+
+.nav-footer {
+  border-top: 1px solid var(--hub-border);
+  padding: 22px 0;
+  color: var(--hub-muted);
+  font-size: 0.9rem;
+}
+
+.nav-footer-center {
+  text-align: center;
+  color: var(--hub-muted);
+}
+
+
+/* ---------------------------------------------------------
+   13. MOBILE RESPONSIVENESS
    --------------------------------------------------------- */
 
 @media (max-width: 768px) {
+
+  body {
+    font-size: 0.95rem;
+  }
 
   .quarto-title h1.title {
     font-size: 1.8rem;
@@ -332,6 +424,14 @@ html {
 
   .quarto-title .subtitle {
     font-size: 1.1rem;
+  }
+
+  main.content h2 {
+    font-size: 1.4rem;
+  }
+
+  main.content h3 {
+    font-size: 1.15rem;
   }
 
   .note-actions {
@@ -352,10 +452,12 @@ html {
     gap: 4px;
   }
 
-  /* Let Quarto manage mobile sidebar positioning */
-
-  #quarto-sidebar,
-  #quarto-margin-sidebar {
-    max-height: none;
+  table {
+    font-size: 0.85rem;
   }
+
+  td, th {
+    padding: 8px;
+  }
+
 }
