@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-757a19e3e8b62b9dc603c12317668ed4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d74441a435ec7e867730dda9cd8e356c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -352,74 +352,60 @@ Figure&nbsp;3: Figure 3 placeholder
 <p>The three datasets differ substantially in company coverage and firm-size distribution. During 2019–2025, Revelio Labs covers approximately 17.1 million unique firms, compared with 5,160 in Bloomberg and 5,213 in Equileap. Revelio Labs includes substantially more small and medium firms, whereas Bloomberg and Equileap predominantly cover large firms. Table 2 presents firm coverage by source and size before and after applying the five-company reporting threshold.</p>
 <p><strong>Table 2. Firm Coverage by Data Source and Firm Size, 2019–2025</strong></p>
 <div class="table-responsive">
-<table class="caption-top table">
+<table class="table">
 <thead>
-<tr class="header">
-<th style="text-align: left;">Firm size</th>
-<th style="text-align: right;">Bloomberg</th>
-<th style="text-align: right;">Equileap</th>
-<th style="text-align: right;">Revelio Labs</th>
+<tr>
+<th>
+Firm size
+</th>
+<th>
+Bloomberg
+</th>
+<th>
+Equileap
+</th>
+<th>
+Revelio Labs
+</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Total companies</strong></td>
-<td style="text-align: right;"><strong>5,160</strong></td>
-<td style="text-align: right;"><strong>5,213</strong></td>
-<td style="text-align: right;"><strong>17,112,450</strong></td>
+<tr>
+<td>
+Large (50+ people)
+</td>
+<td>
+5,074
+</td>
+<td>
+5,153
+</td>
+<td>
+392,909
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"><strong>All country-years</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
+<tr>
+<td>
+Medium (5–49 people)
+</td>
+<td>
+74
+</td>
+<td>
+71
+</td>
+<td>
+3,892,997
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;">Large (50+ people)</td>
-<td style="text-align: right;">5,074</td>
-<td style="text-align: right;">5,153</td>
-<td style="text-align: right;">392,909</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Medium (5–49 people)</td>
-<td style="text-align: right;">74</td>
-<td style="text-align: right;">71</td>
-<td style="text-align: right;">3,892,997</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Small (1–4 people)</td>
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">15,224,287</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>After applying the five-company reporting threshold</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Large (50+ people)</td>
-<td style="text-align: right;">5,007</td>
-<td style="text-align: right;">5,117</td>
-<td style="text-align: right;">392,872</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Medium (5–49 people)</td>
-<td style="text-align: right;">24</td>
-<td style="text-align: right;">47</td>
-<td style="text-align: right;">3,892,992</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Small (1–4 people)</td>
-<td style="text-align: right;">—</td>
-<td style="text-align: right;">—</td>
-<td style="text-align: right;">15,224,286</td>
+<tr class="table-note-row">
+<td colspan="4">
+<strong>Note:</strong> Present the number of firms by source and firm-size category before and after applying the five-company reporting threshold. The analysis covers 2019–2025, the common period of data availability across the three sources. Firm-size categories are defined as small (1–4 employees), medium (5–49 employees), and large (50 or more employees). The five-company reporting threshold is applied to country-year reporting groups. A dash indicates that no companies remain in eligible reporting groups.
+</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><strong>Note:</strong> Present the number of firms by source and firm-size category before and after applying the five-company reporting threshold. The analysis covers 2019–2025, the common period of data availability across the three sources. Firm-size categories are defined as small (1–4 employees), medium (5–49 employees), and large (50 or more employees). The five-company reporting threshold is applied to country-year reporting groups. A dash indicates that no companies remain in eligible reporting groups.</p>
 <p>The extent of overlap varies across the three sources, reflecting differences in their underlying company populations. Between 2019 and 2025, the number of overlapping large companies increased from 3,503 to 4,790, while their share of all unique companies remained relatively stable at approximately 1.3–1.5 percent. Bloomberg–Equileap overlap increased markedly from 85 companies in 2022 to 472 in 2023, coinciding with Equileap’s expansion into emerging markets. By 2025, 531 companies appeared in all three sources, and overlapping companies were represented across 100 countries (Table 3).</p>
 <p><strong>Table 3. Overlapping Large Companies Across Data Sources, 2019–2025</strong></p>
 <div class="table-responsive">
