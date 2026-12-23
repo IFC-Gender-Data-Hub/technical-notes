@@ -6,10 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Gender Data Team, World Bank Group / IFC">
-<meta name="dcterms.date" content="2026-12-23">
+<meta name="author" content="Gender Department, World Bank Group">
 
-<title>Harmonization and Aggregation – Gender Data Hub Technical Notes</title>
+<title>Harmonizing Gender Indicators: A Methodological Guide – Gender Data Hub Technical Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -28,26 +27,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -67,7 +47,7 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-83f8b7230a53fcb6bda329f4fd64ffe5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d74441a435ec7e867730dda9cd8e356c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -167,109 +147,523 @@ div.csl-indent {
     <h2 id="toc-title">Contents</h2>
    
   <ul>
-  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#source-universe-and-coverage" id="toc-source-universe-and-coverage" class="nav-link" data-scroll-target="#source-universe-and-coverage">Source universe and coverage</a></li>
-  <li><a href="#aggregation-rules" id="toc-aggregation-rules" class="nav-link" data-scroll-target="#aggregation-rules">Aggregation rules</a>
+  <li><a href="#abstract" id="toc-abstract" class="nav-link active" data-scroll-target="#abstract">Abstract</a></li>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">1. Introduction</a></li>
+  <li><a href="#data-sources-and-harmonization-methodology" id="toc-data-sources-and-harmonization-methodology" class="nav-link" data-scroll-target="#data-sources-and-harmonization-methodology">2. Data Sources and Harmonization Methodology</a>
   <ul class="collapse">
-  <li><a href="#shares-and-rates" id="toc-shares-and-rates" class="nav-link" data-scroll-target="#shares-and-rates">Shares and rates</a></li>
-  <li><a href="#means" id="toc-means" class="nav-link" data-scroll-target="#means">Means</a></li>
-  <li><a href="#medians-and-percentiles" id="toc-medians-and-percentiles" class="nav-link" data-scroll-target="#medians-and-percentiles">Medians and percentiles</a></li>
-  <li><a href="#representation-ratios" id="toc-representation-ratios" class="nav-link" data-scroll-target="#representation-ratios">Representation ratios</a></li>
+  <li><a href="#data-sources" id="toc-data-sources" class="nav-link" data-scroll-target="#data-sources">2.1 Data Sources</a></li>
+  <li><a href="#overlapping-indicators" id="toc-overlapping-indicators" class="nav-link" data-scroll-target="#overlapping-indicators">2.2 Overlapping Indicators</a></li>
+  <li><a href="#company-matching-across-data-sources" id="toc-company-matching-across-data-sources" class="nav-link" data-scroll-target="#company-matching-across-data-sources">2.2 Company Matching Across Data Sources</a></li>
+  <li><a href="#company-matching-and-source-selection" id="toc-company-matching-and-source-selection" class="nav-link" data-scroll-target="#company-matching-and-source-selection">2.3 Company Matching and Source Selection</a></li>
+  <li><a href="#aggregation-of-overlapping-indicators" id="toc-aggregation-of-overlapping-indicators" class="nav-link" data-scroll-target="#aggregation-of-overlapping-indicators">2.4 Aggregation of Overlapping Indicators</a></li>
+  <li><a href="#cross-source-comparison-and-robustness-methods" id="toc-cross-source-comparison-and-robustness-methods" class="nav-link" data-scroll-target="#cross-source-comparison-and-robustness-methods">2.5 Cross-Source Comparison and Robustness Methods</a></li>
   </ul></li>
-  <li><a href="#weighting-and-population-coverage-thresholds" id="toc-weighting-and-population-coverage-thresholds" class="nav-link" data-scroll-target="#weighting-and-population-coverage-thresholds">Weighting and population coverage thresholds</a></li>
-  <li><a href="#time-series-construction" id="toc-time-series-construction" class="nav-link" data-scroll-target="#time-series-construction">Time-series construction</a></li>
+  <li><a href="#data-coverage-cross-source-comparability-and-robustness" id="toc-data-coverage-cross-source-comparability-and-robustness" class="nav-link" data-scroll-target="#data-coverage-cross-source-comparability-and-robustness">3. Data Coverage, Cross-Source Comparability, and Robustness</a>
+  <ul class="collapse">
+  <li><a href="#firm-coverage-and-overlap-across-sources" id="toc-firm-coverage-and-overlap-across-sources" class="nav-link" data-scroll-target="#firm-coverage-and-overlap-across-sources">3.1 Firm Coverage and Overlap Across Sources</a></li>
+  <li><a href="#cross-source-comparability" id="toc-cross-source-comparability" class="nav-link" data-scroll-target="#cross-source-comparability">3.2 Cross-Source Comparability</a></li>
+  <li><a href="#robustness-and-sensitivity-analysis" id="toc-robustness-and-sensitivity-analysis" class="nav-link" data-scroll-target="#robustness-and-sensitivity-analysis">3.3 Robustness and Sensitivity Analysis</a></li>
+  </ul></li>
+  <li><a href="#iv.-methodological-considerations" id="toc-iv.-methodological-considerations" class="nav-link" data-scroll-target="#iv.-methodological-considerations">IV. Methodological Considerations</a></li>
+  <li><a href="#v.-conclusion" id="toc-v.-conclusion" class="nav-link" data-scroll-target="#v.-conclusion">V. Conclusion</a></li>
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  <li><a href="#appendix" id="toc-appendix" class="nav-link" data-scroll-target="#appendix">Appendix</a>
+  <ul class="collapse">
+  <li><a href="#appendix-a.-supplementary-coverage-and-comparability-results" id="toc-appendix-a.-supplementary-coverage-and-comparability-results" class="nav-link" data-scroll-target="#appendix-a.-supplementary-coverage-and-comparability-results">Appendix A. Supplementary Coverage and Comparability Results</a></li>
+  <li><a href="#appendix-b.-supplementary-methodological-results" id="toc-appendix-b.-supplementary-methodological-results" class="nav-link" data-scroll-target="#appendix-b.-supplementary-methodological-results">Appendix B. Supplementary Methodological Results</a></li>
+  <li><a href="#appendix-c.-additional-robustness-results" id="toc-appendix-c.-additional-robustness-results" class="nav-link" data-scroll-target="#appendix-c.-additional-robustness-results">Appendix C. Additional Robustness Results</a></li>
+  </ul></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/harmonization.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div><div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="harmonization.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/harmonization.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Technical Notes</a></li><li class="breadcrumb-item"><a href="./harmonization.html">Harmonization and Aggregation</a></li></ol></nav><h1 class="title display-7">Harmonizing Gender Indicators: A Methodological Guide</h1></header>
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Technical Notes</a></li><li class="breadcrumb-item"><a href="./harmonization.html">Harmonization and Aggregation</a></li></ol></nav>
-<div class="quarto-title">
-<h1 class="title">Harmonization and Aggregation</h1>
+<header id="title-block-header">
+
 <p class="subtitle lead">Technical note</p>
-</div>
-
-
-
-<div class="quarto-title-meta">
-
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p>Gender Data Team, World Bank Group / IFC </p>
-          </div>
-  </div>
-    
-    <div>
-    <div class="quarto-title-meta-heading">Published</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">December 23, 2026</p>
-    </div>
-  </div>
-  
-    
-  </div>
-  
-<div>
-  <div class="abstract">
-    <div class="block-title">Abstract</div>
-    <p>How country-level indicators are harmonized and aggregated to region, income group, and world levels, including weighting, coverage thresholds, and time-series construction.</p>
-  </div>
-</div>
-
+<p class="author">Gender Department, World Bank Group</p>
 
 </header>
 
 
+<div class="note-header">
+<div class="note-meta">
+<p><span class="meta-label">LAST UPDATED</span> <span class="meta-date">December 23, 2026</span></p>
+</div>
+</div>
+<section id="abstract" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="abstract">Abstract</h2>
+<div class="abstract-text">
+<p>This note documents the methodology for harmonizing 11 overlapping gender indicators from Revelio Labs, Bloomberg, and Equileap for the World Bank Group’s Private Sector Gender &amp; Inclusion Data Hub. It provides a practical guide to integrating firm-level data through systematic company matching, predefined source-priority rules, and consistent aggregation procedures. The approach expands geographic and company coverage while avoiding duplicate observations and retaining the underlying measurement characteristics of each source. Cross-source comparisons assess differences and agreement among overlapping companies, while sensitivity analyses examine the robustness of harmonized country-level estimates to alternative source-priority rules. The findings show close agreement for several selected indicators and limited sensitivity of harmonized estimates to alternative priority specifications, supporting a transparent and replicable approach to data harmonization.</p>
+</div>
+<div class="note-actions">
+<p><a href="./index.html" class="note-nav-link">← Technical Notes Home</a></p>
+<p><a href="./indicator-selection.html" class="note-nav-link">Indicator Selection →</a></p>
+<p><a href="files/harmonization.pdf" class="btn btn-primary" download="harmonization.pdf">↓ Download Harmonization Note (PDF)</a></p>
+</div>
+<hr>
+<p><strong>Suggested citation:</strong></p>
+<p>[INSERT FINAL CHICAGO-STYLE CITATION FOR THE HARMONIZATION NOTE]</p>
+<p><strong>Prepared by:</strong></p>
+<p>[INSERT FINAL AUTHOR NAMES]</p>
+<hr>
+</section>
 <section id="introduction" class="level2">
-<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<h2 class="anchored" data-anchor-id="introduction">1. Introduction</h2>
+<p>Firm-level gender data provide important insights into women’s representation in employment and leadership and companies’ gender-related policies and practices. However, these data are often fragmented across sources that differ in geographic and company coverage, indicator definitions, and measurement approaches (IFC 2025). To improve coverage and facilitate comparisons, the World Bank Group’s Private Sector Gender &amp; Inclusion Data Hub integrates firm-level data from Revelio Labs, Bloomberg, and Equileap for 2019–2025. The harmonization process combines observations from overlapping and non-overlapping companies, applying predefined source-priority rules to retain one valid observation per company, indicator, and year.</p>
+<p>This note documents the methodology for constructing harmonized estimates from 11 overlapping gender-related indicators and serves as a guide to the harmonization process. It describes the underlying data sources, company-matching procedures, source-selection rules, and aggregation methods. The note also examines firm coverage and cross-source comparability, assesses the sensitivity of harmonized estimates to alternative source-priority rules, and discusses considerations relevant to their interpretation. Section 2 presents the data and harmonization methodology, Section 3 examines coverage, comparability, and robustness, and Section 4 provides conclusion.</p>
 </section>
-<section id="source-universe-and-coverage" class="level2">
-<h2 class="anchored" data-anchor-id="source-universe-and-coverage">Source universe and coverage</h2>
-<p>Note that each source (for example Revelio online professional profiles, Bloomberg listed firms) represents a specific universe, and aggregates describe that universe rather than the whole economy.</p>
+<section id="data-sources-and-harmonization-methodology" class="level2">
+<h2 class="anchored" data-anchor-id="data-sources-and-harmonization-methodology">2. Data Sources and Harmonization Methodology</h2>
+<section id="data-sources" class="level3">
+<h3 class="anchored" data-anchor-id="data-sources">2.1 Data Sources</h3>
+<p>The harmonized dataset draws on three sources that provide complementary information on women’s representation in employment and leadership and firms’ gender-related policies and practices. The sources differ in their coverage, data collection methods, and measurement approaches. Revelio Labs provides workforce information derived from publicly available LinkedIn professional profiles, including employment histories, occupations, seniority, and other workforce characteristics. Gender is probabilistically assigned, while position-level weights adjust for differences in profile coverage across occupations, locations, and industries, with additional calibration against company-reported employee headcounts. The data cover companies of different sizes, including privately held firms, and are updated weekly. Although weighting improves alignment with broader workforce composition, the estimates are not nationally representative employment statistics.</p>
+<p>In contrast, Bloomberg compiles company-level environmental, social, and governance (ESG) information from publicly available corporate disclosures, including annual reports, sustainability reports, regulatory filings, and other company documents. The dataset primarily covers publicly listed companies and includes information on workforce composition, leadership representation, corporate governance, and gender-related policies. Data are collected continuously, standardized, and subjected to automated validation and analyst review. Coverage and indicator availability depend on company reporting, which may differ across countries, industries, and reporting periods.</p>
+<p>Similarly, Equileap compiles company-level gender equality indicators from publicly available corporate disclosures, supplemented by direct company engagement. The dataset primarily covers mid- and large-cap publicly listed companies and measures women’s representation in employment and leadership, equal compensation, workplace policies, and corporate commitments to gender equality. Data are collected manually and undergo a three-stage quality assurance process. Coverage expanded from developed markets to include emerging markets in 2023, and annual datasets are maintained as point-in-time observations. Consequently, changes over time may partly reflect changes in the companies covered .</p>
 </section>
-<section id="aggregation-rules" class="level2">
-<h2 class="anchored" data-anchor-id="aggregation-rules">Aggregation rules</h2>
-<section id="shares-and-rates" class="level3">
-<h3 class="anchored" data-anchor-id="shares-and-rates">Shares and rates</h3>
-<p>Pool the weighted numerator and weighted denominator across the covered countries, then divide. This is identical to a denominator-weighted mean of country shares <span class="citation" data-cites="mahler2022enough">(<a href="#ref-mahler2022enough" role="doc-biblioref">Mahler et al. 2022</a>)</span>.</p>
-</section>
-<section id="means" class="level3">
-<h3 class="anchored" data-anchor-id="means">Means</h3>
-<p>Weight country means by the relevant headcount: the group mean equals the sum of country totals over the sum of headcounts.</p>
-</section>
-<section id="medians-and-percentiles" class="level3">
-<h3 class="anchored" data-anchor-id="medians-and-percentiles">Medians and percentiles</h3>
-<p>Compute from the pooled weighted records (or stored weighted bins). Medians cannot be reconstructed from country medians.</p>
-</section>
-<section id="representation-ratios" class="level3">
-<h3 class="anchored" data-anchor-id="representation-ratios">Representation ratios</h3>
-<p>Decompose into the four underlying counts, pool each across countries, form the two shares at the target level, then take their ratio.</p>
-</section>
-</section>
-<section id="weighting-and-population-coverage-thresholds" class="level2">
-<h2 class="anchored" data-anchor-id="weighting-and-population-coverage-thresholds">Weighting and population coverage thresholds</h2>
-<p>Measure coverage by the share of the aggregate’s denominator (population or employment) covered, not by the count of countries, and apply a minimum coverage threshold per indicator, per year, and per aggregate.</p>
-</section>
-<section id="time-series-construction" class="level2">
-<h2 class="anchored" data-anchor-id="time-series-construction">Time-series construction</h2>
-<p>Hold the country sample consistent across years, use same-year weights for levels, and flag the most recent years where source coverage is still filling in.</p>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References</h2>
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-mahler2022enough" class="csl-entry" role="listitem">
-Mahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. <em>When Is There Enough Data to Create a Global Statistic?</em> Policy Research Working Paper No. 10034. World Bank.
+<section id="overlapping-indicators" class="level3">
+<h3 class="anchored" data-anchor-id="overlapping-indicators">2.2 Overlapping Indicators</h3>
+<p>The harmonization exercise covers 11 overlapping gender indicators available in more than one data source during 2019–2025. These indicators measure women’s representation in employment and leadership, as well as the prevalence of selected corporate policies and disclosures related to gender equality. Table 1 presents the overlapping indicators, their working definitions, and the contributing data sources. The original source-specific definitions and methodological descriptions are provided in Appendix A. Across the Data Hub, estimates are presented for reporting groups with at least five companies, with the number of contributing companies provided alongside each estimate.</p>
+<p><strong>Table 1. [Insert Exact Table 1 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
 </div>
+<p><strong>Table 2. [Insert Exact Table 2 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="company-matching-across-data-sources" class="level3">
+<h3 class="anchored" data-anchor-id="company-matching-across-data-sources">2.2 Company Matching Across Data Sources</h3>
+<p>[PASTE YOUR FINAL SECTION 2.2 TEXT.]</p>
+<p>The matching process identifies companies appearing in more than one source, allowing overlapping observations to be reconciled and each company to contribute only once to a harmonized indicator in a given year.</p>
+<p><strong>Figure 1. [Insert Exact Figure 1 Title]</strong></p>
+<div id="fig-harmonization-1" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-harmonization-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/harmonization-figure1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Figure 1 placeholder
+</figcaption>
+</figure>
+</div>
+<p>[INSERT FIGURE 1 SOURCE AND NOTES.]</p>
+<p><strong>Table 3. [Insert Exact Table 3 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="company-matching-and-source-selection" class="level3">
+<h3 class="anchored" data-anchor-id="company-matching-and-source-selection">2.3 Company Matching and Source Selection</h3>
+<p>The harmonization process begins by identifying companies represented in multiple datasets through company-name matching. The analysis covers 2019–2025, the common period for which data are available from all three sources. Company names are compared across Revelio Labs, Bloomberg, and Equileap, and companies identified as referring to the same entity are classified as overlapping. This procedure is intended to prevent duplicate company observations in the harmonized dataset while retaining companies represented in only one source. Matching is based on company names and may be affected by differences in naming conventions, subsidiaries, and reporting entities. Following matching, a predefined source-priority hierarchy determines which observation is retained for each overlapping company, indicator, and year.</p>
+<p><strong>Table 4. [Insert Exact Table 4 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Indicator</th>
+<th style="text-align: left;">Source Priority</th>
+<th style="text-align: left;">Methodological Considerations</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Indicator]</td>
+<td style="text-align: left;">[Priority]</td>
+<td style="text-align: left;">[Explanation]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Figure 2. [Insert Exact Figure 2 Title]</strong></p>
+<div id="fig-harmonization-2" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-harmonization-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/harmonization-figure2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Figure 2 placeholder
+</figcaption>
+</figure>
+</div>
+<p>[INSERT FIGURE 2 SOURCE AND NOTES.]</p>
+</section>
+<section id="aggregation-of-overlapping-indicators" class="level3">
+<h3 class="anchored" data-anchor-id="aggregation-of-overlapping-indicators">2.4 Aggregation of Overlapping Indicators</h3>
+<p>Following company matching, harmonized estimates are constructed by selecting one valid observation per company, indicator, and year according to predefined source-priority rules. For women’s share of employment, Revelio Labs is prioritized, followed by Bloomberg and Equileap; for the remaining ten overlapping indicators, Bloomberg takes priority over Equileap. Where the preferred source has no valid observation, the next available source is used, while companies appearing in only one source are retained. The selected observations are then aggregated to produce country-level estimates, using the country of operation reported by Bloomberg and Equileap and the country where individuals are designated as working in Revelio Labs. Percentage indicators are calculated as unweighted arithmetic averages of valid firm-level percentages, while binary indicators are expressed as the percentage of reporting companies meeting the specified criterion.</p>
+<p>‾P=1/N ∑_(i=1)^N▒P_i where P_irepresents the firm-level percentage and Nis the number of reporting companies.</p>
+<p>For binary indicators measuring corporate policies and leadership characteristics, the aggregate is calculated as the percentage of reporting companies for which the relevant characteristic is recorded as present: P=(∑_(i=1)^N▒I_i )/N×100 where I_iequals 1 when the company reports the relevant characteristic and 0 otherwise.</p>
+<p><strong>Table 5. [Insert Exact Table 5 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="cross-source-comparison-and-robustness-methods" class="level3">
+<h3 class="anchored" data-anchor-id="cross-source-comparison-and-robustness-methods">2.5 Cross-Source Comparison and Robustness Methods</h3>
+<p>To assess the comparability of overlapping indicators and the sensitivity of harmonized estimates to source selection, the analysis examines firm-level observations reported by multiple sources. The comparisons focus on large firms with 50 or more employees in 2025, including selected indicators in China, India, and Brazil, where substantial cross-source overlap is observed. The analysis also extends to the broader 2025 large-firm dataset for women’s share of employment.</p>
+<p>For continuous indicators, paired comparisons examine differences in values reported for the same companies across sources. Mean and median paired differences are calculated to assess the magnitude and direction of cross-source discrepancies, while the Wilcoxon signed-rank test, a nonparametric test of paired differences (Wilcoxon 1945), evaluates systematic differences between paired observations. Agreement is assessed using intraclass correlation coefficients (ICC), which measure the reliability or agreement of measurements across observers or sources (Shrout and Fleiss 1979). For binary indicators, comparisons examine whether sources consistently report the presence or absence of a particular company characteristic. Percentage agreement and Cohen’s kappa, a measure of categorical agreement that accounts for agreement expected by chance (Cohen 1960), assess consistency between sources. These analyses assess both the consistency of firm-level classifications and systematic differences in reporting between sources.</p>
+<p>Sensitivity analysis evaluates alternative source-priority hierarchies while holding company matching constant. For indicators shared by Bloomberg and Equileap, the analysis compares harmonized estimates under alternative specifications that reverse the source-priority order. Changes in aggregate means, medians, and reporting distributions are examined to assess the influence of source selection. Additional distributional analysis compares cumulative distribution functions and assesses first-order stochastic dominance across alternative specifications . These analyses distinguish between the stability of aggregate estimates and agreement in firm-level observations, recognizing that small differences between aggregates may overlook substantial company-level discrepancies and that statistical agreement does not necessarily establish the accuracy of either source.</p>
+<p><strong>Figure 3. [Insert Exact Figure 3 Title]</strong></p>
+<div id="fig-harmonization-3" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-harmonization-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/harmonization-figure3.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Figure 3 placeholder
+</figcaption>
+</figure>
+</div>
+<p>[INSERT FIGURE 3 SOURCE AND NOTES.]</p>
+</section>
+</section>
+<section id="data-coverage-cross-source-comparability-and-robustness" class="level2">
+<h2 class="anchored" data-anchor-id="data-coverage-cross-source-comparability-and-robustness">3. Data Coverage, Cross-Source Comparability, and Robustness</h2>
+<section id="firm-coverage-and-overlap-across-sources" class="level3">
+<h3 class="anchored" data-anchor-id="firm-coverage-and-overlap-across-sources">3.1 Firm Coverage and Overlap Across Sources</h3>
+<p>The three datasets differ substantially in company coverage and firm-size distribution. During 2019–2025, Revelio Labs covers approximately 17.1 million unique firms, compared with 5,160 in Bloomberg and 5,213 in Equileap. Revelio Labs includes substantially more small and medium firms, whereas Bloomberg and Equileap predominantly cover large firms. Table 2 presents firm coverage by source and size before and after applying the five-company reporting threshold.</p>
+<p><strong>Table 6. [Insert Exact Table 6 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The extent of overlap varies across the three sources, reflecting differences in their underlying company populations. Between 2019 and 2025, the number of overlapping large companies increased from 3,503 to 4,790, while their share of all unique companies remained relatively stable at approximately 1.3–1.5 percent. Bloomberg–Equileap overlap increased markedly from 85 companies in 2022 to 472 in 2023, coinciding with Equileap’s expansion into emerging markets. By 2025, 531 companies appeared in all three sources, and overlapping companies were represented across 100 countries (Table 3).</p>
+<p><strong>Table 7. [Insert Exact Table 7 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The composition of overlapping large firms varies across countries. In 2025, 738 of 3,731 unique large firms in China appeared in at least two sources, compared with 529 of 33,323 in India and 164 of 19,939 in Brazil. Overlap was also distributed differently across source combinations, with Bloomberg–Equileap accounting for the largest exclusive pairwise overlap in China, while Bloomberg–Revelio Labs predominated in India and Brazil (Table 4).</p>
+<p><strong>Figure 4. [Insert Exact Figure 4 Title]</strong></p>
+<div id="fig-harmonization-4" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-harmonization-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/harmonization-figure4.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Figure 4 placeholder
+</figcaption>
+</figure>
+</div>
+<p>[INSERT FIGURE 4 SOURCE AND NOTES.]</p>
+</section>
+<section id="cross-source-comparability" class="level3">
+<h3 class="anchored" data-anchor-id="cross-source-comparability">3.2 Cross-Source Comparability</h3>
+<p>Although the overlapping indicators measure broadly similar aspects of women’s representation and corporate gender-related policies, their values may differ across sources due to differences in definitions, reporting periods, company coverage, and measurement approaches. To assess comparability independently of differences in company coverage, Figure 3 compares women’s executive representation and agreement in equal opportunity policy classifications among overlapping Bloomberg–Equileap large firms in China in 2025.</p>
+<p><strong>Table 8. [Insert Exact Table 8 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The analysis then compares country-level aggregates calculated separately from each source with those obtained after harmonization. Figure 4 presents women’s executive representation and equal opportunity policy estimates for China, using all reporting companies, including overlapping and non-overlapping firms. The harmonized dataset retains one observation per company according to the source-priority rules, illustrating how differences in reported values and company coverage are reflected in the resulting estimates. Additional comparisons of company-level distributions and corresponding country-level aggregates for women’s executive representation in India and women’s employment share in China are presented in Appendix C (Figures C.1 and C.2).</p>
+<p><strong>Table 9. [Insert Exact Table 9 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Statistical comparisons further assess differences and agreement between Bloomberg and Equileap among overlapping large firms across six selected indicators. For continuous indicators, differences are generally small, with relatively high agreement for women’s senior management and board representation, particularly in India and Brazil. Binary indicators also show generally high agreement, especially for women holding CFO and chairperson positions, although agreement varies across indicators and countries. Additional comparisons of pooled three-source agreement for women’s employment share and distributional differences between Bloomberg and Equileap are presented in Appendix C (Tables C.1 and C.2)</p>
+<p><strong>Figure 5. [Insert Exact Figure 5 Title]</strong></p>
+<div id="fig-harmonization-5" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-harmonization-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/harmonization-figure5.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Figure 5 placeholder
+</figcaption>
+</figure>
+</div>
+<p>[INSERT FIGURE 5 SOURCE AND NOTES.]</p>
+</section>
+<section id="robustness-and-sensitivity-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="robustness-and-sensitivity-analysis">3.3 Robustness and Sensitivity Analysis</h3>
+<p>The sensitivity analysis examines whether alternative source-priority rules materially affect harmonized estimates. For indicators shared by Bloomberg and Equileap, country-level aggregates are compared under alternative specifications that prioritize either source while retaining the same unique company population. Across the six selected indicators and three countries, changes are generally small, with absolute differences ranging from 0 to 0.74 percentage points. The largest changes occur for gender pay gap disclosure in China (−0.74 percentage points) and women’s executive representation in India (0.64 percentage points), while most other differences remain below 0.5 percentage points (Table 6). These results indicate limited sensitivity of harmonized country-level estimates to alternative source-priority rules for the selected indicators and countries.</p>
+<p><strong>Table 10. [Insert Exact Table 10 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Table 11. [Insert Exact Table 11 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Figure 6. [Insert Exact Figure 6 Title]</strong></p>
+<div id="fig-harmonization-6" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-harmonization-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/harmonization-figure6.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6: Figure 6 placeholder
+</figcaption>
+</figure>
+</div>
+<p>[INSERT FIGURE 6 SOURCE AND NOTES.]</p>
+</section>
+</section>
+<section id="iv.-methodological-considerations" class="level2">
+<h2 class="anchored" data-anchor-id="iv.-methodological-considerations">IV. Methodological Considerations</h2>
+<p>[PASTE YOUR FINAL SECTION IV TEXT.]</p>
+<p>The interpretation of harmonized estimates requires attention to differences in data collection, company coverage, indicator definitions, and reporting practices across sources.</p>
+<p>Harmonization expands the set of reporting companies but does not eliminate differences in the underlying source populations or establish national representativeness.</p>
+<p>[INSERT REMAINING METHODOLOGICAL CONSIDERATIONS.]</p>
+</section>
+<section id="v.-conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="v.-conclusion">V. Conclusion</h2>
+<p>[PASTE YOUR FINAL CONCLUSION.]</p>
+<p>The harmonization methodology provides a consistent approach to integrating overlapping firm-level gender indicators from Revelio Labs, Bloomberg, and Equileap. It broadens company and country coverage while retaining source-specific estimates and documenting the methodological choices used to construct harmonized indicators.</p>
+<p>[INSERT REMAINING CONCLUSION TEXT.]</p>
+</section>
+<section id="references" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="references">References</h2>
+<div class="references-list">
+<p>[PASTE YOUR FINAL REFERENCES HERE, ONE REFERENCE PER PARAGRAPH.]</p>
+</div>
+</section>
+<section id="appendix" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="appendix">Appendix</h2>
+<p>[PASTE YOUR FINAL APPENDIX INTRODUCTION, IF APPLICABLE.]</p>
+<section id="appendix-a.-supplementary-coverage-and-comparability-results" class="level3">
+<h3 class="anchored" data-anchor-id="appendix-a.-supplementary-coverage-and-comparability-results">Appendix A. Supplementary Coverage and Comparability Results</h3>
+<p>[PASTE YOUR FINAL APPENDIX A TEXT.]</p>
+<p><strong>Table 12. [Insert Exact Table 12 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Table 13. [Insert Exact Table 13 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="appendix-b.-supplementary-methodological-results" class="level3">
+<h3 class="anchored" data-anchor-id="appendix-b.-supplementary-methodological-results">Appendix B. Supplementary Methodological Results</h3>
+<p>[PASTE YOUR FINAL APPENDIX B TEXT.]</p>
+<p><strong>Table 14. [Insert Exact Table 14 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="appendix-c.-additional-robustness-results" class="level3">
+<h3 class="anchored" data-anchor-id="appendix-c.-additional-robustness-results">Appendix C. Additional Robustness Results</h3>
+<p>[PASTE YOUR FINAL APPENDIX C TEXT.]</p>
+<p><strong>Table 15. [Insert Exact Table 15 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
 </div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
