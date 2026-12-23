@@ -18,183 +18,7 @@ format:
     page-layout: article
 
 title-block-style: none
-
 ---
-
-<style>
-
-/* Overall content */
-main.content {
-  max-width: 900px;
-  line-height: 1.75;
-  font-size: 1rem;
-}
-
-/* Title */
-.quarto-title h1.title {
-  color: #183B68;
-  font-size: 2.3rem;
-  font-weight: 700;
-  line-height: 1.25;
-  margin-bottom: 15px;
-}
-
-/* Subtitle */
-.quarto-title .subtitle {
-  color: #526477;
-  font-size: 1.3rem;
-  font-weight: 400;
-}
-
-/* Headings */
-main.content h2 {
-  color: #183B68;
-  font-size: 1.65rem;
-  font-weight: 650;
-  margin-top: 2.8rem;
-  border-bottom: 1px solid #e2e8f0;
-  padding-bottom: 0.5rem;
-}
-
-main.content h3 {
-  color: #007DBA;
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin-top: 2rem;
-}
-
-/* References */
-.references-list p {
-  padding-left: 2em;
-  text-indent: -2em;
-  margin-bottom: 1rem;
-  line-height: 1.65;
-}
-
-.references-list a {
-  color: #007DBA;
-  overflow-wrap: anywhere;
-}
-
-.references-list a:hover {
-  text-decoration: underline;
-}
-
-/* Table of contents */
-#TOC {
-  font-size: 0.9rem;
-}
-
-#TOC a {
-  color: #425466;
-  text-decoration: none;
-}
-
-#TOC a:hover,
-#TOC .active {
-  color: #007DBA;
-}
-
-/* Tables */
-table {
-  width: 100%;
-  font-size: 0.9rem;
-  border-collapse: collapse;
-}
-
-thead {
-  background-color: #edf5fa;
-}
-
-th {
-  color: #183B68;
-  font-weight: 650;
-}
-
-td, th {
-  padding: 10px;
-  vertical-align: top;
-}
-
-tbody tr:nth-child(even) {
-  background-color: #f8fafc;
-}
-
-/* Figures */
-.quarto-figure {
-  margin: 2rem auto;
-  text-align: center;
-}
-
-.quarto-figure img {
-  max-width: 100%;
-  height: auto;
-}
-
-/* Links */
-a {
-  color: #007DBA;
-}
-
-a:hover {
-  color: #005F91;
-}
-
-/* Download button */
-.pdf-download {
-  margin: 25px 0 35px;
-}
-
-.pdf-download a {
-  display: inline-block;
-  background-color: #007DBA;
-  color: #ffffff !important;
-  padding: 11px 20px;
-  border-radius: 6px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background-color 0.2s;
-}
-
-.pdf-download a:hover {
-  background-color: #005F91;
-}
-
-/* Navigation links */
-.note-navigation {
-  margin: 30px 0;
-  padding: 15px 0;
-  border-top: 1px solid #e2e8f0;
-  border-bottom: 1px solid #e2e8f0;
-  font-size: 0.95rem;
-}
-
-/* Footer */
-.note-footer {
-  text-align: center;
-  border-top: 1px solid #e2e8f0;
-  margin-top: 50px;
-  padding: 25px 10px;
-  color: #6b7785;
-  font-size: 0.88rem;
-}
-
-/* Mobile */
-@media (max-width: 768px) {
-  main.content {
-    font-size: 0.95rem;
-  }
-
-  .quarto-title h1.title {
-    font-size: 1.8rem;
-  }
-
-  main.content h2 {
-    font-size: 1.4rem;
-  }
-}
-
-</style>
 
 ::: {.note-header}
 
@@ -202,6 +26,8 @@ a:hover {
 <span class="meta-label">LAST UPDATED</span>
 <span class="meta-date">December 22, 2026</span>
 </div>
+
+:::
 
 ## Abstract {.unnumbered}
 
@@ -220,6 +46,7 @@ The World Bank Group (WBG) Private Sector Gender & Inclusion Data Hub (the Hub) 
 [↓ Download Indicator Selection Note (PDF)](files/indicator-selection.pdf){.btn .btn-primary download="indicator-selection.pdf"}
 
 :::
+
 ---
 
 **Suggested citation:**
