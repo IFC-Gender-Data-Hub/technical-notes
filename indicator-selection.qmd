@@ -18,6 +18,7 @@ format:
     page-layout: article
 
 title-block-style: none
+
 ---
 
 <style>
