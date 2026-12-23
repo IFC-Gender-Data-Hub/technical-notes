@@ -139,6 +139,7 @@ a:hover {
    --------------------------------------------------------- */
 
 /* Abstract heading */
+
 main.content h2#abstract {
   color: var(--hub-navy);
   font-size: 1.65rem;
@@ -150,6 +151,7 @@ main.content h2#abstract {
 }
 
 /* Abstract paragraph */
+
 main.content .abstract-text,
 main.content .abstract-text p {
   color: var(--hub-text);
@@ -161,6 +163,7 @@ main.content .abstract-text p {
 }
 
 /* Prevent inherited heading formatting */
+
 main.content .abstract-text p {
   font-style: normal;
   text-transform: none;
@@ -168,27 +171,100 @@ main.content .abstract-text p {
 
 
 /* ---------------------------------------------------------
-   6. MOBILE
-   -----------------------------------------------
+   6. LEFT SIDEBAR AND TABLE OF CONTENTS
+   --------------------------------------------------------- */
 
-@media (max-width: 768px) {
+/* Sidebar text */
 
-  .note-actions {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-  }
-
-  .note-actions .note-nav-link,
-  .note-actions .btn-primary {
-    font-size: 0.95rem;
-    white-space: normal;
-  }
-
+.sidebar {
+  font-size: 0.93rem;
 }
 
+.sidebar a {
+  color: #425466;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  color: var(--hub-blue);
+}
+
+.sidebar .active {
+  color: var(--hub-blue);
+  font-weight: 600;
+}
+
+/* Allow the website sidebar to scroll */
+
+#quarto-sidebar {
+  max-height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Ensure sidebar contents are accessible */
+
+#quarto-sidebar .sidebar-menu-container {
+  max-height: none;
+  overflow: visible;
+}
+
+/* Allow long sidebar titles to wrap */
+
+#quarto-sidebar .sidebar-item-text,
+#quarto-sidebar .sidebar-link {
+  white-space: normal;
+  overflow-wrap: break-word;
+  line-height: 1.5;
+}
+
+/* Table of contents */
+
+#TOC {
+  font-size: 0.9rem;
+  max-height: none;
+  overflow: visible;
+}
+
+#TOC a {
+  color: #425466;
+  text-decoration: none;
+  white-space: normal;
+  overflow-wrap: break-word;
+  line-height: 1.5;
+}
+
+#TOC a:hover,
+#TOC .active {
+  color: var(--hub-blue);
+}
+
+/* Document-level table of contents sidebar */
+
+#quarto-margin-sidebar {
+  max-height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+#quarto-margin-sidebar nav {
+  max-height: none;
+}
+
+#quarto-margin-sidebar #TOC {
+  max-height: none;
+  overflow: visible;
+}
+
+/* Smooth scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+
 /* ---------------------------------------------------------
-   8. NAVIGATION LINKS
+   7. NAVIGATION LINKS
    --------------------------------------------------------- */
 
 .note-actions {
@@ -218,7 +294,7 @@ main.content .abstract-text p {
 
 
 /* ---------------------------------------------------------
-   9. PDF DOWNLOAD BUTTON
+   8. PDF DOWNLOAD BUTTON
    --------------------------------------------------------- */
 
 .note-actions .btn-primary {
@@ -241,4 +317,45 @@ main.content .abstract-text p {
   border-color: var(--hub-blue-dark);
   color: #ffffff !important;
   text-decoration: none;
+}
+
+
+/* ---------------------------------------------------------
+   9. MOBILE RESPONSIVENESS
+   --------------------------------------------------------- */
+
+@media (max-width: 768px) {
+
+  .quarto-title h1.title {
+    font-size: 1.8rem;
+  }
+
+  .quarto-title .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .note-actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .note-actions .note-nav-link,
+  .note-actions .btn-primary {
+    font-size: 0.95rem;
+    white-space: normal;
+  }
+
+  .note-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  /* Let Quarto manage mobile sidebar positioning */
+
+  #quarto-sidebar,
+  #quarto-margin-sidebar {
+    max-height: none;
+  }
 }
