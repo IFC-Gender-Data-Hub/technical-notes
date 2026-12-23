@@ -231,51 +231,272 @@ The extent of overlap varies across the three sources, reflecting differences in
 
 **Table 3. Overlapping Large Companies Across Data Sources, 2019–2025**
 
-::: {.table-responsive}
+<div class="table-responsive">
 
-| Metric | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
-|:---|---:|---:|---:|---:|---:|---:|---:|
-| Total unique companies | 262,562 | 267,446 | 293,356 | 318,159 | 328,468 | 333,145 | 323,715 |
-| Overlapping companies | 3,503 | 3,682 | 3,864 | 4,049 | 4,769 | 4,816 | 4,790 |
-| % overlapping | 1.33% | 1.38% | 1.32% | 1.27% | 1.45% | 1.45% | 1.48% |
-| **Overlapping companies by source** | | | | | | | |
-| Bloomberg | 1,859 | 1,886 | 1,953 | 1,976 | 2,385 | 2,460 | 2,454 |
-| Equileap | 1,789 | 1,948 | 2,094 | 2,266 | 3,370 | 3,415 | 3,412 |
-| Revelio | 3,431 | 3,608 | 3,787 | 3,964 | 4,297 | 4,287 | 4,245 |
-| **Overlap between sources** | | | | | | | |
-| Bloomberg + Equileap | 72 | 74 | 77 | 85 | 472 | 529 | 545 |
-| Bloomberg + Revelio | 1,714 | 1,734 | 1,770 | 1,783 | 1,399 | 1,401 | 1,378 |
-| Equileap + Revelio | 1,644 | 1,796 | 1,911 | 2,073 | 2,384 | 2,356 | 2,336 |
-| All three | 73 | 78 | 106 | 108 | 514 | 530 | 531 |
-| Number of countries | 90 | 92 | 93 | 93 | 96 | 99 | 100 |
+<table class="table">
 
-:::
+<thead>
+<tr>
+<th>Metric</th>
+<th>2019</th>
+<th>2020</th>
+<th>2021</th>
+<th>2022</th>
+<th>2023</th>
+<th>2024</th>
+<th>2025</th>
+</tr>
+</thead>
 
-**Note:** The table presents the number of large companies identified as overlapping across data sources covering 2019–2025. Pairwise categories exclude companies overlapping across all three sources.
+<tbody>
+
+<tr>
+<td>Total unique companies</td>
+<td>262,562</td>
+<td>267,446</td>
+<td>293,356</td>
+<td>318,159</td>
+<td>328,468</td>
+<td>333,145</td>
+<td>323,715</td>
+</tr>
+
+<tr>
+<td>Overlapping companies</td>
+<td>3,503</td>
+<td>3,682</td>
+<td>3,864</td>
+<td>4,049</td>
+<td>4,769</td>
+<td>4,816</td>
+<td>4,790</td>
+</tr>
+
+<tr>
+<td>% overlapping</td>
+<td>1.33%</td>
+<td>1.38%</td>
+<td>1.32%</td>
+<td>1.27%</td>
+<td>1.45%</td>
+<td>1.45%</td>
+<td>1.48%</td>
+</tr>
+
+<tr>
+<td colspan="8"><strong>Overlapping companies by source</strong></td>
+</tr>
+
+<tr>
+<td>Bloomberg</td>
+<td>1,859</td>
+<td>1,886</td>
+<td>1,953</td>
+<td>1,976</td>
+<td>2,385</td>
+<td>2,460</td>
+<td>2,454</td>
+</tr>
+
+<tr>
+<td>Equileap</td>
+<td>1,789</td>
+<td>1,948</td>
+<td>2,094</td>
+<td>2,266</td>
+<td>3,370</td>
+<td>3,415</td>
+<td>3,412</td>
+</tr>
+
+<tr>
+<td>Revelio</td>
+<td>3,431</td>
+<td>3,608</td>
+<td>3,787</td>
+<td>3,964</td>
+<td>4,297</td>
+<td>4,287</td>
+<td>4,245</td>
+</tr>
+
+<tr>
+<td colspan="8"><strong>Overlap between sources</strong></td>
+</tr>
+
+<tr>
+<td>Bloomberg + Equileap</td>
+<td>72</td>
+<td>74</td>
+<td>77</td>
+<td>85</td>
+<td>472</td>
+<td>529</td>
+<td>545</td>
+</tr>
+
+<tr>
+<td>Bloomberg + Revelio</td>
+<td>1,714</td>
+<td>1,734</td>
+<td>1,770</td>
+<td>1,783</td>
+<td>1,399</td>
+<td>1,401</td>
+<td>1,378</td>
+</tr>
+
+<tr>
+<td>Equileap + Revelio</td>
+<td>1,644</td>
+<td>1,796</td>
+<td>1,911</td>
+<td>2,073</td>
+<td>2,384</td>
+<td>2,356</td>
+<td>2,336</td>
+</tr>
+
+<tr>
+<td>All three</td>
+<td>73</td>
+<td>78</td>
+<td>106</td>
+<td>108</td>
+<td>514</td>
+<td>530</td>
+<td>531</td>
+</tr>
+
+<tr>
+<td>Number of countries</td>
+<td>90</td>
+<td>92</td>
+<td>93</td>
+<td>93</td>
+<td>96</td>
+<td>99</td>
+<td>100</td>
+</tr>
+
+<tr class="table-note-row">
+<td colspan="8">
+<strong>Note:</strong> The table presents the number of large companies identified as overlapping across data sources covering 2019–2025. Pairwise categories exclude companies overlapping across all three sources.
+</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
 
 The composition of overlapping large firms varies across countries. In 2025, 738 of 3,731 unique large firms in China appeared in at least two sources, compared with 529 of 33,323 in India and 164 of 19,939 in Brazil. Overlap was also distributed differently across source combinations, with Bloomberg–Equileap accounting for the largest exclusive pairwise overlap in China, while Bloomberg–Revelio Labs predominated in India and Brazil (Table 4).
 
 **Table 4. Large-Firm Coverage and Overlap by Country and Source Combination, 2025**
-::: {.table-responsive}
 
-| Metric | China | India | Brazil |
-|:---|---:|---:|---:|
-| Total unique companies | 3,731 | 33,323 | 19,939 |
-| Overlapping companies | 738 | 529 | 164 |
-| % overlapping | 19.78% | 1.59% | 0.82% |
-| **Overlapping companies by source** | | | |
-| Bloomberg | 730 | 443 | 138 |
-| Equileap | 599 | 240 | 65 |
-| Revelio | 347 | 517 | 157 |
-| **Overlap between sources** | | | |
-| Bloomberg + Equileap | 391 | 12 | 7 |
-| Bloomberg + Revelio | 139 | 289 | 99 |
-| Equileap + Revelio | 8 | 86 | 26 |
-| All three | 200 | 142 | 32 |
+<div class="table-responsive">
 
-:::
+<table class="table">
 
-**Note:** The table covers large firms with 50 or more employees in 2025. Unique firms are counted once across sources, while overlapping firms appear in at least two sources. Percentages represent the share of unique firms that overlap within each country. Source-specific counts include firms appearing in multiple sources, while pairwise combinations exclude firms appearing in all three sources, which are reported separately.
+<thead>
+<tr>
+<th>Metric</th>
+<th>China</th>
+<th>India</th>
+<th>Brazil</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Total unique companies</td>
+<td>3,731</td>
+<td>33,323</td>
+<td>19,939</td>
+</tr>
+
+<tr>
+<td>Overlapping companies</td>
+<td>738</td>
+<td>529</td>
+<td>164</td>
+</tr>
+
+<tr>
+<td>% overlapping</td>
+<td>19.78%</td>
+<td>1.59%</td>
+<td>0.82%</td>
+</tr>
+
+<tr>
+<td colspan="4"><strong>Overlapping companies by source</strong></td>
+</tr>
+
+<tr>
+<td>Bloomberg</td>
+<td>730</td>
+<td>443</td>
+<td>138</td>
+</tr>
+
+<tr>
+<td>Equileap</td>
+<td>599</td>
+<td>240</td>
+<td>65</td>
+</tr>
+
+<tr>
+<td>Revelio</td>
+<td>347</td>
+<td>517</td>
+<td>157</td>
+</tr>
+
+<tr>
+<td colspan="4"><strong>Overlap between sources</strong></td>
+</tr>
+
+<tr>
+<td>Bloomberg + Equileap</td>
+<td>391</td>
+<td>12</td>
+<td>7</td>
+</tr>
+
+<tr>
+<td>Bloomberg + Revelio</td>
+<td>139</td>
+<td>289</td>
+<td>99</td>
+</tr>
+
+<tr>
+<td>Equileap + Revelio</td>
+<td>8</td>
+<td>86</td>
+<td>26</td>
+</tr>
+
+<tr>
+<td>All three</td>
+<td>200</td>
+<td>142</td>
+<td>32</td>
+</tr>
+
+<tr class="table-note-row">
+<td colspan="4">
+<strong>Note:</strong> The table covers large firms with 50 or more employees in 2025. Unique firms are counted once across sources, while overlapping firms appear in at least two sources. Percentages represent the share of unique firms that overlap within each country. Source-specific counts include firms appearing in multiple sources, while pairwise combinations exclude firms appearing in all three sources, which are reported separately.
+</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
 
 ### 3.2 Cross-Source Comparability
 
@@ -307,35 +528,174 @@ Statistical comparisons further assess differences and agreement between Bloombe
 
 **Table 5. Statistical Comparison of Overlapping Indicators Across Data Sources, 2025**
 
-::: {.table-responsive}
+<div class="table-responsive">
 
-| Indicator | Country | Overlapping firms (n) | Difference (pp) | Agreement |
-|:---|:---|---:|---:|---:|
-| **Panel A. Continuous indicators** | | | | ICC |
-| Women executives | China | 297 | -0.5 | 0.71 |
-| | India | 54 | -3.2** | 0.73 |
-| | Brazil | 20 | -2.1 | 0.81 |
-| Women in senior management | China | 94 | 0.3 | 0.76 |
-| | India | 53 | 0.5 | 0.90 |
-| | Brazil | 20 | -0.7 | 0.78 |
-| Women on boards | China | 486 | -1.3** | 0.68 |
-| | India | 139 | -0.3 | 0.94 |
-| | Brazil | 29 | -0.9 | 0.86 |
-| **Panel B. Binary indicators** | | | | Cohen's kappa |
-| Gender pay gap disclosure | China | 539 | 3.0 | 0.63 |
-| | India | 145 | 0.7 | 0.80 |
-| | Brazil | 25 | 0.0 | 1.00 |
-| Woman CFO or equivalent | China | 153 | 1.3 | 0.87 |
-| | India | 140 | -0.7 | 0.94 |
-| | Brazil | 30 | 0.0 | 1.00 |
-| Woman chairperson | China | 550 | 0.0 | 0.79 |
-| | India | 143 | -0.7 | 0.95 |
-| | Brazil | 32 | 0.0 | 1.00 |
+<table class="table">
 
-:::
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Country</th>
+<th>Overlapping firms (n)</th>
+<th>Difference (pp)</th>
+<th>Agreement</th>
+</tr>
+</thead>
 
-**Note:** Differences are Bloomberg minus Equileap, in percentage points, among overlapping large firms with 50 or more employees in 2025. Agreement is measured using the intraclass correlation coefficient (ICC) for continuous indicators and Cohen's kappa (κ) for binary indicators. Statistical significance is based on Holm-adjusted p-values: \* p < 0.05, \*\* p < 0.01, \*\*\* p < 0.001.
+<tbody>
 
+<tr>
+<td colspan="4"><strong>Panel A. Continuous indicators</strong></td>
+<td>ICC</td>
+</tr>
+
+<tr>
+<td rowspan="3">Women executives</td>
+<td>China</td>
+<td>297</td>
+<td>-0.5</td>
+<td>0.71</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>54</td>
+<td>-3.2**</td>
+<td>0.73</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>20</td>
+<td>-2.1</td>
+<td>0.81</td>
+</tr>
+
+<tr>
+<td rowspan="3">Women in senior management</td>
+<td>China</td>
+<td>94</td>
+<td>0.3</td>
+<td>0.76</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>53</td>
+<td>0.5</td>
+<td>0.90</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>20</td>
+<td>-0.7</td>
+<td>0.78</td>
+</tr>
+
+<tr>
+<td rowspan="3">Women on boards</td>
+<td>China</td>
+<td>486</td>
+<td>-1.3**</td>
+<td>0.68</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>139</td>
+<td>-0.3</td>
+<td>0.94</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>29</td>
+<td>-0.9</td>
+<td>0.86</td>
+</tr>
+
+<tr>
+<td colspan="4"><strong>Panel B. Binary indicators</strong></td>
+<td>Cohen's kappa</td>
+</tr>
+
+<tr>
+<td rowspan="3">Gender pay gap disclosure</td>
+<td>China</td>
+<td>539</td>
+<td>3.0</td>
+<td>0.63</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>145</td>
+<td>0.7</td>
+<td>0.80</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>25</td>
+<td>0.0</td>
+<td>1.00</td>
+</tr>
+
+<tr>
+<td rowspan="3">Woman CFO or equivalent</td>
+<td>China</td>
+<td>153</td>
+<td>1.3</td>
+<td>0.87</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>140</td>
+<td>-0.7</td>
+<td>0.94</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>30</td>
+<td>0.0</td>
+<td>1.00</td>
+</tr>
+
+<tr>
+<td rowspan="3">Woman chairperson</td>
+<td>China</td>
+<td>550</td>
+<td>0.0</td>
+<td>0.79</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>143</td>
+<td>-0.7</td>
+<td>0.95</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>32</td>
+<td>0.0</td>
+<td>1.00</td>
+</tr>
+
+<tr class="table-note-row">
+<td colspan="5">
+<strong>Note:</strong> Differences are Bloomberg minus Equileap, in percentage points, among overlapping large firms with 50 or more employees in 2025. Agreement is measured using the intraclass correlation coefficient (ICC) for continuous indicators and Cohen's kappa (κ) for binary indicators. Statistical significance is based on Holm-adjusted p-values: * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001.
+</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
 
 ### 3.3 Robustness and Sensitivity Analysis
 
@@ -343,32 +703,164 @@ The sensitivity analysis examines whether alternative source-priority rules mate
 
 **Table 6. Sensitivity of Harmonized Estimates to Alternative Source-Priority Rules, 2025**
 
-::: {.table-responsive}
+<div class="table-responsive">
 
-| Indicator | Country | Bloomberg-first (%) | Equileap-first (%) | Change (pp) |
-|:---|:---|---:|---:|---:|
-| Women executives | China | 25.88 | 25.98 | 0.10 |
-| | India | 14.04 | 14.68 | 0.64 |
-| | Brazil | 24.63 | 25.07 | 0.45 |
-| Women in senior management | China | 23.50 | 23.44 | -0.06 |
-| | India | 11.31 | 11.13 | -0.18 |
-| | Brazil | 27.86 | 27.99 | 0.13 |
-| Women on boards | China | 21.76 | 22.09 | 0.32 |
-| | India | 20.02 | 20.12 | 0.10 |
-| | Brazil | 21.81 | 22.01 | 0.20 |
-| Gender pay gap disclosure | China | 6.19 | 5.45 | -0.74 |
-| | India | 96.99 | 96.79 | -0.20 |
-| | Brazil | 83.82 | 83.82 | 0.00 |
-| Woman CFO or equivalent | China | 29.36 | 29.13 | -0.22 |
-| | India | 6.16 | 6.37 | 0.21 |
-| | Brazil | 8.90 | 8.90 | 0.00 |
-| Woman chairperson | China | 6.47 | 6.47 | 0.00 |
-| | India | 5.70 | 5.91 | 0.21 |
-| | Brazil | 6.71 | 6.71 | 0.00 |
+<table class="table">
 
-:::
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Country</th>
+<th>Bloomberg-first (%)</th>
+<th>Equileap-first (%)</th>
+<th>Change (pp)</th>
+</tr>
+</thead>
 
-**Note:** Estimates cover large firms with 50 or more employees in 2025. Changes are calculated as Equileap-first minus Bloomberg-first, holding the unique company population constant.
+<tbody>
+
+<tr>
+<td rowspan="3">Women executives</td>
+<td>China</td>
+<td>25.88</td>
+<td>25.98</td>
+<td>0.10</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>14.04</td>
+<td>14.68</td>
+<td>0.64</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>24.63</td>
+<td>25.07</td>
+<td>0.45</td>
+</tr>
+
+<tr>
+<td rowspan="3">Women in senior management</td>
+<td>China</td>
+<td>23.50</td>
+<td>23.44</td>
+<td>-0.06</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>11.31</td>
+<td>11.13</td>
+<td>-0.18</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>27.86</td>
+<td>27.99</td>
+<td>0.13</td>
+</tr>
+
+<tr>
+<td rowspan="3">Women on boards</td>
+<td>China</td>
+<td>21.76</td>
+<td>22.09</td>
+<td>0.32</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>20.02</td>
+<td>20.12</td>
+<td>0.10</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>21.81</td>
+<td>22.01</td>
+<td>0.20</td>
+</tr>
+
+<tr>
+<td rowspan="3">Gender pay gap disclosure</td>
+<td>China</td>
+<td>6.19</td>
+<td>5.45</td>
+<td>-0.74</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>96.99</td>
+<td>96.79</td>
+<td>-0.20</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>83.82</td>
+<td>83.82</td>
+<td>0.00</td>
+</tr>
+
+<tr>
+<td rowspan="3">Woman CFO or equivalent</td>
+<td>China</td>
+<td>29.36</td>
+<td>29.13</td>
+<td>-0.22</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>6.16</td>
+<td>6.37</td>
+<td>0.21</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>8.90</td>
+<td>8.90</td>
+<td>0.00</td>
+</tr>
+
+<tr>
+<td rowspan="3">Woman chairperson</td>
+<td>China</td>
+<td>6.47</td>
+<td>6.47</td>
+<td>0.00</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>5.70</td>
+<td>5.91</td>
+<td>0.21</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>6.71</td>
+<td>6.71</td>
+<td>0.00</td>
+</tr>
+
+<tr class="table-note-row">
+<td colspan="5">
+<strong>Note:</strong> Estimates cover large firms with 50 or more employees in 2025. Changes are calculated as Equileap-first minus Bloomberg-first, holding the unique company population constant.
+</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
 
 ### 3.4 Limitations and Interpretation
 Several considerations are relevant when interpreting the harmonized indicators. The underlying datasets differ in their coverage and are not designed to provide nationally representative samples of companies . Bloomberg and Equileap primarily cover larger publicly listed companies, while Revelio Labs draws on professional-profile data with coverage varying across countries, sectors, occupations, and demographic groups. The harmonized estimates therefore describe the companies represented in the combined dataset rather than the entire population of companies within a country.
@@ -494,38 +986,148 @@ This note documents the methodology for harmonizing 11 overlapping gender indica
 
 **Table C.1: Pooled Cross-Source Agreement for Women's Employment Share, 2025**
 
-::: {.table-responsive}
+<div class="table-responsive">
 
-| Source pair | Overlapping firms | Mean difference (pp) | SD of differences (pp) | 95% limits of agreement (pp) |
-|:---|---:|---:|---:|:---|
-| Bloomberg–Equileap | 850 | +0.01 | 3.94 | -7.7 to +7.7 |
-| Revelio Labs–Equileap | 720 | -0.04 | 9.79 | -19.2 to +19.2 |
-| Revelio Labs–Bloomberg | 374 | -0.50 | 12.72 | -25.4 to +24.4 |
+<table class="table">
 
-:::
+<thead>
+<tr>
+<th>Source pair</th>
+<th>Overlapping firms</th>
+<th>Mean difference (pp)</th>
+<th>SD of differences (pp)</th>
+<th>95% limits of agreement (pp)</th>
+</tr>
+</thead>
 
-**Note:** Comparisons cover overlapping large firms with 50 or more employees across countries in 2025. Overlapping company counts vary by source pair. Differences are calculated as the first source minus the second, in percentage points; 95 percent limits of agreement equal the mean difference ±1.96 standard deviations.
+<tbody>
+
+<tr>
+<td>Bloomberg–Equileap</td>
+<td>850</td>
+<td>+0.01</td>
+<td>3.94</td>
+<td>-7.7 to +7.7</td>
+</tr>
+
+<tr>
+<td>Revelio Labs–Equileap</td>
+<td>720</td>
+<td>-0.04</td>
+<td>9.79</td>
+<td>-19.2 to +19.2</td>
+</tr>
+
+<tr>
+<td>Revelio Labs–Bloomberg</td>
+<td>374</td>
+<td>-0.50</td>
+<td>12.72</td>
+<td>-25.4 to +24.4</td>
+</tr>
+
+<tr class="table-note-row">
+<td colspan="5">
+<strong>Note:</strong> Comparisons cover overlapping large firms with 50 or more employees across countries in 2025. Overlapping company counts vary by source pair. Differences are calculated as the first source minus the second, in percentage points; 95 percent limits of agreement equal the mean difference ±1.96 standard deviations.
+</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
 
 **Table C.2: Distributional Sensitivity Under Alternative Source-Priority Rules, 2025**
 
-::: {.table-responsive}
+<div class="table-responsive">
 
-| Indicator | Country | Overlapping firms (n) | Maximum CDF difference (pp) | First-order stochastic dominance |
-|:---|:---|---:|---:|:---|
-| Women executives | China | 297 | 11.4 | None |
-| | India | 54 | 18.5 | Equileap dominates Bloomberg |
-| | Brazil | 20 | 25.0 | None |
-| Women in senior management | China | 94 | 5.3 | None |
-| | India | 53 | 7.5 | None |
-| | Brazil | 20 | 20.0 | None |
-| Women on boards | China | 486 | 14.4 | None |
-| | India | 139 | 8.6 | None |
-| | Brazil | 29 | 17.2 | None |
+<table class="table">
 
-:::
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Country</th>
+<th>Overlapping firms (n)</th>
+<th>Maximum CDF difference (pp)</th>
+<th>First-order stochastic dominance</th>
+</tr>
+</thead>
 
-**Note:** Comparisons cover overlapping large firms with 50 or more employees in 2025. Maximum CDF difference is the largest absolute difference between Bloomberg and Equileap cumulative distribution functions, expressed in percentage points. First-order stochastic dominance indicates that one source's cumulative distribution lies at or below the other across all observed values.
+<tbody>
 
+<tr>
+<td rowspan="3">Women executives</td>
+<td>China</td>
+<td>297</td>
+<td>11.4</td>
+<td>None</td>
+</tr>
 
+<tr>
+<td>India</td>
+<td>54</td>
+<td>18.5</td>
+<td>Equileap dominates Bloomberg</td>
+</tr>
 
-:::
+<tr>
+<td>Brazil</td>
+<td>20</td>
+<td>25.0</td>
+<td>None</td>
+</tr>
+
+<tr>
+<td rowspan="3">Women in senior management</td>
+<td>China</td>
+<td>94</td>
+<td>5.3</td>
+<td>None</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>53</td>
+<td>7.5</td>
+<td>None</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>20</td>
+<td>20.0</td>
+<td>None</td>
+</tr>
+
+<tr>
+<td rowspan="3">Women on boards</td>
+<td>China</td>
+<td>486</td>
+<td>14.4</td>
+<td>None</td>
+</tr>
+
+<tr>
+<td>India</td>
+<td>139</td>
+<td>8.6</td>
+<td>None</td>
+</tr>
+
+<tr>
+<td>Brazil</td>
+<td>29</td>
+<td>17.2</td>
+<td>None</td>
+</tr>
+
+<tr class="table-note-row">
+<td colspan="5">
+<strong>Note:</strong> Comparisons cover overlapping large firms with 50 or more employees in 2025. Maximum CDF difference is the largest absolute difference between Bloomberg and Equileap cumulative distribution functions, expressed in percentage points. First-order stochastic dominance indicates that one source's cumulative distribution lies at or below the other across all observed values.
+</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
