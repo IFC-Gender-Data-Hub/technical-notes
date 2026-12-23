@@ -1,57 +1,12 @@
 [
   {
-    "objectID": "harmonization.html#source-universe-and-coverage",
-    "href": "harmonization.html#source-universe-and-coverage",
-    "title": "Harmonization and Aggregation",
-    "section": "2 Source universe and coverage",
-    "text": "2 Source universe and coverage\nNote that each source (for example Revelio online professional profiles, Bloomberg listed firms) represents a specific universe, and aggregates describe that universe rather than the whole economy.",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Gender Data Hub | Technical Notes",
+    "section": "",
+    "text": "Gender Data Hub Technical Notes\n\n\nMethodological documentation supporting the World Bank Group’s Private Sector Gender & Inclusion Data Hub. These notes explain how indicators are selected, assessed, harmonized, and aggregated to support consistent and transparent data analysis.\n\n\n\nMethodological Notes\n\n\n\n\nIndicator Selection\n\n\nDescribes the framework for assessing and selecting indicators, including relevance, data quality, coverage, accessibility, and the approaches used to integrate different data sources into the Hub.\n\n Read Technical Note → \n\n\n\nHarmonization and Aggregation\n\n\nExplains the methodology for combining comparable firm-level gender indicators across data providers, including company matching, source-priority rules, aggregation, and cross-source comparability.\n\n Read Technical Note → \n\n\n\nGender Department, World Bank Group",
     "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#aggregation-rules",
-    "href": "harmonization.html#aggregation-rules",
-    "title": "Harmonization and Aggregation",
-    "section": "3 Aggregation rules",
-    "text": "3 Aggregation rules\n\n3.1 Shares and rates\nPool the weighted numerator and weighted denominator across the covered countries, then divide. This is identical to a denominator-weighted mean of country shares (Mahler et al. 2022).\n\n\n3.2 Means\nWeight country means by the relevant headcount: the group mean equals the sum of country totals over the sum of headcounts.\n\n\n3.3 Medians and percentiles\nCompute from the pooled weighted records (or stored weighted bins). Medians cannot be reconstructed from country medians.\n\n\n3.4 Representation ratios\nDecompose into the four underlying counts, pool each across countries, form the two shares at the target level, then take their ratio.",
-    "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#weighting-and-population-coverage-thresholds",
-    "href": "harmonization.html#weighting-and-population-coverage-thresholds",
-    "title": "Harmonization and Aggregation",
-    "section": "4 Weighting and population coverage thresholds",
-    "text": "4 Weighting and population coverage thresholds\nMeasure coverage by the share of the aggregate’s denominator (population or employment) covered, not by the count of countries, and apply a minimum coverage threshold per indicator, per year, and per aggregate.",
-    "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#time-series-construction",
-    "href": "harmonization.html#time-series-construction",
-    "title": "Harmonization and Aggregation",
-    "section": "5 Time-series construction",
-    "text": "5 Time-series construction\nHold the country sample consistent across years, use same-year weights for levels, and flag the most recent years where source coverage is still filling in.",
-    "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#references",
-    "href": "harmonization.html#references",
-    "title": "Harmonization and Aggregation",
-    "section": "6 References",
-    "text": "6 References\n\n\nMahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. When Is There Enough Data to Create a Global Statistic? Policy Research Working Paper No. 10034. World Bank.",
-    "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
+      "Home"
     ]
   },
   {
@@ -136,7 +91,7 @@
     "href": "indicator-selection.html#references",
     "title": "Choosing Private Sector Gender & Inclusion Data Hub Indicators: A Guide to Indicator Selection",
     "section": "References",
-    "text": "References\nBasel Committee on Banking Supervision. 2013. Principles for Effective Risk Data Aggregation and Risk Reporting (BCBS 239). Basel: Bank for International Settlements. Biemer, Paul P. 2010. “Total Survey Error: Design, Implementation, and Evaluation.” Public Opinion Quarterly 74 (5): 817–848. https://doi.org/10.1093/poq/nfq058. EDM Council. 2025. Data Management Capability Assessment Model (DCAM). New York: EDM Council. European Union. 2024. Regulation (EU) 2024/1689 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act). Brussels: European Parliament and Council of the European Union. Eurostat. 2017. European Statistics Code of Practice for the National Statistical Authorities and Eurostat (EU Statistical Authority). European Union. https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-02-18-142. Global Reporting Initiative (GRI). 2021. GRI Universal Standards. Amsterdam: GRI. IFRS Foundation. 2023. International Sustainability Disclosure Standards IFRS S1 and IFRS S2. London: IFRS Foundation. International Finance Corporation (IFC). 2023. IFC Roadmap 2030. Washington, DC: IFC. International Labour Organization (ILO). n.d. “Employment by Sex, Status in Employment and Establishment Size.” ILOSTAT. https://ilostat.ilo.org/topics/employment/. International Organization of Securities Commissions (IOSCO). 2013. Principles for Financial Benchmarks. Madrid: IOSCO. International Organization of Securities Commissions (IOSCO). 2021. Environmental, Social and Governance (ESG) Ratings and Data Products Providers. Madrid: IOSCO. Jolliffe, Dean, Daniel Gerszon Mahler, Malarvizhi Veerappan, Talip Kilic, and Philip Wollburg. 2023. “What Makes Public Sector Data Valuable for Development?” The World Bank Research Observer 38 (2): 325–346. National Institute of Standards and Technology (NIST). 2023. AI Risk Management Framework (AI RMF 1.0). Gaithersburg, MD: U.S. Department of Commerce. https://www.nist.gov/itl/ai-risk-management-framework. Organisation for Economic Co-operation and Development (OECD). 2011. Measuring Trust in Official Statistics. Paris: OECD Publishing. https://www.oecd.org/sdd/50027008.pdf. Statistics Canada. 2019. Statistics Canada Quality Guidelines. 6th ed. Ottawa: Statistics Canada. https://www150.statcan.gc.ca/n1/pub/12-539-x/12-539-x2019001-eng.htm. Task Force on Climate-related Financial Disclosures (TCFD). 2017. Final Report: Recommendations of the Task Force on Climate-related Financial Disclosures. Basel: Financial Stability Board. UK Office for National Statistics (UK ONS). 2020. A Government Data Quality Framework. London: Office for National Statistics. https://www.gov.uk/government/publications/the-government-data-quality-framework. United Nations. 2015. Sustainable Development Goal 5: Achieve Gender Equality and Empower All Women and Girls. New York: United Nations. United Nations. 2019. National Quality Assurance Frameworks Manual for Official Statistics. New York: United Nations Statistics Division. Welch, Matthew, Brian Stacy, Divyanshi Wadhwa, Umar Serajuddin, Thijs Benschop, Sinae Lee, Hiroko Maeda, and Ana Florina Pirlea. 2024. Choosing World Development Indicators: A Guide to Indicator Selection. Technical Note. Washington, DC: World Bank Group. World Bank. n.d. “Methodology.” Enterprise Surveys. https://www.enterprisesurveys.org/en/methodology. World Bank Group. 2024. World Bank Group Gender Strategy 2024–2030: Accelerate Gender Equality for a Sustainable, Resilient, and Inclusive Future. Washington, DC: World Bank Group.",
+    "text": "References\n\nBasel Committee on Banking Supervision. 2013. Principles for Effective Risk Data Aggregation and Risk Reporting (BCBS 239). Basel: Bank for International Settlements.\nBiemer, Paul P. 2010. “Total Survey Error: Design, Implementation, and Evaluation.” Public Opinion Quarterly 74 (5): 817–848. https://doi.org/10.1093/poq/nfq058.\nEDM Council. 2025. Data Management Capability Assessment Model (DCAM). New York: EDM Council.\nEuropean Union. 2024. Regulation (EU) 2024/1689 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act). Brussels: European Parliament and Council of the European Union.\nEurostat. 2017. European Statistics Code of Practice for the National Statistical Authorities and Eurostat (EU Statistical Authority). European Union. https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-02-18-142.\nGlobal Reporting Initiative (GRI). 2021. GRI Universal Standards. Amsterdam: GRI.\nIFRS Foundation. 2023. International Sustainability Disclosure Standards IFRS S1 and IFRS S2. London: IFRS Foundation.\nInternational Finance Corporation (IFC). 2023. IFC Roadmap 2030. Washington, DC: IFC.\nInternational Labour Organization (ILO). n.d. “Employment by Sex, Status in Employment and Establishment Size.” ILOSTAT. https://ilostat.ilo.org/topics/employment/.\nInternational Organization of Securities Commissions (IOSCO). 2013. Principles for Financial Benchmarks. Madrid: IOSCO.\nInternational Organization of Securities Commissions (IOSCO). 2021. Environmental, Social and Governance (ESG) Ratings and Data Products Providers. Madrid: IOSCO.\nJolliffe, Dean, Daniel Gerszon Mahler, Malarvizhi Veerappan, Talip Kilic, and Philip Wollburg. 2023. “What Makes Public Sector Data Valuable for Development?” The World Bank Research Observer 38 (2): 325–346.\nNational Institute of Standards and Technology (NIST). 2023. AI Risk Management Framework (AI RMF 1.0). Gaithersburg, MD: U.S. Department of Commerce. https://www.nist.gov/itl/ai-risk-management-framework.\nOrganisation for Economic Co-operation and Development (OECD). 2011. Measuring Trust in Official Statistics. Paris: OECD Publishing. https://www.oecd.org/sdd/50027008.pdf.\nStatistics Canada. 2019. Statistics Canada Quality Guidelines. 6th ed. Ottawa: Statistics Canada. https://www150.statcan.gc.ca/n1/pub/12-539-x/12-539-x2019001-eng.htm.\nTask Force on Climate-related Financial Disclosures (TCFD). 2017. Final Report: Recommendations of the Task Force on Climate-related Financial Disclosures. Basel: Financial Stability Board.\nUK Office for National Statistics (UK ONS). 2020. A Government Data Quality Framework. London: Office for National Statistics. https://www.gov.uk/government/publications/the-government-data-quality-framework.\nUnited Nations. 2015. Sustainable Development Goal 5: Achieve Gender Equality and Empower All Women and Girls. New York: United Nations.\nUnited Nations. 2019. National Quality Assurance Frameworks Manual for Official Statistics. New York: United Nations Statistics Division.\nWelch, Matthew, Brian Stacy, Divyanshi Wadhwa, Umar Serajuddin, Thijs Benschop, Sinae Lee, Hiroko Maeda, and Ana Florina Pirlea. 2024. Choosing World Development Indicators: A Guide to Indicator Selection. Technical Note. Washington, DC: World Bank Group.\nWorld Bank. n.d. “Methodology.” Enterprise Surveys. https://www.enterprisesurveys.org/en/methodology.\nWorld Bank Group. 2024. World Bank Group Gender Strategy 2024–2030: Accelerate Gender Equality for a Sustainable, Resilient, and Inclusive Future. Washington, DC: World Bank Group.",
     "crumbs": [
       "Notes",
       "Choosing Private Sector Gender & Inclusion Data Hub Indicators: A Guide to Indicator Selection"
@@ -154,13 +109,58 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Gender Data Hub | Technical Notes",
-    "section": "",
-    "text": "Gender Data Hub Technical Notes\n\n\nMethodological documentation supporting the World Bank Group’s Private Sector Gender & Inclusion Data Hub. These notes explain how indicators are selected, assessed, harmonized, and aggregated to support consistent and transparent data analysis.\n\n\n\nMethodological Notes\n\n\n\n\nIndicator Selection\n\n\nDescribes the framework for assessing and selecting indicators, including relevance, data quality, coverage, accessibility, and the approaches used to integrate different data sources into the Hub.\n\n Read Technical Note → \n\n\n\nHarmonization and Aggregation\n\n\nExplains the methodology for combining comparable firm-level gender indicators across data providers, including company matching, source-priority rules, aggregation, and cross-source comparability.\n\n Read Technical Note → \n\n\n\nGender Department, World Bank Group",
+    "objectID": "harmonization.html#source-universe-and-coverage",
+    "href": "harmonization.html#source-universe-and-coverage",
+    "title": "Harmonization and Aggregation",
+    "section": "2 Source universe and coverage",
+    "text": "2 Source universe and coverage\nNote that each source (for example Revelio online professional profiles, Bloomberg listed firms) represents a specific universe, and aggregates describe that universe rather than the whole economy.",
     "crumbs": [
-      "Home"
+      "Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#aggregation-rules",
+    "href": "harmonization.html#aggregation-rules",
+    "title": "Harmonization and Aggregation",
+    "section": "3 Aggregation rules",
+    "text": "3 Aggregation rules\n\n3.1 Shares and rates\nPool the weighted numerator and weighted denominator across the covered countries, then divide. This is identical to a denominator-weighted mean of country shares (Mahler et al. 2022).\n\n\n3.2 Means\nWeight country means by the relevant headcount: the group mean equals the sum of country totals over the sum of headcounts.\n\n\n3.3 Medians and percentiles\nCompute from the pooled weighted records (or stored weighted bins). Medians cannot be reconstructed from country medians.\n\n\n3.4 Representation ratios\nDecompose into the four underlying counts, pool each across countries, form the two shares at the target level, then take their ratio.",
+    "crumbs": [
+      "Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#weighting-and-population-coverage-thresholds",
+    "href": "harmonization.html#weighting-and-population-coverage-thresholds",
+    "title": "Harmonization and Aggregation",
+    "section": "4 Weighting and population coverage thresholds",
+    "text": "4 Weighting and population coverage thresholds\nMeasure coverage by the share of the aggregate’s denominator (population or employment) covered, not by the count of countries, and apply a minimum coverage threshold per indicator, per year, and per aggregate.",
+    "crumbs": [
+      "Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#time-series-construction",
+    "href": "harmonization.html#time-series-construction",
+    "title": "Harmonization and Aggregation",
+    "section": "5 Time-series construction",
+    "text": "5 Time-series construction\nHold the country sample consistent across years, use same-year weights for levels, and flag the most recent years where source coverage is still filling in.",
+    "crumbs": [
+      "Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#references",
+    "href": "harmonization.html#references",
+    "title": "Harmonization and Aggregation",
+    "section": "6 References",
+    "text": "6 References\n\n\nMahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. When Is There Enough Data to Create a Global Statistic? Policy Research Working Paper No. 10034. World Bank.",
+    "crumbs": [
+      "Notes",
+      "Harmonization and Aggregation"
     ]
   }
 ]
