@@ -63,6 +63,23 @@ main.content h3 {
   margin-top: 2rem;
 }
 
+/* References */
+.references-list p {
+  padding-left: 2em;
+  text-indent: -2em;
+  margin-bottom: 1rem;
+  line-height: 1.65;
+}
+
+.references-list a {
+  color: #007DBA;
+  overflow-wrap: anywhere;
+}
+
+.references-list a:hover {
+  text-decoration: underline;
+}
+
 /* Table of contents */
 #TOC {
   font-size: 0.9rem;
@@ -394,28 +411,53 @@ The WBG Private Sector Gender & Inclusion Data Hub is designed to bring together
 
 ## References {.unnumbered}
 
-Basel Committee on Banking Supervision. 2013. Principles for Effective Risk Data Aggregation and Risk Reporting (BCBS 239). Basel: Bank for International Settlements.
-Biemer, Paul P. 2010. “Total Survey Error: Design, Implementation, and Evaluation.” Public Opinion Quarterly 74 (5): 817–848. https://doi.org/10.1093/poq/nfq058.
-EDM Council. 2025. Data Management Capability Assessment Model (DCAM). New York: EDM Council.
-European Union. 2024. Regulation (EU) 2024/1689 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act). Brussels: European Parliament and Council of the European Union.
-Eurostat. 2017. European Statistics Code of Practice for the National Statistical Authorities and Eurostat (EU Statistical Authority). European Union. https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-02-18-142.
-Global Reporting Initiative (GRI). 2021. GRI Universal Standards. Amsterdam: GRI.
-IFRS Foundation. 2023. International Sustainability Disclosure Standards IFRS S1 and IFRS S2. London: IFRS Foundation.
-International Finance Corporation (IFC). 2023. IFC Roadmap 2030. Washington, DC: IFC.
-International Labour Organization (ILO). n.d. “Employment by Sex, Status in Employment and Establishment Size.” ILOSTAT. https://ilostat.ilo.org/topics/employment/.
-International Organization of Securities Commissions (IOSCO). 2013. Principles for Financial Benchmarks. Madrid: IOSCO.
-International Organization of Securities Commissions (IOSCO). 2021. Environmental, Social and Governance (ESG) Ratings and Data Products Providers. Madrid: IOSCO.
-Jolliffe, Dean, Daniel Gerszon Mahler, Malarvizhi Veerappan, Talip Kilic, and Philip Wollburg. 2023. “What Makes Public Sector Data Valuable for Development?” The World Bank Research Observer 38 (2): 325–346.
-National Institute of Standards and Technology (NIST). 2023. AI Risk Management Framework (AI RMF 1.0). Gaithersburg, MD: U.S. Department of Commerce. https://www.nist.gov/itl/ai-risk-management-framework.
-Organisation for Economic Co-operation and Development (OECD). 2011. Measuring Trust in Official Statistics. Paris: OECD Publishing. https://www.oecd.org/sdd/50027008.pdf.
-Statistics Canada. 2019. Statistics Canada Quality Guidelines. 6th ed. Ottawa: Statistics Canada. https://www150.statcan.gc.ca/n1/pub/12-539-x/12-539-x2019001-eng.htm.
-Task Force on Climate-related Financial Disclosures (TCFD). 2017. Final Report: Recommendations of the Task Force on Climate-related Financial Disclosures. Basel: Financial Stability Board.
-UK Office for National Statistics (UK ONS). 2020. A Government Data Quality Framework. London: Office for National Statistics. https://www.gov.uk/government/publications/the-government-data-quality-framework.
-United Nations. 2015. Sustainable Development Goal 5: Achieve Gender Equality and Empower All Women and Girls. New York: United Nations.
-United Nations. 2019. National Quality Assurance Frameworks Manual for Official Statistics. New York: United Nations Statistics Division.
-Welch, Matthew, Brian Stacy, Divyanshi Wadhwa, Umar Serajuddin, Thijs Benschop, Sinae Lee, Hiroko Maeda, and Ana Florina Pirlea. 2024. Choosing World Development Indicators: A Guide to Indicator Selection. Technical Note. Washington, DC: World Bank Group.
-World Bank. n.d. “Methodology.” Enterprise Surveys. https://www.enterprisesurveys.org/en/methodology.
-World Bank Group. 2024. World Bank Group Gender Strategy 2024–2030: Accelerate Gender Equality for a Sustainable, Resilient, and Inclusive Future. Washington, DC: World Bank Group.
+::: {.references-list}
+
+Basel Committee on Banking Supervision. 2013. *Principles for Effective Risk Data Aggregation and Risk Reporting (BCBS 239).* Basel: Bank for International Settlements.
+
+Biemer, Paul P. 2010. “Total Survey Error: Design, Implementation, and Evaluation.” *Public Opinion Quarterly* 74 (5): 817–848. <https://doi.org/10.1093/poq/nfq058>.
+
+EDM Council. 2025. *Data Management Capability Assessment Model (DCAM).* New York: EDM Council.
+
+European Union. 2024. *Regulation (EU) 2024/1689 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act).* Brussels: European Parliament and Council of the European Union.
+
+Eurostat. 2017. *European Statistics Code of Practice for the National Statistical Authorities and Eurostat (EU Statistical Authority).* European Union. <https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-02-18-142>.
+
+Global Reporting Initiative (GRI). 2021. *GRI Universal Standards.* Amsterdam: GRI.
+
+IFRS Foundation. 2023. *International Sustainability Disclosure Standards IFRS S1 and IFRS S2.* London: IFRS Foundation.
+
+International Finance Corporation (IFC). 2023. *IFC Roadmap 2030.* Washington, DC: IFC.
+
+International Labour Organization (ILO). n.d. “Employment by Sex, Status in Employment and Establishment Size.” ILOSTAT. <https://ilostat.ilo.org/topics/employment/>.
+
+International Organization of Securities Commissions (IOSCO). 2013. *Principles for Financial Benchmarks.* Madrid: IOSCO.
+
+International Organization of Securities Commissions (IOSCO). 2021. *Environmental, Social and Governance (ESG) Ratings and Data Products Providers.* Madrid: IOSCO.
+
+Jolliffe, Dean, Daniel Gerszon Mahler, Malarvizhi Veerappan, Talip Kilic, and Philip Wollburg. 2023. “What Makes Public Sector Data Valuable for Development?” *The World Bank Research Observer* 38 (2): 325–346.
+
+National Institute of Standards and Technology (NIST). 2023. *AI Risk Management Framework (AI RMF 1.0).* Gaithersburg, MD: U.S. Department of Commerce. <https://www.nist.gov/itl/ai-risk-management-framework>.
+
+Organisation for Economic Co-operation and Development (OECD). 2011. *Measuring Trust in Official Statistics.* Paris: OECD Publishing. <https://www.oecd.org/sdd/50027008.pdf>.
+
+Statistics Canada. 2019. *Statistics Canada Quality Guidelines.* 6th ed. Ottawa: Statistics Canada. <https://www150.statcan.gc.ca/n1/pub/12-539-x/12-539-x2019001-eng.htm>.
+
+Task Force on Climate-related Financial Disclosures (TCFD). 2017. *Final Report: Recommendations of the Task Force on Climate-related Financial Disclosures.* Basel: Financial Stability Board.
+
+UK Office for National Statistics (UK ONS). 2020. *A Government Data Quality Framework.* London: Office for National Statistics. <https://www.gov.uk/government/publications/the-government-data-quality-framework>.
+
+United Nations. 2015. *Sustainable Development Goal 5: Achieve Gender Equality and Empower All Women and Girls.* New York: United Nations.
+
+United Nations. 2019. *National Quality Assurance Frameworks Manual for Official Statistics.* New York: United Nations Statistics Division.
+
+Welch, Matthew, Brian Stacy, Divyanshi Wadhwa, Umar Serajuddin, Thijs Benschop, Sinae Lee, Hiroko Maeda, and Ana Florina Pirlea. 2024. *Choosing World Development Indicators: A Guide to Indicator Selection.* Technical Note. Washington, DC: World Bank Group.
+
+World Bank. n.d. “Methodology.” Enterprise Surveys. <https://www.enterprisesurveys.org/en/methodology>.
+
+World Bank Group. 2024. *World Bank Group Gender Strategy 2024–2030: Accelerate Gender Equality for a Sustainable, Resilient, and Inclusive Future.* Washington, DC: World Bank Group.
+
+:::
 
 
 ## Appendix {.unnumbered}
