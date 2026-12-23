@@ -5,9 +5,6 @@ subtitle: "Technical note"
 author:
   - name: "Gender Department, World Bank Group"
 
-date: last-modified
-date-format: "MMMM D, YYYY"
-
 format:
   html:
     theme: cosmo
