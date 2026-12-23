@@ -1,12 +1,57 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Gender Data Hub | Technical Notes",
-    "section": "",
-    "text": "Gender Data Hub Technical Notes\n\n\nMethodological documentation supporting the World Bank Group’s Private Sector Gender & Inclusion Data Hub. These notes explain how indicators are selected, assessed, harmonized, and aggregated to support consistent and transparent data analysis.\n\n\n\nMethodological Notes\n\n\n\n\nIndicator Selection\n\n\nDescribes the framework for assessing and selecting indicators, including relevance, data quality, coverage, accessibility, and the approaches used to integrate different data sources into the Hub.\n\n Read Technical Note → \n\n\n\nHarmonization and Aggregation\n\n\nExplains the methodology for combining comparable firm-level gender indicators across data providers, including company matching, source-priority rules, aggregation, and cross-source comparability.\n\n Read Technical Note → \n\n\n\nGender Department, World Bank Group",
+    "objectID": "harmonization.html#source-universe-and-coverage",
+    "href": "harmonization.html#source-universe-and-coverage",
+    "title": "Harmonization and Aggregation",
+    "section": "2 Source universe and coverage",
+    "text": "2 Source universe and coverage\nNote that each source (for example Revelio online professional profiles, Bloomberg listed firms) represents a specific universe, and aggregates describe that universe rather than the whole economy.",
     "crumbs": [
-      "Home"
+      "Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#aggregation-rules",
+    "href": "harmonization.html#aggregation-rules",
+    "title": "Harmonization and Aggregation",
+    "section": "3 Aggregation rules",
+    "text": "3 Aggregation rules\n\n3.1 Shares and rates\nPool the weighted numerator and weighted denominator across the covered countries, then divide. This is identical to a denominator-weighted mean of country shares (Mahler et al. 2022).\n\n\n3.2 Means\nWeight country means by the relevant headcount: the group mean equals the sum of country totals over the sum of headcounts.\n\n\n3.3 Medians and percentiles\nCompute from the pooled weighted records (or stored weighted bins). Medians cannot be reconstructed from country medians.\n\n\n3.4 Representation ratios\nDecompose into the four underlying counts, pool each across countries, form the two shares at the target level, then take their ratio.",
+    "crumbs": [
+      "Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#weighting-and-population-coverage-thresholds",
+    "href": "harmonization.html#weighting-and-population-coverage-thresholds",
+    "title": "Harmonization and Aggregation",
+    "section": "4 Weighting and population coverage thresholds",
+    "text": "4 Weighting and population coverage thresholds\nMeasure coverage by the share of the aggregate’s denominator (population or employment) covered, not by the count of countries, and apply a minimum coverage threshold per indicator, per year, and per aggregate.",
+    "crumbs": [
+      "Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#time-series-construction",
+    "href": "harmonization.html#time-series-construction",
+    "title": "Harmonization and Aggregation",
+    "section": "5 Time-series construction",
+    "text": "5 Time-series construction\nHold the country sample consistent across years, use same-year weights for levels, and flag the most recent years where source coverage is still filling in.",
+    "crumbs": [
+      "Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#references",
+    "href": "harmonization.html#references",
+    "title": "Harmonization and Aggregation",
+    "section": "6 References",
+    "text": "6 References\n\n\nMahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. When Is There Enough Data to Create a Global Statistic? Policy Research Working Paper No. 10034. World Bank.",
+    "crumbs": [
+      "Notes",
+      "Harmonization and Aggregation"
     ]
   },
   {
@@ -109,58 +154,13 @@
     ]
   },
   {
-    "objectID": "harmonization.html#source-universe-and-coverage",
-    "href": "harmonization.html#source-universe-and-coverage",
-    "title": "Harmonization and Aggregation",
-    "section": "2 Source universe and coverage",
-    "text": "2 Source universe and coverage\nNote that each source (for example Revelio online professional profiles, Bloomberg listed firms) represents a specific universe, and aggregates describe that universe rather than the whole economy.",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Gender Data Hub | Technical Notes",
+    "section": "",
+    "text": "Gender Data Hub Technical Notes\n\n\nMethodological documentation supporting the World Bank Group’s Private Sector Gender & Inclusion Data Hub. These notes explain how indicators are selected, assessed, harmonized, and aggregated to support consistent and transparent data analysis.\n\n\n\nMethodological Notes\n\n\n\n\nIndicator Selection\n\n\nDescribes the framework for assessing and selecting indicators, including relevance, data quality, coverage, accessibility, and the approaches used to integrate different data sources into the Hub.\n\n Read Technical Note → \n\n\n\nHarmonization and Aggregation\n\n\nExplains the methodology for combining comparable firm-level gender indicators across data providers, including company matching, source-priority rules, aggregation, and cross-source comparability.\n\n Read Technical Note → \n\n\n\nGender Department, World Bank Group",
     "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#aggregation-rules",
-    "href": "harmonization.html#aggregation-rules",
-    "title": "Harmonization and Aggregation",
-    "section": "3 Aggregation rules",
-    "text": "3 Aggregation rules\n\n3.1 Shares and rates\nPool the weighted numerator and weighted denominator across the covered countries, then divide. This is identical to a denominator-weighted mean of country shares (Mahler et al. 2022).\n\n\n3.2 Means\nWeight country means by the relevant headcount: the group mean equals the sum of country totals over the sum of headcounts.\n\n\n3.3 Medians and percentiles\nCompute from the pooled weighted records (or stored weighted bins). Medians cannot be reconstructed from country medians.\n\n\n3.4 Representation ratios\nDecompose into the four underlying counts, pool each across countries, form the two shares at the target level, then take their ratio.",
-    "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#weighting-and-population-coverage-thresholds",
-    "href": "harmonization.html#weighting-and-population-coverage-thresholds",
-    "title": "Harmonization and Aggregation",
-    "section": "4 Weighting and population coverage thresholds",
-    "text": "4 Weighting and population coverage thresholds\nMeasure coverage by the share of the aggregate’s denominator (population or employment) covered, not by the count of countries, and apply a minimum coverage threshold per indicator, per year, and per aggregate.",
-    "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#time-series-construction",
-    "href": "harmonization.html#time-series-construction",
-    "title": "Harmonization and Aggregation",
-    "section": "5 Time-series construction",
-    "text": "5 Time-series construction\nHold the country sample consistent across years, use same-year weights for levels, and flag the most recent years where source coverage is still filling in.",
-    "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#references",
-    "href": "harmonization.html#references",
-    "title": "Harmonization and Aggregation",
-    "section": "6 References",
-    "text": "6 References\n\n\nMahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. When Is There Enough Data to Create a Global Statistic? Policy Research Working Paper No. 10034. World Bank.",
-    "crumbs": [
-      "Notes",
-      "Harmonization and Aggregation"
+      "Home"
     ]
   }
 ]
