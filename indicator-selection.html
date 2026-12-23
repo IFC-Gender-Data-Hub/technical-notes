@@ -6,10 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Gender Data Team, World Bank Group / IFC">
+<meta name="author" content="Gender Department, World Bank Group">
 <meta name="dcterms.date" content="2026-12-23">
 
-<title>Indicator Selection – Gender Data Technical Notes</title>
+<title>Selecting Indicators for the Gender Data Hub: A Methodological Guide – Gender Data Technical Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -28,26 +28,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -95,6 +76,7 @@ div.csl-indent {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -109,7 +91,7 @@ div.csl-indent {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Notes</a></li><li class="breadcrumb-item"><a href="./indicator-selection.html">Indicator Selection</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Notes</a></li><li class="breadcrumb-item"><a href="./indicator-selection.html">Selecting Indicators for the Gender Data Hub: A Methodological Guide</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -149,7 +131,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./indicator-selection.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Indicator Selection</span></a>
+ <span class="menu-text">Selecting Indicators for the Gender Data Hub: A Methodological Guide</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -162,32 +144,45 @@ div.csl-indent {
   </li>
     </ul>
     </div>
+    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Contents</h2>
+   
+  <ul>
+  <li><a href="#abstract" id="toc-abstract" class="nav-link active" data-scroll-target="#abstract">Abstract</a></li>
+  <li><a href="#i.-introduction" id="toc-i.-introduction" class="nav-link" data-scroll-target="#i.-introduction">I. Introduction</a></li>
+  <li><a href="#ii.-framework-for-assessing-indicators" id="toc-ii.-framework-for-assessing-indicators" class="nav-link" data-scroll-target="#ii.-framework-for-assessing-indicators">II. Framework for Assessing Indicators</a>
+  <ul class="collapse">
+  <li><a href="#quantitative-criteria-for-inclusion" id="toc-quantitative-criteria-for-inclusion" class="nav-link" data-scroll-target="#quantitative-criteria-for-inclusion">2.1 Quantitative Criteria for Inclusion</a></li>
+  <li><a href="#qualitative-criteria-for-inclusion" id="toc-qualitative-criteria-for-inclusion" class="nav-link" data-scroll-target="#qualitative-criteria-for-inclusion">2.2 Qualitative Criteria for Inclusion</a></li>
+  <li><a href="#indicator-assessment-and-decision-making-process" id="toc-indicator-assessment-and-decision-making-process" class="nav-link" data-scroll-target="#indicator-assessment-and-decision-making-process">2.3 Indicator Assessment and Decision-Making Process</a></li>
+  </ul></li>
+  <li><a href="#iii.-data-integration-and-indicator-presentation" id="toc-iii.-data-integration-and-indicator-presentation" class="nav-link" data-scroll-target="#iii.-data-integration-and-indicator-presentation">III. Data Integration and Indicator Presentation</a>
+  <ul class="collapse">
+  <li><a href="#linked-indicators" id="toc-linked-indicators" class="nav-link" data-scroll-target="#linked-indicators">3.1 Linked Indicators</a></li>
+  <li><a href="#public-indicators-processed-internally" id="toc-public-indicators-processed-internally" class="nav-link" data-scroll-target="#public-indicators-processed-internally">3.2 Public Indicators Processed Internally</a></li>
+  <li><a href="#internally-processed-proprietary-indicators" id="toc-internally-processed-proprietary-indicators" class="nav-link" data-scroll-target="#internally-processed-proprietary-indicators">3.3 Internally Processed Proprietary Indicators</a></li>
+  <li><a href="#indicators-for-country-and-sector-pages" id="toc-indicators-for-country-and-sector-pages" class="nav-link" data-scroll-target="#indicators-for-country-and-sector-pages">3.4 Indicators for Country and Sector Pages</a></li>
+  <li><a href="#sector-and-firm-size-classification" id="toc-sector-and-firm-size-classification" class="nav-link" data-scroll-target="#sector-and-firm-size-classification">3.5 Sector and Firm-Size Classification</a></li>
+  <li><a href="#classification-crosswalks" id="toc-classification-crosswalks" class="nav-link" data-scroll-target="#classification-crosswalks">3.6 Classification Crosswalks</a></li>
+  <li><a href="#internal--and-external-facing-components" id="toc-internal--and-external-facing-components" class="nav-link" data-scroll-target="#internal--and-external-facing-components">3.7 Internal- and External-Facing Components</a></li>
+  <li><a href="#governance-quality-assurance-and-transparency" id="toc-governance-quality-assurance-and-transparency" class="nav-link" data-scroll-target="#governance-quality-assurance-and-transparency">3.8 Governance, Quality Assurance, and Transparency</a></li>
+  </ul></li>
+  <li><a href="#iv.-applications-of-the-indicator-selection-criteria" id="toc-iv.-applications-of-the-indicator-selection-criteria" class="nav-link" data-scroll-target="#iv.-applications-of-the-indicator-selection-criteria">IV. Applications of the Indicator Selection Criteria</a></li>
+  <li><a href="#v.-conclusion" id="toc-v.-conclusion" class="nav-link" data-scroll-target="#v.-conclusion">V. Conclusion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/indicator-selection.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction"><span class="header-section-number">1</span> Introduction</a></li>
-  <li><a href="#framework-for-assessing-indicators" id="toc-framework-for-assessing-indicators" class="nav-link" data-scroll-target="#framework-for-assessing-indicators"><span class="header-section-number">2</span> Framework for assessing indicators</a>
-  <ul class="collapse">
-  <li><a href="#quantitative-criteria" id="toc-quantitative-criteria" class="nav-link" data-scroll-target="#quantitative-criteria"><span class="header-section-number">2.1</span> Quantitative criteria</a></li>
-  <li><a href="#qualitative-criteria" id="toc-qualitative-criteria" class="nav-link" data-scroll-target="#qualitative-criteria"><span class="header-section-number">2.2</span> Qualitative criteria</a></li>
-  </ul></li>
-  <li><a href="#sources" id="toc-sources" class="nav-link" data-scroll-target="#sources"><span class="header-section-number">3</span> Sources</a></li>
-  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">4</span> Conclusion</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">5</span> References</a></li>
-  </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/indicator-selection.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div><div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="indicator-selection.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Notes</a></li><li class="breadcrumb-item"><a href="./indicator-selection.html">Indicator Selection</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Notes</a></li><li class="breadcrumb-item"><a href="./indicator-selection.html">Selecting Indicators for the Gender Data Hub: A Methodological Guide</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Indicator Selection</h1>
+<h1 class="title">Selecting Indicators for the Gender Data Hub: A Methodological Guide</h1>
 <p class="subtitle lead">Technical note</p>
 </div>
 
@@ -198,7 +193,7 @@ div.csl-indent {
     <div>
     <div class="quarto-title-meta-heading">Author</div>
     <div class="quarto-title-meta-contents">
-             <p>Gender Data Team, World Bank Group / IFC </p>
+             <p>Gender Department, World Bank Group </p>
           </div>
   </div>
     
@@ -212,43 +207,352 @@ div.csl-indent {
     
   </div>
   
-<div>
-  <div class="abstract">
-    <div class="block-title">Abstract</div>
-    <p>One-paragraph summary of the criteria used to select indicators for the Gender Data Hub, and the process for adding or retiring them.</p>
-  </div>
-</div>
 
 
 </header>
 
 
-<section id="introduction" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="introduction"><span class="header-section-number">1</span> Introduction</h2>
-<p>State the purpose of the note and the scope of the indicator set.</p>
-</section>
-<section id="framework-for-assessing-indicators" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="framework-for-assessing-indicators"><span class="header-section-number">2</span> Framework for assessing indicators</h2>
-<section id="quantitative-criteria" class="level3" data-number="2.1">
-<h3 data-number="2.1" class="anchored" data-anchor-id="quantitative-criteria"><span class="header-section-number">2.1</span> Quantitative criteria</h3>
-<p>Coverage, frequency, timeliness, and comparability thresholds an indicator must meet before it is published at a given level of aggregation.</p>
-</section>
-<section id="qualitative-criteria" class="level3" data-number="2.2">
-<h3 data-number="2.2" class="anchored" data-anchor-id="qualitative-criteria"><span class="header-section-number">2.2</span> Qualitative criteria</h3>
-<p>Relevance to the private-sector gender agenda, interpretability, and source credibility.</p>
-</section>
-</section>
-<section id="sources" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="sources"><span class="header-section-number">3</span> Sources</h2>
-<p>Describe the source universe (for example Revelio, Bloomberg, Enterprise Surveys) and what each covers.</p>
-</section>
-<section id="conclusion" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">4</span> Conclusion</h2>
-</section>
-<section id="references" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="references"><span class="header-section-number">5</span> References</h2>
-<div id="refs" role="list">
+<style>
 
+/* Overall content */
+main.content {
+  max-width: 900px;
+  line-height: 1.75;
+  font-size: 1rem;
+}
+
+/* Title */
+.quarto-title h1.title {
+  color: #183B68;
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 15px;
+}
+
+/* Subtitle */
+.quarto-title .subtitle {
+  color: #526477;
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+/* Headings */
+main.content h2 {
+  color: #183B68;
+  font-size: 1.65rem;
+  font-weight: 650;
+  margin-top: 2.8rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+main.content h3 {
+  color: #007DBA;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 2rem;
+}
+
+/* Table of contents */
+#TOC {
+  font-size: 0.9rem;
+}
+
+#TOC a {
+  color: #425466;
+  text-decoration: none;
+}
+
+#TOC a:hover,
+#TOC .active {
+  color: #007DBA;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  font-size: 0.9rem;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #edf5fa;
+}
+
+th {
+  color: #183B68;
+  font-weight: 650;
+}
+
+td, th {
+  padding: 10px;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Figures */
+.quarto-figure {
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.quarto-figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Links */
+a {
+  color: #007DBA;
+}
+
+a:hover {
+  color: #005F91;
+}
+
+/* Download button */
+.pdf-download {
+  margin: 25px 0 35px;
+}
+
+.pdf-download a {
+  display: inline-block;
+  background-color: #007DBA;
+  color: #ffffff !important;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.pdf-download a:hover {
+  background-color: #005F91;
+}
+
+/* Navigation links */
+.note-navigation {
+  margin: 30px 0;
+  padding: 15px 0;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+.note-footer {
+  text-align: center;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 50px;
+  padding: 25px 10px;
+  color: #6b7785;
+  font-size: 0.88rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  main.content {
+    font-size: 0.95rem;
+  }
+
+  .quarto-title h1.title {
+    font-size: 1.8rem;
+  }
+
+  main.content h2 {
+    font-size: 1.4rem;
+  }
+}
+
+</style>
+<div class="note-navigation">
+<p><a href="./index.html">← Technical Notes Home</a> | <a href="./harmonization.html">Harmonization and Aggregation</a></p>
+</div>
+<div class="pdf-download">
+<p><a href="files/indicator-selection.pdf">↓ Download Technical Note (PDF)</a></p>
+</div>
+<section id="abstract" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="abstract">Abstract</h2>
+<p>The World Bank Group’s Private Sector Gender &amp; Inclusion Data Hub is designed to bring together and disseminate gender-disaggregated and inclusion-relevant indicators focused on private-sector outcomes.</p>
+<p>The Hub integrates indicators from public sources, including World Bank Enterprise Surveys (WBES), proprietary data providers such as Bloomberg, Equileap, Revelio Labs, and Tracxn, and IFC internal systems through a hybrid internal–external architecture that balances accessibility, analytical depth, and data governance.</p>
+<p>This document outlines the indicator selection framework, including the quantitative and qualitative criteria used to assess indicator suitability, the role of consultation in validating selections, and the approaches for linking, internally processing, and harmonizing indicators where appropriate. It also describes the treatment of harmonized and source-specific estimates across the Hub’s internal- and external-facing components.</p>
+<p>The framework supports consistent, transparent, and well-documented indicator selection to inform IFC operations, benchmarking, and broader private-sector gender analysis.</p>
+</section>
+<section id="i.-introduction" class="level2">
+<h2 class="anchored" data-anchor-id="i.-introduction">I. Introduction</h2>
+<p>The World Bank Group’s Private Sector Gender &amp; Inclusion Data Hub (hereafter, the Hub) is designed to bring together gender-disaggregated and inclusion-relevant indicators focused on private-sector outcomes.</p>
+<p>The Hub aims to support IFC operational teams and external stakeholders, including investors, financial institutions, MSMEs, corporations, development partners, and researchers, seeking actionable data for decision-making and benchmarking.</p>
+<p>By providing country-level indicators with sector, firm-size, and other relevant disaggregations where available, the Hub supports more granular analysis of gender and economic inclusion in the private sector.</p>
+<p>[PASTE REMAINING INTRODUCTION PARAGRAPHS]</p>
+</section>
+<section id="ii.-framework-for-assessing-indicators" class="level2">
+<h2 class="anchored" data-anchor-id="ii.-framework-for-assessing-indicators">II. Framework for Assessing Indicators</h2>
+<p>The Hub applies a structured indicator assessment framework to support consistent and transparent decisions regarding indicator inclusion.</p>
+<p>The framework considers quantitative and qualitative criteria, recognizing that indicator suitability depends on analytical relevance, data availability, methodological quality, and intended use.</p>
+<section id="quantitative-criteria-for-inclusion" class="level3">
+<h3 class="anchored" data-anchor-id="quantitative-criteria-for-inclusion">2.1 Quantitative Criteria for Inclusion</h3>
+<p>[PASTE FINAL QUANTITATIVE CRITERIA]</p>
+<p>[INSERT TABLE 1: INDICATOR ASSESSMENT CRITERIA]</p>
+</section>
+<section id="qualitative-criteria-for-inclusion" class="level3">
+<h3 class="anchored" data-anchor-id="qualitative-criteria-for-inclusion">2.2 Qualitative Criteria for Inclusion</h3>
+<p>[PASTE FINAL QUALITATIVE CRITERIA]</p>
+</section>
+<section id="indicator-assessment-and-decision-making-process" class="level3">
+<h3 class="anchored" data-anchor-id="indicator-assessment-and-decision-making-process">2.3 Indicator Assessment and Decision-Making Process</h3>
+<p>The assessment process provides a guiding framework rather than a rigid sequence. Relevant data providers and data-owning teams may be consulted to clarify metadata, methodologies, and identified gaps across data sources.</p>
+<p>The criteria are considered iteratively, with decisions informed by analytical relevance, data availability, technical review, and expert judgment.</p>
+<p>[PASTE REMAINING ASSESSMENT PROCESS]</p>
+<div id="fig-indicator-assessment" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-indicator-assessment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/figure1-indicator-assessment.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-indicator-assessment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Figure 1. Indicator Assessment Framework
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="iii.-data-integration-and-indicator-presentation" class="level2">
+<h2 class="anchored" data-anchor-id="iii.-data-integration-and-indicator-presentation">III. Data Integration and Indicator Presentation</h2>
+<p>The Hub uses different integration approaches depending on the underlying data source, methodological characteristics, and applicable licensing and confidentiality requirements.</p>
+<section id="linked-indicators" class="level3">
+<h3 class="anchored" data-anchor-id="linked-indicators">3.1 Linked Indicators</h3>
+<p>Indicators already maintained, quality-assured, and regularly updated within the World Bank Gender Data Portal or Data360 are linked through embedded references or API-based connections, where feasible, rather than replicated within the Hub.</p>
+<p>This approach provides access to current official estimates while preserving transparency regarding data ownership, methodology, and revisions.</p>
+</section>
+<section id="public-indicators-processed-internally" class="level3">
+<h3 class="anchored" data-anchor-id="public-indicators-processed-internally">3.2 Public Indicators Processed Internally</h3>
+<p>This category currently comprises indicators constructed from World Bank Enterprise Surveys (WBES) microdata.</p>
+<p>The Hub processes cleaned WBES microdata to construct, harmonize, and visualize indicators that meet its inclusion criteria, supporting integration with other Hub indicators and country- and sector-level analysis relevant to IFC operational needs.</p>
+</section>
+<section id="internally-processed-proprietary-indicators" class="level3">
+<h3 class="anchored" data-anchor-id="internally-processed-proprietary-indicators">3.3 Internally Processed Proprietary Indicators</h3>
+<p>Indicators from proprietary sources, including Bloomberg, Equileap, Revelio Labs, and Tracxn, are ingested, cleaned, standardized, and processed within the Hub.</p>
+<p>Processing includes harmonizing sector classifications and geographic identifiers to support consistency and comparability across sources.</p>
+<p>Where conceptually similar indicators are available from multiple sources, their definitions, methodologies, and coverage are assessed to determine comparability.</p>
+<p>Where appropriate, the Hub combines observations into a harmonized estimate presented by default, while retaining source-specific estimates through a filter option.</p>
+<p>Source selection follows established priority rules informed by methodological comparability, coverage, and data availability.</p>
+<p>Indicators with materially different definitions or analytical purposes remain separate, with appropriate documentation.</p>
+<p>For further details, see the <a href="./harmonization.html">Harmonization and Aggregation Methodology</a>.</p>
+</section>
+<section id="indicators-for-country-and-sector-pages" class="level3">
+<h3 class="anchored" data-anchor-id="indicators-for-country-and-sector-pages">3.4 Indicators for Country and Sector Pages</h3>
+<p>Building on this multi-track integration approach, the Hub organizes a subset of curated indicators into two dedicated analytical pages: the Country Page and the Sector Page.</p>
+<p>Each page features approximately 10–20 indicators selected for their relevance to gender and economic inclusion in the private sector and data availability at appropriate levels of disaggregation for meaningful analysis and benchmarking.</p>
+<p>[PASTE REMAINING COUNTRY AND SECTOR PAGE TEXT]</p>
+</section>
+<section id="sector-and-firm-size-classification" class="level3">
+<h3 class="anchored" data-anchor-id="sector-and-firm-size-classification">3.5 Sector and Firm-Size Classification</h3>
+<p>The Hub supports sector, firm-size, and sex-based disaggregation where available in the underlying data.</p>
+<p>Indicators from Bloomberg, Equileap, and Revelio Labs include sector classifications based on ISIC sections and firm-size categories aligned with those used in ILOSTAT.</p>
+<p>World Bank Enterprise Surveys indicators use different firm-size thresholds, with sector breakdowns available for selected indicators.</p>
+<p>Some Hub indicators also allow users to filter estimates by female and male categories, depending on the underlying source.</p>
+<p>Firm-size categories are labeled according to their source-specific definitions and measurement approaches and should not be interpreted as equivalent across sources.</p>
+<p><strong>Table 2. Sector and Firm-Size Classification by Source</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Sector Classification</th>
+<th>Firm-Size Classification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Revelio Labs</td>
+<td>ISIC section</td>
+<td>Small: 1–4; Medium: 5–49; Large: 50+</td>
+</tr>
+<tr class="even">
+<td>WBES</td>
+<td>Available for selected indicators</td>
+<td>Small: 5–19; Medium: 20–99; Large: 100+</td>
+</tr>
+<tr class="odd">
+<td>Bloomberg</td>
+<td>ISIC section</td>
+<td>Small: 1–4; Medium: 5–49; Large: 50+</td>
+</tr>
+<tr class="even">
+<td>Equileap</td>
+<td>ISIC section</td>
+<td>Small: 1–4; Medium: 5–49; Large: 50+</td>
+</tr>
+<tr class="odd">
+<td>Tracxn</td>
+<td>Not available</td>
+<td>Not available</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="classification-crosswalks" class="level3">
+<h3 class="anchored" data-anchor-id="classification-crosswalks">3.6 Classification Crosswalks</h3>
+<p>To support consistent sectoral and occupational reporting across sources, the Hub applies classification crosswalks where necessary.</p>
+<p>For Revelio Labs, industries classified using six-digit North American Industry Classification System (NAICS) codes are mapped to International Standard Industrial Classification (ISIC) sections.</p>
+<p>For Bloomberg and Equileap, industries classified using NACE sections are similarly mapped to ISIC sections.</p>
+<p>For occupational indicators from Revelio Labs, approximately 1,007 occupations classified using O*NET-SOC codes are mapped to International Standard Classification of Occupations (ISCO) major (one-digit) and sub-major (two-digit) groups.</p>
+<p>Tracxn indicators do not require classification crosswalks because sector, firm-size, and occupation information is unavailable.</p>
+</section>
+<section id="internal--and-external-facing-components" class="level3">
+<h3 class="anchored" data-anchor-id="internal--and-external-facing-components">3.7 Internal- and External-Facing Components</h3>
+<p>[PASTE FINAL INTERNAL-FACING HUB DESCRIPTION]</p>
+<p>[PASTE FINAL EXTERNAL-FACING HUB DESCRIPTION]</p>
+</section>
+<section id="governance-quality-assurance-and-transparency" class="level3">
+<h3 class="anchored" data-anchor-id="governance-quality-assurance-and-transparency">3.8 Governance, Quality Assurance, and Transparency</h3>
+<p>Indicators linked to the World Bank Gender Data Portal or Data360 remain subject to the governance, revision schedules, and metadata standards of their respective source systems.</p>
+<p>Indicators processed within the Hub, including those from public, proprietary, and IFC internal sources, follow the Hub’s quality assurance procedures.</p>
+<p>These procedures cover version control, documentation of data transformations, methodological validation, and periodic technical review.</p>
+<p>To support transparency and informed use, the Hub provides clear source attribution, indicator definitions, methodological documentation, and relevant limitations.</p>
+<p>Access controls distinguish the internal- and external-facing components.</p>
+<div id="fig-data-integration" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-data-integration-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/figure2-data-integration.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-data-integration-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Figure 2. Data Integration Decision-Making Process
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="iv.-applications-of-the-indicator-selection-criteria" class="level2">
+<h2 class="anchored" data-anchor-id="iv.-applications-of-the-indicator-selection-criteria">IV. Applications of the Indicator Selection Criteria</h2>
+<p>Table 3 illustrates how the indicator selection criteria are applied across data sources within the World Bank Group’s Private Sector Gender &amp; Inclusion Data Hub.</p>
+<p>The examples demonstrate how relevance, coverage, methodological quality, update continuity, and data accessibility inform indicator inclusion and treatment across the Hub’s internal- and external-facing components.</p>
+<p>The indicator <em>The law prohibits discrimination in access to credit based on gender</em>, sourced from Women, Business and the Law (WBL), illustrates the treatment of established World Bank indicators linked through the Gender Data Portal or Data360.</p>
+<p>In contrast, the percentage of female-owned firms with a checking or savings account, constructed from World Bank Enterprise Surveys microdata, demonstrates the internal processing of public survey data to support country- and sector-level analysis.</p>
+<p>[PASTE SECOND PARAGRAPH FROM FINAL SECTION IV]</p>
+<p><strong>Table 3. Indicator Assessment Outcomes Across Data Sources</strong></p>
+<p>[PASTE FINAL TABLE 3]</p>
+</section>
+<section id="v.-conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="v.-conclusion">V. Conclusion</h2>
+<p>The World Bank Group’s Private Sector Gender &amp; Inclusion Data Hub is designed to bring together public, proprietary, and IFC internal data to support analysis of gender and economic inclusion in the private sector.</p>
+<p>The Hub applies a structured indicator selection framework grounded in internationally recognized data quality principles, considering relevance, coverage, methodological quality, update continuity, and usability.</p>
+<p>Indicators are linked, processed, or harmonized as appropriate, with source-specific estimates and relevant disaggregations available where supported by the data.</p>
+<p>This note outlines the selection criteria, assessment process, data integration approaches, and illustrative applications across the Hub’s internal- and external-facing components.</p>
+<p>Through consistent assessment, consultation, and quality assurance, the framework supports transparent and reliable indicator selection, enabling the Hub to inform IFC operations, benchmarking, policy engagement, and broader private-sector gender analysis.</p>
+</section>
+<section id="references" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="references">References</h2>
+<p>[PASTE FINAL REFERENCES]</p>
+<div class="note-footer">
+<p>Gender Department, World Bank Group</p>
 </div>
 
 
@@ -749,4 +1053,5 @@ div.csl-indent {
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
