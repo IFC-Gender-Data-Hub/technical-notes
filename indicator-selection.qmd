@@ -268,7 +268,7 @@ As with all multidimensional data quality frameworks, several attributes embedde
 
 **Table 1. Framework for Indicator Selection in the Hub**
 
-::: {#tbl-indicator-selection-framework}
+:::
 
 <div style="overflow-x: auto; width: 100%;">
 
@@ -332,7 +332,7 @@ The Hub supports sector, firm-size, and sex-based disaggregation where available
 
 **Table 2. Sector and Firm-Size Classification by Source**
 
-::: {#tbl-sector-firm-size}
+::: 
 
 <div style="overflow-x: auto; width: 100%;">
 
@@ -383,9 +383,9 @@ Table 3 illustrates how the indicator selection criteria are applied across data
 
 Proprietary indicators illustrate how the Hub balances analytical relevance, coverage, and data availability. The proportion of managers who are women (Equileap) and retention rate of women (Revelio Labs) provide insights into corporate leadership and employment continuity, with sector and firm-size disaggregation. The share of companies with a female founder (Tracxn) contributes entrepreneurship insights but lacks these disaggregations. The percentage of women in the top pay quartile (Bloomberg) is retained for its historical relevance despite discontinued updates. The percentage of female executives (Bloomberg and Equileap) illustrates the harmonization of comparable indicators, with harmonized estimates presented by default and source-specific estimates accessible through a filter. These indicators are available in both Hub components, subject to licensing conditions. In contrast, the proportion of women on boards of IFC client companies, sourced from IFC's AIMM Navigator, illustrates the inclusion of internal operational indicators, with access restricted to the internal-facing Hub due to confidentiality requirements.
 
-::: {#tbl-indicator-assessment}
+**Table 3: Indicator Assessment Outcomes Across Data Sources**
 
-**Indicator Assessment Outcomes Across Data Sources**
+::: 
 
 <div style="overflow-x: auto; width: 100%;">
 
@@ -463,9 +463,9 @@ World Bank Group. 2024. *World Bank Group Gender Strategy 2024–2030: Accelerat
 
 ## Appendix {.unnumbered}
 
-::: {#tbl-appendix-indicator-suitability}
+**Table A1: Assessing Indicator Suitability for the Data Hub**
 
-**Assessing Indicator Suitability for the Data Hub**
+::: 
 
 <div style="overflow-x: auto; width: 100%;">
 
