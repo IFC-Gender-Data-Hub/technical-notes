@@ -9,7 +9,7 @@
 <meta name="author" content="Gender Data Team, World Bank Group / IFC">
 <meta name="dcterms.date" content="2026-12-23">
 
-<title>Harmonization and Aggregation – Gender Data Technical Notes</title>
+<title>Harmonization and Aggregation – Gender Data Hub Technical Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -67,7 +67,7 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-eda6d349c1577040fd99b649042f7ccb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-83f8b7230a53fcb6bda329f4fd64ffe5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -95,6 +95,7 @@ div.csl-indent {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -109,7 +110,7 @@ div.csl-indent {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Notes</a></li><li class="breadcrumb-item"><a href="./harmonization.html">Harmonization and Aggregation</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Technical Notes</a></li><li class="breadcrumb-item"><a href="./harmonization.html">Harmonization and Aggregation</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -124,7 +125,7 @@ div.csl-indent {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Gender Data Technical Notes</a> 
+      <a href="./">Gender Data Hub Technical Notes</a> 
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -143,13 +144,13 @@ div.csl-indent {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-1-label">Notes</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Technical Notes</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./indicator-selection.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Choosing Private Sector Gender &amp; Inclusion Data Hub Indicators: A Guide to Indicator Selection</span></a>
+ <span class="menu-text">Indicator Selection</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -162,33 +163,33 @@ div.csl-indent {
   </li>
     </ul>
     </div>
+    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#source-universe-and-coverage" id="toc-source-universe-and-coverage" class="nav-link" data-scroll-target="#source-universe-and-coverage">Source universe and coverage</a></li>
+  <li><a href="#aggregation-rules" id="toc-aggregation-rules" class="nav-link" data-scroll-target="#aggregation-rules">Aggregation rules</a>
+  <ul class="collapse">
+  <li><a href="#shares-and-rates" id="toc-shares-and-rates" class="nav-link" data-scroll-target="#shares-and-rates">Shares and rates</a></li>
+  <li><a href="#means" id="toc-means" class="nav-link" data-scroll-target="#means">Means</a></li>
+  <li><a href="#medians-and-percentiles" id="toc-medians-and-percentiles" class="nav-link" data-scroll-target="#medians-and-percentiles">Medians and percentiles</a></li>
+  <li><a href="#representation-ratios" id="toc-representation-ratios" class="nav-link" data-scroll-target="#representation-ratios">Representation ratios</a></li>
+  </ul></li>
+  <li><a href="#weighting-and-population-coverage-thresholds" id="toc-weighting-and-population-coverage-thresholds" class="nav-link" data-scroll-target="#weighting-and-population-coverage-thresholds">Weighting and population coverage thresholds</a></li>
+  <li><a href="#time-series-construction" id="toc-time-series-construction" class="nav-link" data-scroll-target="#time-series-construction">Time-series construction</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/harmonization.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div><div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="harmonization.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction"><span class="header-section-number">1</span> Introduction</a></li>
-  <li><a href="#source-universe-and-coverage" id="toc-source-universe-and-coverage" class="nav-link" data-scroll-target="#source-universe-and-coverage"><span class="header-section-number">2</span> Source universe and coverage</a></li>
-  <li><a href="#aggregation-rules" id="toc-aggregation-rules" class="nav-link" data-scroll-target="#aggregation-rules"><span class="header-section-number">3</span> Aggregation rules</a>
-  <ul class="collapse">
-  <li><a href="#shares-and-rates" id="toc-shares-and-rates" class="nav-link" data-scroll-target="#shares-and-rates"><span class="header-section-number">3.1</span> Shares and rates</a></li>
-  <li><a href="#means" id="toc-means" class="nav-link" data-scroll-target="#means"><span class="header-section-number">3.2</span> Means</a></li>
-  <li><a href="#medians-and-percentiles" id="toc-medians-and-percentiles" class="nav-link" data-scroll-target="#medians-and-percentiles"><span class="header-section-number">3.3</span> Medians and percentiles</a></li>
-  <li><a href="#representation-ratios" id="toc-representation-ratios" class="nav-link" data-scroll-target="#representation-ratios"><span class="header-section-number">3.4</span> Representation ratios</a></li>
-  </ul></li>
-  <li><a href="#weighting-and-population-coverage-thresholds" id="toc-weighting-and-population-coverage-thresholds" class="nav-link" data-scroll-target="#weighting-and-population-coverage-thresholds"><span class="header-section-number">4</span> Weighting and population coverage thresholds</a></li>
-  <li><a href="#time-series-construction" id="toc-time-series-construction" class="nav-link" data-scroll-target="#time-series-construction"><span class="header-section-number">5</span> Time-series construction</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">6</span> References</a></li>
-  </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/harmonization.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div><div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="harmonization.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Notes</a></li><li class="breadcrumb-item"><a href="./harmonization.html">Harmonization and Aggregation</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./indicator-selection.html">Technical Notes</a></li><li class="breadcrumb-item"><a href="./harmonization.html">Harmonization and Aggregation</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Harmonization and Aggregation</h1>
 <p class="subtitle lead">Technical note</p>
@@ -226,42 +227,42 @@ div.csl-indent {
 </header>
 
 
-<section id="introduction" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="introduction"><span class="header-section-number">1</span> Introduction</h2>
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
 </section>
-<section id="source-universe-and-coverage" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="source-universe-and-coverage"><span class="header-section-number">2</span> Source universe and coverage</h2>
+<section id="source-universe-and-coverage" class="level2">
+<h2 class="anchored" data-anchor-id="source-universe-and-coverage">Source universe and coverage</h2>
 <p>Note that each source (for example Revelio online professional profiles, Bloomberg listed firms) represents a specific universe, and aggregates describe that universe rather than the whole economy.</p>
 </section>
-<section id="aggregation-rules" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="aggregation-rules"><span class="header-section-number">3</span> Aggregation rules</h2>
-<section id="shares-and-rates" class="level3" data-number="3.1">
-<h3 data-number="3.1" class="anchored" data-anchor-id="shares-and-rates"><span class="header-section-number">3.1</span> Shares and rates</h3>
+<section id="aggregation-rules" class="level2">
+<h2 class="anchored" data-anchor-id="aggregation-rules">Aggregation rules</h2>
+<section id="shares-and-rates" class="level3">
+<h3 class="anchored" data-anchor-id="shares-and-rates">Shares and rates</h3>
 <p>Pool the weighted numerator and weighted denominator across the covered countries, then divide. This is identical to a denominator-weighted mean of country shares <span class="citation" data-cites="mahler2022enough">(<a href="#ref-mahler2022enough" role="doc-biblioref">Mahler et al. 2022</a>)</span>.</p>
 </section>
-<section id="means" class="level3" data-number="3.2">
-<h3 data-number="3.2" class="anchored" data-anchor-id="means"><span class="header-section-number">3.2</span> Means</h3>
+<section id="means" class="level3">
+<h3 class="anchored" data-anchor-id="means">Means</h3>
 <p>Weight country means by the relevant headcount: the group mean equals the sum of country totals over the sum of headcounts.</p>
 </section>
-<section id="medians-and-percentiles" class="level3" data-number="3.3">
-<h3 data-number="3.3" class="anchored" data-anchor-id="medians-and-percentiles"><span class="header-section-number">3.3</span> Medians and percentiles</h3>
+<section id="medians-and-percentiles" class="level3">
+<h3 class="anchored" data-anchor-id="medians-and-percentiles">Medians and percentiles</h3>
 <p>Compute from the pooled weighted records (or stored weighted bins). Medians cannot be reconstructed from country medians.</p>
 </section>
-<section id="representation-ratios" class="level3" data-number="3.4">
-<h3 data-number="3.4" class="anchored" data-anchor-id="representation-ratios"><span class="header-section-number">3.4</span> Representation ratios</h3>
+<section id="representation-ratios" class="level3">
+<h3 class="anchored" data-anchor-id="representation-ratios">Representation ratios</h3>
 <p>Decompose into the four underlying counts, pool each across countries, form the two shares at the target level, then take their ratio.</p>
 </section>
 </section>
-<section id="weighting-and-population-coverage-thresholds" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="weighting-and-population-coverage-thresholds"><span class="header-section-number">4</span> Weighting and population coverage thresholds</h2>
+<section id="weighting-and-population-coverage-thresholds" class="level2">
+<h2 class="anchored" data-anchor-id="weighting-and-population-coverage-thresholds">Weighting and population coverage thresholds</h2>
 <p>Measure coverage by the share of the aggregate’s denominator (population or employment) covered, not by the count of countries, and apply a minimum coverage threshold per indicator, per year, and per aggregate.</p>
 </section>
-<section id="time-series-construction" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="time-series-construction"><span class="header-section-number">5</span> Time-series construction</h2>
+<section id="time-series-construction" class="level2">
+<h2 class="anchored" data-anchor-id="time-series-construction">Time-series construction</h2>
 <p>Hold the country sample consistent across years, use same-year weights for levels, and flag the most recent years where source coverage is still filling in.</p>
 </section>
-<section id="references" class="level2" data-number="6">
-<h2 data-number="6" class="anchored" data-anchor-id="references"><span class="header-section-number">6</span> References</h2>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-mahler2022enough" class="csl-entry" role="listitem">
 Mahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. <em>When Is There Enough Data to Create a Global Statistic?</em> Policy Research Working Paper No. 10034. World Bank.
@@ -755,7 +756,7 @@ Mahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. <em>When Is The
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Gender Data Team, World Bank Group / IFC</p>
+<p>Gender Department, World Bank Group</p>
 <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/blob/main/harmonization.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/ifc-gender-data-hub/technical-notes/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
       &nbsp;
@@ -766,4 +767,5 @@ Mahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. <em>When Is The
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
