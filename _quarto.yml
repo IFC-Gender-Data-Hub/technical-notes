@@ -3,39 +3,55 @@ project:
   output-dir: _site
 
 website:
-  title: "Gender Data Technical Notes"
-  description: "Methodological notes for the IFC Private Sector Gender and Inclusion Data Hub"
-  # These produce the "View source" and "Report an issue" links.
-  # If you name the repo something other than "technical-notes", change it here.
+  title: "Gender Data Hub Technical Notes"
+  description: "Methodological documentation for the World Bank Group's Private Sector Gender & Inclusion Data Hub"
+
+  # GitHub Pages and repository links
   site-url: https://ifc-gender-data-hub.github.io/technical-notes/
   repo-url: https://github.com/ifc-gender-data-hub/technical-notes
   repo-actions: [source, issue]
+
+  # Website search
   search: true
-  page-footer: "Gender Data Team, World Bank Group / IFC"
+
+  # Institutional footer
+  page-footer:
+    center: "Gender Department, World Bank Group"
+    border: true
+
+  # Sidebar navigation
   sidebar:
     style: floating
     search: true
     contents:
       - text: "Home"
         href: index.qmd
-      - section: "Notes"
+      - section: "Technical Notes"
         contents:
-          - indicator-selection.qmd
-          - harmonization.qmd
+          - text: "Indicator Selection"
+            href: indicator-selection.qmd
+          - text: "Harmonization and Aggregation"
+            href: harmonization.qmd
 
-# Declaring both formats here is what gives every note a downloadable PDF
-# alongside the web page. The PDF link appears under "Other Formats".
+# Website and downloadable PDF formats
 format:
   html:
     theme: cosmo
     toc: true
-    number-sections: true
+    toc-location: left
+    toc-title: "Contents"
+    toc-depth: 3
+    number-sections: false
+    smooth-scroll: true
+    anchor-sections: true
     css: styles.css
+
   pdf:
     toc: true
-    number-sections: true
+    number-sections: false
     documentclass: scrartcl
     papersize: letter
     geometry: margin=1in
 
+# Bibliography
 bibliography: references.bib
