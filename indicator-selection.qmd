@@ -270,8 +270,6 @@ As with all multidimensional data quality frameworks, several attributes embedde
 
 ::: {#tbl-indicator-selection-framework}
 
-**Table 1. Framework for Indicator Selection in the Hub**
-
 <div style="overflow-x: auto; width: 100%;">
 
 | Area | Dimension | Definition (Adapted for the Hub) |
@@ -300,7 +298,7 @@ While the indicator selection criteria outlined in this framework provide a stru
 At the same time, the decision-making sequence depicted in Figure 1 is intended as a guiding framework rather than a rigid workflow and allows flexibility in assessing different data sources. Throughout the process, relevant data providers and data-owning teams are consulted to clarify metadata, methodologies, and identified gaps, regardless of the source. In addition, the criteria outlined in Table 1 are applied iteratively rather than sequentially, with decisions reflecting trade-offs across areas such as relevance, coverage, quality, and usability, informed by expert judgment and operational context.
 
 
-![Figure 1. Indicator Assessment Framework](images/figure1-indicator-assessment.png){#fig-indicator-assessment fig-align="center" width="90%"}
+![Indicator Assessment Framework](images/figure1-indicator-assessment.png){#fig-indicator-assessment fig-align="center" width="90%"}
 
 
 ## III. Data Integration and Indicator Presentation
@@ -335,8 +333,6 @@ The Hub supports sector, firm-size, and sex-based disaggregation where available
 **Table 2. Sector and Firm-Size Classification by Source**
 
 ::: {#tbl-sector-firm-size}
-
-**Table 2. Sector and Firm-Size Classification by Source**
 
 <div style="overflow-x: auto; width: 100%;">
 
@@ -389,7 +385,7 @@ Proprietary indicators illustrate how the Hub balances analytical relevance, cov
 
 ::: {#tbl-indicator-assessment}
 
-**Table 3. Indicator Assessment Outcomes Across Data Sources**
+**Indicator Assessment Outcomes Across Data Sources**
 
 <div style="overflow-x: auto; width: 100%;">
 
@@ -469,7 +465,7 @@ World Bank Group. 2024. *World Bank Group Gender Strategy 2024–2030: Accelerat
 
 ::: {#tbl-appendix-indicator-suitability}
 
-**Table A1. Assessing Indicator Suitability for the Data Hub**
+**Assessing Indicator Suitability for the Data Hub**
 
 <div style="overflow-x: auto; width: 100%;">
 
