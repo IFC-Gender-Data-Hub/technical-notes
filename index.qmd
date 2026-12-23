@@ -1,13 +1,196 @@
 ---
-title: "Gender Data Technical Notes"
-format: html
+title: "Gender Data Hub | Technical Notes"
+title-block-banner: false
+format:
+  html:
+    toc: false
+    page-layout: full
+    theme: cosmo
 ---
 
-Methodological documentation for the IFC Private Sector Gender and Inclusion
-Data Hub. These notes record how indicators are selected, defined, and
-aggregated across country, region, income group, and world levels.
+<style>
+/* Main page */
+.page-layout-full .content {
+  max-width: 1050px;
+  margin: auto;
+}
 
-## Notes
+.quarto-title {
+  display: none;
+}
 
-- [Indicator Selection](indicator-selection.qmd)
-- [Harmonization and Aggregation](harmonization.qmd)
+/* Header */
+.hub-header {
+  text-align: center;
+  padding: 35px 20px 25px;
+}
+
+.hub-logo {
+  max-width: 360px;
+  width: 90%;
+  height: auto;
+  margin-bottom: 25px;
+}
+
+.hub-title {
+  color: #183B68;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hub-subtitle {
+  color: #526477;
+  font-size: 1.08rem;
+  max-width: 780px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Section heading */
+.section-title {
+  color: #183B68;
+  font-size: 1.55rem;
+  font-weight: 650;
+  margin: 35px 0 20px;
+}
+
+/* Note cards */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.note-card {
+  background: #ffffff;
+  border: 1px solid #dce5ee;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.note-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.10);
+}
+
+.note-card h3 {
+  color: #183B68;
+  font-size: 1.25rem;
+  font-weight: 650;
+  margin-bottom: 15px;
+}
+
+.note-card p {
+  color: #526477;
+  line-height: 1.65;
+  font-size: 0.97rem;
+  margin-bottom: 22px;
+}
+
+.note-link {
+  display: inline-block;
+  background: #007DBA;
+  color: white !important;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.93rem;
+}
+
+.note-link:hover {
+  background: #005F91;
+  text-decoration: none;
+}
+
+/* Footer */
+.hub-footer {
+  text-align: center;
+  border-top: 1px solid #e2e8f0;
+  padding: 22px 10px;
+  color: #6b7785;
+  font-size: 0.88rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hub-title {
+    font-size: 1.7rem;
+  }
+
+  .hub-header {
+    padding-top: 20px;
+  }
+}
+</style>
+
+<div class="hub-header">
+
+<img src="images/gender-hub-logo.png"
+     alt="Private Sector Gender and Inclusion Data Hub"
+     class="hub-logo">
+
+<div class="hub-title">
+Gender Data Hub Technical Notes
+</div>
+
+<div class="hub-subtitle">
+Methodological documentation supporting the World Bank Group's
+Private Sector Gender & Inclusion Data Hub. These notes explain
+how indicators are selected, assessed, harmonized, and aggregated
+to support consistent and transparent data analysis.
+</div>
+
+</div>
+
+<h2 class="section-title">Methodological Notes</h2>
+
+<div class="notes-grid">
+
+<div class="note-card">
+
+<h3>Indicator Selection</h3>
+
+<p>
+Describes the framework for assessing and selecting indicators,
+including relevance, data quality, coverage, accessibility,
+and the approaches used to integrate different data sources
+into the Hub.
+</p>
+
+<a href="indicator-selection.html" class="note-link">
+Read Technical Note →
+</a>
+
+</div>
+
+<div class="note-card">
+
+<h3>Harmonization and Aggregation</h3>
+
+<p>
+Explains the methodology for combining comparable firm-level
+gender indicators across data providers, including company
+matching, source-priority rules, aggregation, and
+cross-source comparability.
+</p>
+
+<a href="harmonization.html" class="note-link">
+Read Technical Note →
+</a>
+
+</div>
+
+</div>
+
+<div class="hub-footer">
+World Bank Group | Private Sector Gender & Inclusion Data Hub
+</div>
