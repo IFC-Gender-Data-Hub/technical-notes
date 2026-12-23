@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d74441a435ec7e867730dda9cd8e356c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-757a19e3e8b62b9dc603c12317668ed4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -153,19 +153,11 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#data-sources" id="toc-data-sources" class="nav-link" data-scroll-target="#data-sources">2.1 Data Sources</a></li>
   <li><a href="#overlapping-indicators" id="toc-overlapping-indicators" class="nav-link" data-scroll-target="#overlapping-indicators">2.2 Overlapping Indicators</a></li>
-  <li><a href="#company-matching-across-data-sources" id="toc-company-matching-across-data-sources" class="nav-link" data-scroll-target="#company-matching-across-data-sources">2.2 Company Matching Across Data Sources</a></li>
-  <li><a href="#company-matching-and-source-selection" id="toc-company-matching-and-source-selection" class="nav-link" data-scroll-target="#company-matching-and-source-selection">2.3 Company Matching and Source Selection</a></li>
-  <li><a href="#aggregation-of-overlapping-indicators" id="toc-aggregation-of-overlapping-indicators" class="nav-link" data-scroll-target="#aggregation-of-overlapping-indicators">2.4 Aggregation of Overlapping Indicators</a></li>
-  <li><a href="#cross-source-comparison-and-robustness-methods" id="toc-cross-source-comparison-and-robustness-methods" class="nav-link" data-scroll-target="#cross-source-comparison-and-robustness-methods">2.5 Cross-Source Comparison and Robustness Methods</a></li>
-  </ul></li>
-  <li><a href="#data-coverage-cross-source-comparability-and-robustness" id="toc-data-coverage-cross-source-comparability-and-robustness" class="nav-link" data-scroll-target="#data-coverage-cross-source-comparability-and-robustness">3. Data Coverage, Cross-Source Comparability, and Robustness</a>
-  <ul class="collapse">
-  <li><a href="#firm-coverage-and-overlap-across-sources" id="toc-firm-coverage-and-overlap-across-sources" class="nav-link" data-scroll-target="#firm-coverage-and-overlap-across-sources">3.1 Firm Coverage and Overlap Across Sources</a></li>
   <li><a href="#cross-source-comparability" id="toc-cross-source-comparability" class="nav-link" data-scroll-target="#cross-source-comparability">3.2 Cross-Source Comparability</a></li>
   <li><a href="#robustness-and-sensitivity-analysis" id="toc-robustness-and-sensitivity-analysis" class="nav-link" data-scroll-target="#robustness-and-sensitivity-analysis">3.3 Robustness and Sensitivity Analysis</a></li>
+  <li><a href="#limitations-and-interpretation" id="toc-limitations-and-interpretation" class="nav-link" data-scroll-target="#limitations-and-interpretation">3.4 Limitations and Interpretation</a></li>
   </ul></li>
-  <li><a href="#iv.-methodological-considerations" id="toc-iv.-methodological-considerations" class="nav-link" data-scroll-target="#iv.-methodological-considerations">IV. Methodological Considerations</a></li>
-  <li><a href="#v.-conclusion" id="toc-v.-conclusion" class="nav-link" data-scroll-target="#v.-conclusion">V. Conclusion</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">4. Conclusion</a></li>
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   <li><a href="#appendix" id="toc-appendix" class="nav-link" data-scroll-target="#appendix">Appendix</a>
   <ul class="collapse">
@@ -227,105 +219,84 @@ ul.task-list li input[type="checkbox"] {
 <p>Similarly, Equileap compiles company-level gender equality indicators from publicly available corporate disclosures, supplemented by direct company engagement. The dataset primarily covers mid- and large-cap publicly listed companies and measures women’s representation in employment and leadership, equal compensation, workplace policies, and corporate commitments to gender equality. Data are collected manually and undergo a three-stage quality assurance process. Coverage expanded from developed markets to include emerging markets in 2023, and annual datasets are maintained as point-in-time observations. Consequently, changes over time may partly reflect changes in the companies covered .</p>
 </section>
 <section id="overlapping-indicators" class="level3">
-<h3 class="anchored" data-anchor-id="overlapping-indicators">2.2 Overlapping Indicators</h3>
+<h3 class="anchored">2.2 Overlapping Indicators</h3>
 <p>The harmonization exercise covers 11 overlapping gender indicators available in more than one data source during 2019–2025. These indicators measure women’s representation in employment and leadership, as well as the prevalence of selected corporate policies and disclosures related to gender equality. Table 1 presents the overlapping indicators, their working definitions, and the contributing data sources. The original source-specific definitions and methodological descriptions are provided in Appendix A. Across the Data Hub, estimates are presented for reporting groups with at least five companies, with the number of contributing companies provided alongside each estimate.</p>
-<p><strong>Table 1. [Insert Exact Table 1 Title]</strong></p>
+<p><strong>Table 1. Overlapping gender indicators across data sources </strong></p>
 <div class="table-responsive">
 <table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">[Column 1]</th>
-<th style="text-align: left;">[Column 2]</th>
-<th style="text-align: left;">[Column 3]</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-</tr>
-</tbody>
-</table>
-</div>
-<p><strong>Table 2. [Insert Exact Table 2 Title]</strong></p>
-<div class="table-responsive">
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">[Column 1]</th>
-<th style="text-align: left;">[Column 2]</th>
-<th style="text-align: left;">[Column 3]</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
-<section id="company-matching-across-data-sources" class="level3">
-<h3 class="anchored" data-anchor-id="company-matching-across-data-sources">2.2 Company Matching Across Data Sources</h3>
-<p>[PASTE YOUR FINAL SECTION 2.2 TEXT.]</p>
-<p>The matching process identifies companies appearing in more than one source, allowing overlapping observations to be reconciled and each company to contribute only once to a harmonized indicator in a given year.</p>
-<p><strong>Figure 1. [Insert Exact Figure 1 Title]</strong></p>
-<div id="fig-harmonization-1" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-harmonization-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/harmonization-figure1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: Figure 1 placeholder
-</figcaption>
-</figure>
-</div>
-<p>[INSERT FIGURE 1 SOURCE AND NOTES.]</p>
-<p><strong>Table 3. [Insert Exact Table 3 Title]</strong></p>
-<div class="table-responsive">
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">[Column 1]</th>
-<th style="text-align: left;">[Column 2]</th>
-<th style="text-align: left;">[Column 3]</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
-<section id="company-matching-and-source-selection" class="level3">
-<h3 class="anchored" data-anchor-id="company-matching-and-source-selection">2.3 Company Matching and Source Selection</h3>
-<p>The harmonization process begins by identifying companies represented in multiple datasets through company-name matching. The analysis covers 2019–2025, the common period for which data are available from all three sources. Company names are compared across Revelio Labs, Bloomberg, and Equileap, and companies identified as referring to the same entity are classified as overlapping. This procedure is intended to prevent duplicate company observations in the harmonized dataset while retaining companies represented in only one source. Matching is based on company names and may be affected by differences in naming conventions, subsidiaries, and reporting entities. Following matching, a predefined source-priority hierarchy determines which observation is retained for each overlapping company, indicator, and year.</p>
-<p><strong>Table 4. [Insert Exact Table 4 Title]</strong></p>
-<div class="table-responsive">
-<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Indicator</th>
-<th style="text-align: left;">Source Priority</th>
-<th style="text-align: left;">Methodological Considerations</th>
+<th style="text-align: left;">Working definition</th>
+<th style="text-align: left;">Sources</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">[Indicator]</td>
-<td style="text-align: left;">[Priority]</td>
-<td style="text-align: left;">[Explanation]</td>
+<td style="text-align: left;">Percentage of employees who are women</td>
+<td style="text-align: left;">Women as a percentage of a company’s total workforce</td>
+<td style="text-align: left;">Revelio Labs; Bloomberg; Equileap</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Percentage of executives who are women</td>
+<td style="text-align: left;">Women as a percentage of executive positions</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Percentage of women in senior management</td>
+<td style="text-align: left;">Women as a percentage of senior management positions</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Percentage of board members who are women</td>
+<td style="text-align: left;">Women as a percentage of board seats</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Proportion of companies with equal opportunity hiring policies</td>
+<td style="text-align: left;">Companies reporting an equal opportunity or nondiscrimination hiring policy</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Proportion of companies disclosing sex-disaggregated pay information</td>
+<td style="text-align: left;">Companies publicly reporting pay by sex or gender pay differences</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Proportion of companies with gender pay gap action plans</td>
+<td style="text-align: left;">Companies reporting a plan to address gender pay differences</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Proportion of companies with initiatives to reduce social risks in the supply chain</td>
+<td style="text-align: left;">Companies reporting initiatives addressing supplier social risks, including labor</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Proportion of companies with a woman CEO or equivalent</td>
+<td style="text-align: left;">Companies whose chief executive is a woman</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Proportion of companies with a woman CFO or equivalent</td>
+<td style="text-align: left;">Companies whose chief financial officer is a woman</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Proportion of companies with a woman board chair or equivalent</td>
+<td style="text-align: left;">Companies whose board chair is a woman</td>
+<td style="text-align: left;">Bloomberg; Equileap</td>
 </tr>
 </tbody>
 </table>
-</div>
+<section id="company-matching-and-source-selection" class="level3">
+<h3 class="anchored" data-anchor-id="company-matching-and-source-selection">2.3 Company Matching and Source Selection</h3>
+<p>The harmonization process begins by identifying companies represented in multiple datasets through company-name matching. The analysis covers 2019–2025, the common period for which data are available from all three sources. Company names are compared across Revelio Labs, Bloomberg, and Equileap, and companies identified as referring to the same entity are classified as overlapping. This procedure is intended to prevent duplicate company observations in the harmonized dataset while retaining companies represented in only one source. Matching is based on company names and may be affected by differences in naming conventions, subsidiaries, and reporting entities. Following matching, a predefined source-priority hierarchy determines which observation is retained for each overlapping company, indicator, and year.</p>
 <p><strong>Figure 2. [Insert Exact Figure 2 Title]</strong></p>
 <div id="fig-harmonization-2" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -333,7 +304,7 @@ Figure&nbsp;1: Figure 1 placeholder
 <img src="images/harmonization-figure2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: Figure 2 placeholder
+Figure&nbsp;1: Figure 2 placeholder
 </figcaption>
 </figure>
 </div>
@@ -344,24 +315,16 @@ Figure&nbsp;2: Figure 2 placeholder
 <p>Following company matching, harmonized estimates are constructed by selecting one valid observation per company, indicator, and year according to predefined source-priority rules. For women’s share of employment, Revelio Labs is prioritized, followed by Bloomberg and Equileap; for the remaining ten overlapping indicators, Bloomberg takes priority over Equileap. Where the preferred source has no valid observation, the next available source is used, while companies appearing in only one source are retained. The selected observations are then aggregated to produce country-level estimates, using the country of operation reported by Bloomberg and Equileap and the country where individuals are designated as working in Revelio Labs. Percentage indicators are calculated as unweighted arithmetic averages of valid firm-level percentages, while binary indicators are expressed as the percentage of reporting companies meeting the specified criterion.</p>
 <p>‾P=1/N ∑_(i=1)^N▒P_i where P_irepresents the firm-level percentage and Nis the number of reporting companies.</p>
 <p>For binary indicators measuring corporate policies and leadership characteristics, the aggregate is calculated as the percentage of reporting companies for which the relevant characteristic is recorded as present: P=(∑_(i=1)^N▒I_i )/N×100 where I_iequals 1 when the company reports the relevant characteristic and 0 otherwise.</p>
-<p><strong>Table 5. [Insert Exact Table 5 Title]</strong></p>
-<div class="table-responsive">
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">[Column 1]</th>
-<th style="text-align: left;">[Column 2]</th>
-<th style="text-align: left;">[Column 3]</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-</tr>
-</tbody>
-</table>
+<p><strong>Figure 1. Overview of the Firm-Level Data Harmonization Process</strong></p>
+<div id="fig-harmonization-1" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-harmonization-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/harmonization-figure1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Figure 1 placeholder
+</figcaption>
+</figure>
 </div>
 </section>
 <section id="cross-source-comparison-and-robustness-methods" class="level3">
@@ -382,64 +345,332 @@ Figure&nbsp;3: Figure 3 placeholder
 </div>
 <p>[INSERT FIGURE 3 SOURCE AND NOTES.]</p>
 </section>
-</section>
 <section id="data-coverage-cross-source-comparability-and-robustness" class="level2">
 <h2 class="anchored" data-anchor-id="data-coverage-cross-source-comparability-and-robustness">3. Data Coverage, Cross-Source Comparability, and Robustness</h2>
 <section id="firm-coverage-and-overlap-across-sources" class="level3">
 <h3 class="anchored" data-anchor-id="firm-coverage-and-overlap-across-sources">3.1 Firm Coverage and Overlap Across Sources</h3>
 <p>The three datasets differ substantially in company coverage and firm-size distribution. During 2019–2025, Revelio Labs covers approximately 17.1 million unique firms, compared with 5,160 in Bloomberg and 5,213 in Equileap. Revelio Labs includes substantially more small and medium firms, whereas Bloomberg and Equileap predominantly cover large firms. Table 2 presents firm coverage by source and size before and after applying the five-company reporting threshold.</p>
-<p><strong>Table 6. [Insert Exact Table 6 Title]</strong></p>
+<p><strong>Table 2. Firm Coverage by Data Source and Firm Size, 2019–2025</strong></p>
 <div class="table-responsive">
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th style="text-align: left;">[Column 1]</th>
-<th style="text-align: left;">[Column 2]</th>
-<th style="text-align: left;">[Column 3]</th>
+<th style="text-align: left;">Firm size</th>
+<th style="text-align: right;">Bloomberg</th>
+<th style="text-align: right;">Equileap</th>
+<th style="text-align: right;">Revelio Labs</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;"><strong>Total companies</strong></td>
+<td style="text-align: right;"><strong>5,160</strong></td>
+<td style="text-align: right;"><strong>5,213</strong></td>
+<td style="text-align: right;"><strong>17,112,450</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>All country-years</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Large (50+ people)</td>
+<td style="text-align: right;">5,074</td>
+<td style="text-align: right;">5,153</td>
+<td style="text-align: right;">392,909</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Medium (5–49 people)</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">3,892,997</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Small (1–4 people)</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">15,224,287</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>After applying the five-company reporting threshold</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Large (50+ people)</td>
+<td style="text-align: right;">5,007</td>
+<td style="text-align: right;">5,117</td>
+<td style="text-align: right;">392,872</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Medium (5–49 people)</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">3,892,992</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Small (1–4 people)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">15,224,286</td>
 </tr>
 </tbody>
 </table>
 </div>
+<p><strong>Note:</strong> Present the number of firms by source and firm-size category before and after applying the five-company reporting threshold. The analysis covers 2019–2025, the common period of data availability across the three sources. Firm-size categories are defined as small (1–4 employees), medium (5–49 employees), and large (50 or more employees). The five-company reporting threshold is applied to country-year reporting groups. A dash indicates that no companies remain in eligible reporting groups.</p>
 <p>The extent of overlap varies across the three sources, reflecting differences in their underlying company populations. Between 2019 and 2025, the number of overlapping large companies increased from 3,503 to 4,790, while their share of all unique companies remained relatively stable at approximately 1.3–1.5 percent. Bloomberg–Equileap overlap increased markedly from 85 companies in 2022 to 472 in 2023, coinciding with Equileap’s expansion into emerging markets. By 2025, 531 companies appeared in all three sources, and overlapping companies were represented across 100 countries (Table 3).</p>
-<p><strong>Table 7. [Insert Exact Table 7 Title]</strong></p>
+<p><strong>Table 3. Overlapping Large Companies Across Data Sources, 2019–2025</strong></p>
 <div class="table-responsive">
 <table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">[Column 1]</th>
-<th style="text-align: left;">[Column 2]</th>
-<th style="text-align: left;">[Column 3]</th>
+<th style="text-align: left;">Metric</th>
+<th style="text-align: right;">2019</th>
+<th style="text-align: right;">2020</th>
+<th style="text-align: right;">2021</th>
+<th style="text-align: right;">2022</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">2024</th>
+<th style="text-align: right;">2025</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">Total unique companies</td>
+<td style="text-align: right;">262,562</td>
+<td style="text-align: right;">267,446</td>
+<td style="text-align: right;">293,356</td>
+<td style="text-align: right;">318,159</td>
+<td style="text-align: right;">328,468</td>
+<td style="text-align: right;">333,145</td>
+<td style="text-align: right;">323,715</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Overlapping companies</td>
+<td style="text-align: right;">3,503</td>
+<td style="text-align: right;">3,682</td>
+<td style="text-align: right;">3,864</td>
+<td style="text-align: right;">4,049</td>
+<td style="text-align: right;">4,769</td>
+<td style="text-align: right;">4,816</td>
+<td style="text-align: right;">4,790</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">% overlapping</td>
+<td style="text-align: right;">1.33%</td>
+<td style="text-align: right;">1.38%</td>
+<td style="text-align: right;">1.32%</td>
+<td style="text-align: right;">1.27%</td>
+<td style="text-align: right;">1.45%</td>
+<td style="text-align: right;">1.45%</td>
+<td style="text-align: right;">1.48%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Overlapping companies by source</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bloomberg</td>
+<td style="text-align: right;">1,859</td>
+<td style="text-align: right;">1,886</td>
+<td style="text-align: right;">1,953</td>
+<td style="text-align: right;">1,976</td>
+<td style="text-align: right;">2,385</td>
+<td style="text-align: right;">2,460</td>
+<td style="text-align: right;">2,454</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Equileap</td>
+<td style="text-align: right;">1,789</td>
+<td style="text-align: right;">1,948</td>
+<td style="text-align: right;">2,094</td>
+<td style="text-align: right;">2,266</td>
+<td style="text-align: right;">3,370</td>
+<td style="text-align: right;">3,415</td>
+<td style="text-align: right;">3,412</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Revelio</td>
+<td style="text-align: right;">3,431</td>
+<td style="text-align: right;">3,608</td>
+<td style="text-align: right;">3,787</td>
+<td style="text-align: right;">3,964</td>
+<td style="text-align: right;">4,297</td>
+<td style="text-align: right;">4,287</td>
+<td style="text-align: right;">4,245</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Overlap between sources</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bloomberg + Equileap</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">472</td>
+<td style="text-align: right;">529</td>
+<td style="text-align: right;">545</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bloomberg + Revelio</td>
+<td style="text-align: right;">1,714</td>
+<td style="text-align: right;">1,734</td>
+<td style="text-align: right;">1,770</td>
+<td style="text-align: right;">1,783</td>
+<td style="text-align: right;">1,399</td>
+<td style="text-align: right;">1,401</td>
+<td style="text-align: right;">1,378</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Equileap + Revelio</td>
+<td style="text-align: right;">1,644</td>
+<td style="text-align: right;">1,796</td>
+<td style="text-align: right;">1,911</td>
+<td style="text-align: right;">2,073</td>
+<td style="text-align: right;">2,384</td>
+<td style="text-align: right;">2,356</td>
+<td style="text-align: right;">2,336</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">All three</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">106</td>
+<td style="text-align: right;">108</td>
+<td style="text-align: right;">514</td>
+<td style="text-align: right;">530</td>
+<td style="text-align: right;">531</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Number of countries</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">93</td>
+<td style="text-align: right;">93</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">100</td>
 </tr>
 </tbody>
 </table>
 </div>
+<p><strong>Note:</strong> The table presents the number of large companies identified as overlapping across data sources covering 2019–2025. Pairwise categories exclude companies overlapping across all three sources.</p>
 <p>The composition of overlapping large firms varies across countries. In 2025, 738 of 3,731 unique large firms in China appeared in at least two sources, compared with 529 of 33,323 in India and 164 of 19,939 in Brazil. Overlap was also distributed differently across source combinations, with Bloomberg–Equileap accounting for the largest exclusive pairwise overlap in China, while Bloomberg–Revelio Labs predominated in India and Brazil (Table 4).</p>
-<p><strong>Figure 4. [Insert Exact Figure 4 Title]</strong></p>
-<div id="fig-harmonization-4" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-harmonization-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/harmonization-figure4.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+<p><strong>Table 4. Large-Firm Coverage and Overlap by Country and Source Combination, 2025</strong> ::: {.table-responsive}</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Metric</th>
+<th style="text-align: right;">China</th>
+<th style="text-align: right;">India</th>
+<th style="text-align: right;">Brazil</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Total unique companies</td>
+<td style="text-align: right;">3,731</td>
+<td style="text-align: right;">33,323</td>
+<td style="text-align: right;">19,939</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Overlapping companies</td>
+<td style="text-align: right;">738</td>
+<td style="text-align: right;">529</td>
+<td style="text-align: right;">164</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">% overlapping</td>
+<td style="text-align: right;">19.78%</td>
+<td style="text-align: right;">1.59%</td>
+<td style="text-align: right;">0.82%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Overlapping companies by source</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bloomberg</td>
+<td style="text-align: right;">730</td>
+<td style="text-align: right;">443</td>
+<td style="text-align: right;">138</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Equileap</td>
+<td style="text-align: right;">599</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">65</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Revelio</td>
+<td style="text-align: right;">347</td>
+<td style="text-align: right;">517</td>
+<td style="text-align: right;">157</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Overlap between sources</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bloomberg + Equileap</td>
+<td style="text-align: right;">391</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bloomberg + Revelio</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">289</td>
+<td style="text-align: right;">99</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Equileap + Revelio</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">86</td>
+<td style="text-align: right;">26</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">All three</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">142</td>
+<td style="text-align: right;">32</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;4: Figure 4 placeholder
-</figcaption>
-</figure>
-</div>
-<p>[INSERT FIGURE 4 SOURCE AND NOTES.]</p>
+<p><strong>Note:</strong> The table covers large firms with 50 or more employees in 2025. Unique firms are counted once across sources, while overlapping firms appear in at least two sources. Percentages represent the share of unique firms that overlap within each country. Source-specific counts include firms appearing in multiple sources, while pairwise combinations exclude firms appearing in all three sources, which are reported separately.</p>
 </section>
 <section id="cross-source-comparability" class="level3">
 <h3 class="anchored" data-anchor-id="cross-source-comparability">3.2 Cross-Source Comparability</h3>
@@ -483,87 +714,335 @@ Figure&nbsp;4: Figure 4 placeholder
 </tbody>
 </table>
 </div>
-<p>Statistical comparisons further assess differences and agreement between Bloomberg and Equileap among overlapping large firms across six selected indicators. For continuous indicators, differences are generally small, with relatively high agreement for women’s senior management and board representation, particularly in India and Brazil. Binary indicators also show generally high agreement, especially for women holding CFO and chairperson positions, although agreement varies across indicators and countries. Additional comparisons of pooled three-source agreement for women’s employment share and distributional differences between Bloomberg and Equileap are presented in Appendix C (Tables C.1 and C.2)</p>
-<p><strong>Figure 5. [Insert Exact Figure 5 Title]</strong></p>
-<div id="fig-harmonization-5" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-harmonization-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/harmonization-figure5.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+<p>Statistical comparisons further assess differences and agreement between Bloomberg and Equileap among overlapping large firms across six selected indicators. For continuous indicators, differences are generally small, with relatively high agreement for women’s senior management and board representation, particularly in India and Brazil. Binary indicators also show generally high agreement, especially for women holding CFO and chairperson positions, although agreement varies across indicators and countries. Additional comparisons of pooled three-source agreement for women’s employment share and distributional differences between Bloomberg and Equileap are presented in Appendix C (Tables C.1 and C.2).</p>
+<p><strong>Table 5. Statistical Comparison of Overlapping Indicators Across Data Sources, 2025</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Indicator</th>
+<th style="text-align: left;">Country</th>
+<th style="text-align: right;">Overlapping firms (n)</th>
+<th style="text-align: right;">Difference (pp)</th>
+<th style="text-align: right;">Agreement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Panel A. Continuous indicators</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">ICC</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Women executives</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">297</td>
+<td style="text-align: right;">-0.5</td>
+<td style="text-align: right;">0.71</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">-3.2**</td>
+<td style="text-align: right;">0.73</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">-2.1</td>
+<td style="text-align: right;">0.81</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Women in senior management</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">0.76</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">0.90</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">-0.7</td>
+<td style="text-align: right;">0.78</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Women on boards</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">486</td>
+<td style="text-align: right;">-1.3**</td>
+<td style="text-align: right;">0.68</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">-0.3</td>
+<td style="text-align: right;">0.94</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">-0.9</td>
+<td style="text-align: right;">0.86</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Panel B. Binary indicators</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">Cohen’s kappa</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gender pay gap disclosure</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">539</td>
+<td style="text-align: right;">3.0</td>
+<td style="text-align: right;">0.63</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">145</td>
+<td style="text-align: right;">0.7</td>
+<td style="text-align: right;">0.80</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">0.0</td>
+<td style="text-align: right;">1.00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Woman CFO or equivalent</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">153</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">0.87</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">-0.7</td>
+<td style="text-align: right;">0.94</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0.0</td>
+<td style="text-align: right;">1.00</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Woman chairperson</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">550</td>
+<td style="text-align: right;">0.0</td>
+<td style="text-align: right;">0.79</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">-0.7</td>
+<td style="text-align: right;">0.95</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">0.0</td>
+<td style="text-align: right;">1.00</td>
+</tr>
+</tbody>
+</table>
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;5: Figure 5 placeholder
-</figcaption>
-</figure>
-</div>
-<p>[INSERT FIGURE 5 SOURCE AND NOTES.]</p>
+<p><strong>Note:</strong> Differences are Bloomberg minus Equileap, in percentage points, among overlapping large firms with 50 or more employees in 2025. Agreement is measured using the intraclass correlation coefficient (ICC) for continuous indicators and Cohen’s kappa (κ) for binary indicators. Statistical significance is based on Holm-adjusted p-values: * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001.</p>
 </section>
 <section id="robustness-and-sensitivity-analysis" class="level3">
 <h3 class="anchored" data-anchor-id="robustness-and-sensitivity-analysis">3.3 Robustness and Sensitivity Analysis</h3>
 <p>The sensitivity analysis examines whether alternative source-priority rules materially affect harmonized estimates. For indicators shared by Bloomberg and Equileap, country-level aggregates are compared under alternative specifications that prioritize either source while retaining the same unique company population. Across the six selected indicators and three countries, changes are generally small, with absolute differences ranging from 0 to 0.74 percentage points. The largest changes occur for gender pay gap disclosure in China (−0.74 percentage points) and women’s executive representation in India (0.64 percentage points), while most other differences remain below 0.5 percentage points (Table 6). These results indicate limited sensitivity of harmonized country-level estimates to alternative source-priority rules for the selected indicators and countries.</p>
-<p><strong>Table 10. [Insert Exact Table 10 Title]</strong></p>
+<p><strong>Table 6. Sensitivity of Harmonized Estimates to Alternative Source-Priority Rules, 2025</strong></p>
 <div class="table-responsive">
 <table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">[Column 1]</th>
-<th style="text-align: left;">[Column 2]</th>
-<th style="text-align: left;">[Column 3]</th>
+<th style="text-align: left;">Indicator</th>
+<th style="text-align: left;">Country</th>
+<th style="text-align: right;">Bloomberg-first (%)</th>
+<th style="text-align: right;">Equileap-first (%)</th>
+<th style="text-align: right;">Change (pp)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">Women executives</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">25.88</td>
+<td style="text-align: right;">25.98</td>
+<td style="text-align: right;">0.10</td>
 </tr>
-</tbody>
-</table>
-</div>
-<p><strong>Table 11. [Insert Exact Table 11 Title]</strong></p>
-<div class="table-responsive">
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">[Column 1]</th>
-<th style="text-align: left;">[Column 2]</th>
-<th style="text-align: left;">[Column 3]</th>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">14.04</td>
+<td style="text-align: right;">14.68</td>
+<td style="text-align: right;">0.64</td>
 </tr>
-</thead>
-<tbody>
 <tr class="odd">
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">24.63</td>
+<td style="text-align: right;">25.07</td>
+<td style="text-align: right;">0.45</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Women in senior management</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">23.50</td>
+<td style="text-align: right;">23.44</td>
+<td style="text-align: right;">-0.06</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">11.31</td>
+<td style="text-align: right;">11.13</td>
+<td style="text-align: right;">-0.18</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">27.86</td>
+<td style="text-align: right;">27.99</td>
+<td style="text-align: right;">0.13</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Women on boards</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">21.76</td>
+<td style="text-align: right;">22.09</td>
+<td style="text-align: right;">0.32</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">20.02</td>
+<td style="text-align: right;">20.12</td>
+<td style="text-align: right;">0.10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">21.81</td>
+<td style="text-align: right;">22.01</td>
+<td style="text-align: right;">0.20</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gender pay gap disclosure</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">6.19</td>
+<td style="text-align: right;">5.45</td>
+<td style="text-align: right;">-0.74</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">96.99</td>
+<td style="text-align: right;">96.79</td>
+<td style="text-align: right;">-0.20</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">83.82</td>
+<td style="text-align: right;">83.82</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Woman CFO or equivalent</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">29.36</td>
+<td style="text-align: right;">29.13</td>
+<td style="text-align: right;">-0.22</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">6.16</td>
+<td style="text-align: right;">6.37</td>
+<td style="text-align: right;">0.21</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">8.90</td>
+<td style="text-align: right;">8.90</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Woman chairperson</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">6.47</td>
+<td style="text-align: right;">6.47</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">5.70</td>
+<td style="text-align: right;">5.91</td>
+<td style="text-align: right;">0.21</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">6.71</td>
+<td style="text-align: right;">6.71</td>
+<td style="text-align: right;">0.00</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><strong>Figure 6. [Insert Exact Figure 6 Title]</strong></p>
-<div id="fig-harmonization-6" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-harmonization-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/harmonization-figure6.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-harmonization-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;6: Figure 6 placeholder
-</figcaption>
-</figure>
-</div>
-<p>[INSERT FIGURE 6 SOURCE AND NOTES.]</p>
+<p><strong>Note:</strong> Estimates cover large firms with 50 or more employees in 2025. Changes are calculated as Equileap-first minus Bloomberg-first, holding the unique company population constant.</p>
+</section>
+<section id="limitations-and-interpretation" class="level3">
+<h3 class="anchored" data-anchor-id="limitations-and-interpretation">3.4 Limitations and Interpretation</h3>
+<p>Several considerations are relevant when interpreting the harmonized indicators. The underlying datasets differ in their coverage and are not designed to provide nationally representative samples of companies . Bloomberg and Equileap primarily cover larger publicly listed companies, while Revelio Labs draws on professional-profile data with coverage varying across countries, sectors, occupations, and demographic groups. The harmonized estimates therefore describe the companies represented in the combined dataset rather than the entire population of companies within a country.</p>
+<p>While harmonization applies a consistent methodology for combining observations across sources, some differences in indicator definitions, reporting periods, and measurement approaches remain. Firm-size classifications are based on employee counts available across the three sources, while company matching may be affected by differences in naming conventions, including company names recorded in different languages, as well as corporate restructuring. Although the composition of reporting companies remains relatively stable over time, changes in coverage or reporting practices may influence year-to-year comparisons. The cross-source comparability and sensitivity analyses focus on large firms in 2025, where Bloomberg and Equileap cover broadly similar company populations and have substantial overlap, compared with the wider firm coverage of Revelio Labs. The underlying methodological considerations also apply to other years within the 2019–2025 observation period.</p>
 </section>
 </section>
-<section id="iv.-methodological-considerations" class="level2">
-<h2 class="anchored" data-anchor-id="iv.-methodological-considerations">IV. Methodological Considerations</h2>
-<p>[PASTE YOUR FINAL SECTION IV TEXT.]</p>
-<p>The interpretation of harmonized estimates requires attention to differences in data collection, company coverage, indicator definitions, and reporting practices across sources.</p>
-<p>Harmonization expands the set of reporting companies but does not eliminate differences in the underlying source populations or establish national representativeness.</p>
-<p>[INSERT REMAINING METHODOLOGICAL CONSIDERATIONS.]</p>
-</section>
-<section id="v.-conclusion" class="level2">
-<h2 class="anchored" data-anchor-id="v.-conclusion">V. Conclusion</h2>
-<p>[PASTE YOUR FINAL CONCLUSION.]</p>
-<p>The harmonization methodology provides a consistent approach to integrating overlapping firm-level gender indicators from Revelio Labs, Bloomberg, and Equileap. It broadens company and country coverage while retaining source-specific estimates and documenting the methodological choices used to construct harmonized indicators.</p>
-<p>[INSERT REMAINING CONCLUSION TEXT.]</p>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">4. Conclusion</h2>
+<p>This note documents the methodology for harmonizing 11 overlapping gender indicators from Revelio Labs, Bloomberg, and Equileap over 2019–2025, providing a methodological guide for integrating firm-level data across multiple sources. Through predefined company-matching, source-selection, and aggregation procedures, the approach integrates complementary firm-level data, avoids duplicate observations, and expands company and geographic coverage for indicators on women’s representation in employment, leadership and firms’ gender-related policies. Cross-source comparisons show close agreement for several selected indicators, while sensitivity analyses indicate that harmonized country-level estimates remain largely consistent under alternative source-priority rules. The documented procedures provide a transparent and replicable framework for constructing and interpreting harmonized estimates for overlapping indicators across multiple data sources.</p>
 </section>
 <section id="references" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="references">References</h2>
@@ -614,34 +1093,6 @@ Figure&nbsp;6: Figure 6 placeholder
 </tr>
 </tbody>
 </table>
-</div>
-</section>
-<section id="appendix-b.-supplementary-methodological-results" class="level3">
-<h3 class="anchored" data-anchor-id="appendix-b.-supplementary-methodological-results">Appendix B. Supplementary Methodological Results</h3>
-<p>[PASTE YOUR FINAL APPENDIX B TEXT.]</p>
-<p><strong>Table 14. [Insert Exact Table 14 Title]</strong></p>
-<div class="table-responsive">
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">[Column 1]</th>
-<th style="text-align: left;">[Column 2]</th>
-<th style="text-align: left;">[Column 3]</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-<td style="text-align: left;">[Replace]</td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
-<section id="appendix-c.-additional-robustness-results" class="level3">
-<h3 class="anchored" data-anchor-id="appendix-c.-additional-robustness-results">Appendix C. Additional Robustness Results</h3>
-<p>[PASTE YOUR FINAL APPENDIX C TEXT.]</p>
 <p><strong>Table 15. [Insert Exact Table 15 Title]</strong></p>
 <div class="table-responsive">
 <table class="caption-top table">
@@ -661,6 +1112,296 @@ Figure&nbsp;6: Figure 6 placeholder
 </tbody>
 </table>
 </div>
+<p><strong>Table 15. [Insert Exact Table 15 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Table 15. [Insert Exact Table 15 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Table 15. [Insert Exact Table 15 Title]</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">[Column 1]</th>
+<th style="text-align: left;">[Column 2]</th>
+<th style="text-align: left;">[Column 3]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+<td style="text-align: left;">[Replace]</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="appendix-b.-supplementary-methodological-results" class="level3">
+<h3 class="anchored" data-anchor-id="appendix-b.-supplementary-methodological-results">Appendix B. Supplementary Methodological Results</h3>
+<p><strong>Table B.1. Comparison of Data Sources: Coverage, Methodology, and Limitations</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Dimension</th>
+<th style="text-align: left;">Equileap</th>
+<th style="text-align: left;">Bloomberg</th>
+<th style="text-align: left;">Revelio Labs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Unit of observation</td>
+<td style="text-align: left;">Company</td>
+<td style="text-align: left;">Company</td>
+<td style="text-align: left;">Individual professional profile and employment position</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Thematic focus</td>
+<td style="text-align: left;">Gender equality across leadership, workforce representation, compensation, work-life balance, policies, and transparency</td>
+<td style="text-align: left;">Corporate environmental, social, and governance (ESG) indicators, including workforce diversity and gender-related policies</td>
+<td style="text-align: left;">Workforce characteristics, including employment, occupations, seniority, education, skills, and compensation</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Temporal coverage</td>
+<td style="text-align: left;">From 2019</td>
+<td style="text-align: left;">From 2015</td>
+<td style="text-align: left;">Historical employment records; coverage varies by indicator and period</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Coverage size</td>
+<td style="text-align: left;">3,308 firms in 2019, increasing to 5,301 in 2025</td>
+<td style="text-align: left;">More than 16,000 firms across over 100 countries</td>
+<td style="text-align: left;">Global individual-level professional-profile data; no fixed company universe</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Geographic scope</td>
+<td style="text-align: left;">Initially concentrated in developed markets, with emerging-market coverage expanding from 2023</td>
+<td style="text-align: left;">More than 100 countries</td>
+<td style="text-align: left;">Global, with coverage varying across countries and demographic groups</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Company inclusion criteria</td>
+<td style="text-align: left;">Primarily medium- and large-cap companies selected using market capitalization and index-based criteria</td>
+<td style="text-align: left;">Companies included in Bloomberg’s ESG coverage, primarily publicly listed firms</td>
+<td style="text-align: left;">Individuals with publicly available professional profiles linked to identifiable employers</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Data collection</td>
+<td style="text-align: left;">Analyst compilation and assessment of publicly disclosed corporate information</td>
+<td style="text-align: left;">Automated data collection supplemented by analyst extraction from corporate disclosures</td>
+<td style="text-align: left;">Public professional-profile information collected, standardized, and processed using proprietary algorithms</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quality assurance</td>
+<td style="text-align: left;">Multistage review of company, indicator, and dataset information</td>
+<td style="text-align: left;">Automated validation and analyst review, supplemented by company verification processes</td>
+<td style="text-align: left;">Proprietary data processing, standardization, classification, and quality checks</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sector and occupation classification</td>
+<td style="text-align: left;">Company sectors mapped to NACE classifications</td>
+<td style="text-align: left;">NACE Rev.&nbsp;2.1 and NAICS classifications</td>
+<td style="text-align: left;">NAICS sector classification and proprietary occupational taxonomy, including O*NET mappings</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gender measurement</td>
+<td style="text-align: left;">Based primarily on company disclosures and reported gender-related policies</td>
+<td style="text-align: left;">Based primarily on company-reported gender information</td>
+<td style="text-align: left;">Probabilistically modeled female or male classification derived from professional-profile information</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sample weights</td>
+<td style="text-align: left;">No sample weights applied</td>
+<td style="text-align: left;">No sample weights applied</td>
+<td style="text-align: left;">Position-level weights adjust for differences in profile coverage, with additional company-level headcount calibration</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Principal limitations</td>
+<td style="text-align: left;">Not nationally representative; coverage and company composition vary over time</td>
+<td style="text-align: left;">Coverage depends on company disclosure practices and reporting availability; not nationally representative</td>
+<td style="text-align: left;">Not a workforce census; coverage varies across countries, occupations, and demographic groups; gender and compensation are modeled</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="appendix-c.-additional-robustness-results" class="level3">
+<h3 class="anchored" data-anchor-id="appendix-c.-additional-robustness-results">Appendix C. Additional Robustness Results</h3>
+<p><strong>Table C.1: Pooled Cross-Source Agreement for Women’s Employment Share, 2025</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Source pair</th>
+<th style="text-align: right;">Overlapping firms</th>
+<th style="text-align: right;">Mean difference (pp)</th>
+<th style="text-align: right;">SD of differences (pp)</th>
+<th style="text-align: left;">95% limits of agreement (pp)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Bloomberg–Equileap</td>
+<td style="text-align: right;">850</td>
+<td style="text-align: right;">+0.01</td>
+<td style="text-align: right;">3.94</td>
+<td style="text-align: left;">-7.7 to +7.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Revelio Labs–Equileap</td>
+<td style="text-align: right;">720</td>
+<td style="text-align: right;">-0.04</td>
+<td style="text-align: right;">9.79</td>
+<td style="text-align: left;">-19.2 to +19.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Revelio Labs–Bloomberg</td>
+<td style="text-align: right;">374</td>
+<td style="text-align: right;">-0.50</td>
+<td style="text-align: right;">12.72</td>
+<td style="text-align: left;">-25.4 to +24.4</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Note:</strong> Comparisons cover overlapping large firms with 50 or more employees across countries in 2025. Overlapping company counts vary by source pair. Differences are calculated as the first source minus the second, in percentage points; 95 percent limits of agreement equal the mean difference ±1.96 standard deviations.</p>
+<p><strong>Table C.2: Distributional Sensitivity Under Alternative Source-Priority Rules, 2025</strong></p>
+<div class="table-responsive">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Indicator</th>
+<th style="text-align: left;">Country</th>
+<th style="text-align: right;">Overlapping firms (n)</th>
+<th style="text-align: right;">Maximum CDF difference (pp)</th>
+<th style="text-align: left;">First-order stochastic dominance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Women executives</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">297</td>
+<td style="text-align: right;">11.4</td>
+<td style="text-align: left;">None</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">18.5</td>
+<td style="text-align: left;">Equileap dominates Bloomberg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">25.0</td>
+<td style="text-align: left;">None</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Women in senior management</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">5.3</td>
+<td style="text-align: left;">None</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">7.5</td>
+<td style="text-align: left;">None</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">20.0</td>
+<td style="text-align: left;">None</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Women on boards</td>
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">486</td>
+<td style="text-align: right;">14.4</td>
+<td style="text-align: left;">None</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">8.6</td>
+<td style="text-align: left;">None</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">17.2</td>
+<td style="text-align: left;">None</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Note:</strong> Comparisons cover overlapping large firms with 50 or more employees in 2025. Maximum CDF difference is the largest absolute difference between Bloomberg and Equileap cumulative distribution functions, expressed in percentage points. First-order stochastic dominance indicates that one source’s cumulative distribution lies at or below the other across all observed values.</p>
+<p>:::</p>
 
 
 </section>
