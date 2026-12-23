@@ -217,7 +217,7 @@ The World Bank Group (WBG) Private Sector Gender & Inclusion Data Hub (the Hub) 
 
 [Harmonization and Aggregation →](harmonization.qmd)
 
-[↓ Download Technical Note (PDF)](files/indicator-selection.pdf){.btn .btn-primary}
+[↓ Download Indicator Selection Note (PDF)](files/indicator-selection.pdf){.btn .btn-primary}
 
 :::
 
