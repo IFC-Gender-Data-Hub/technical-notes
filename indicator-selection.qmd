@@ -1,5 +1,5 @@
 ---
-title: "Selecting Indicators for the Gender Data Hub: A Methodological Guide"
+title: "Choosing Private Sector Gender & Inclusion Data Hub Indicators: A Guide to Indicator Selection"
 subtitle: "Technical note"
 
 author:
@@ -199,10 +199,22 @@ a:hover {
 
 The World Bank Group (WBG) Private Sector Gender & Inclusion Data Hub (the Hub) is designed to bring together and disseminate gender-disaggregated and inclusion-relevant indicators focused on private-sector outcomes. The Hub integrates indicators from public sources, including World Bank Enterprise Surveys (WBES), proprietary data providers (e.g., Bloomberg, Equileap, Revelio Labs, and Tracxn), and International Finance Corporation (IFC) internal systems through a hybrid internal–external architecture that balances accessibility, analytical depth, and data governance. This note outlines the indicator selection framework, including the quantitative and qualitative criteria used to assess indicator suitability, the role of consultation in validating selections, and the approaches for linking, internally processing, and harmonizing indicators where appropriate. It also describes the treatment of harmonized and source-specific estimates across the Hub's internal- and external-facing components. The framework supports consistent, transparent, and well-documented indicator selection to inform IFC operations, benchmarking, and broader private-sector gender analysis.
 
-Suggested citation: Welch, Matthew; Stacy, Brian; Wadhwa, Divyanshi; Serajuddin, Umar; Benschop, Thijs; Lee, Sinae; Maeda, Hiroko; Pirlea, Ana Florina. Choosing World Development Indicators: A Guide to Indicator Selection (English). Technical Note, Washington, D.C.: World Bank Group.
+---
 
-This note is prepared by Matthew Welch, Brian Stacy, Divyanshi Wadhwa, Umar Serajuddin, Thijs Benschop, Sinae Lee, Hiroko Maeda, Ana Florina Pirlea.
+**Suggested citation:**
 
+Gbadegesin, Tosin Kolajo; Nettikumara, Manjula K.;
+Tefera, Girum Abebe; Akkineni, Sri Sravya Raaga. 2026.
+*Selecting Indicators for the Gender Data Hub:
+A Methodological Guide*. Technical Note.
+Washington, DC: World Bank Group.
+
+**Prepared by:**
+
+Tosin Kolajo Gbadegesin, Manjula K. Nettikumara,
+Girum Abebe Tefera, and Sri Sravya Raaga Akkineni.
+
+---
 
 ## I. Introduction
 
@@ -232,24 +244,34 @@ Consistent with the five core areas of the indicator selection framework, an ind
 
 As with all multidimensional data quality frameworks, several attributes embedded in the Hub’s conceptual structure, such as private-sector relevance, institutional credibility, and methodological clarity, cannot be directly observed or measured with precision. These attributes are therefore assessed indirectly by using observable proxy metrics, as summarized in Table A1 (see Appendix). These metrics should be interpreted as indicative rather than conclusive, particularly for proprietary ESG data where methods and revisions may be only partially disclosed and subject to frequent data provider updates.
 
-[INSERT TABLE 1: INDICATOR ASSESSMENT CRITERIA]
+**Table 1. Framework for Indicator Selection in the Hub**
 
-Table 1: Framework for Indicator Selection in the Hub
-Area	Dimension	Definition (Adapted for the Hub)
- Relevance	Gender & Inclusion Relevance	Data has a clear conceptual link to gender equality and broader dimensions of economic inclusion in private-sector contexts and belongs to one of the ten themes.
-	Policy & Strategy Alignment	Data aligns with the WBG Gender Strategy 2024–2030, IFC Roadmap 2030, and SDG 5 on gender equality.
-Ease of Use	Accessible	Data is available to authorized users through open or licensed platforms with clear access protocols and minimal technical barriers.
-	Understandable	Data is accompanied by clear metadata, definitions, and methodological notes that support correct interpretation.
-	Interoperable	Data can be integrated with other datasets using common identifiers and standards (e.g., International Organization for Standardization [ISO] country codes).
-Trustworthiness	Institutionally Credible	Data originates from a recognized public institution or a reputable commercial provider with documented governance and audit processes.
-	Methodologically Transparent	Indicator construction methods, including models, scoring, and weighting systems, are documented to a degree that supports analytical scrutiny.
-	Confidentiality & Licensing Protected	Sensitive firm-level or individual-level data are securely protected, and usage complies with contractual licensing and redistribution rules.
-Adequate Coverage & Continuity	Geographic Coverage	Data covers at least 30 countries, where cross-country analysis is intended, to support meaningful global and regional comparisons.
-	Periodic & Continuous	Data is collected and updated at regular intervals to support consistent monitoring over time.
-High Quality	Accurate	Data reflects intended concepts with minimal measurement or reporting error.
-	Comparable	Data follows consistent definitions and standards that allow comparison across geography, income groups, and time.
-	Granular	Data is sufficiently detailed to allow disaggregation by geography, sector, industry, and firm size where relevant or necessary.
-	Non-Redundant	Data does not duplicate other available indicators without analytical justification, ensuring efficiency and conceptual clarity.
+::: {#tbl-indicator-selection-framework}
+
+**Table 1. Framework for Indicator Selection in the Hub**
+
+<div style="overflow-x: auto; width: 100%;">
+
+| Area | Dimension | Definition (Adapted for the Hub) |
+|:---|:---|:---|
+| **Relevance** | Gender & Inclusion Relevance | Data has a clear conceptual link to gender equality and broader dimensions of economic inclusion in private-sector contexts and belongs to one of the ten themes. |
+| | Policy & Strategy Alignment | Data aligns with the WBG Gender Strategy 2024–2030, IFC Roadmap 2030, and SDG 5 on gender equality. |
+| **Ease of Use** | Accessible | Data is available to authorized users through open or licensed platforms with clear access protocols and minimal technical barriers. |
+| | Understandable | Data is accompanied by clear metadata, definitions, and methodological notes that support correct interpretation. |
+| | Interoperable | Data can be integrated with other datasets using common identifiers and standards (e.g., International Organization for Standardization [ISO] country codes). |
+| **Trustworthiness** | Institutionally Credible | Data originates from a recognized public institution or a reputable commercial provider with documented governance and audit processes. |
+| | Methodologically Transparent | Indicator construction methods, including models, scoring, and weighting systems, are documented to a degree that supports analytical scrutiny. |
+| | Confidentiality & Licensing Protected | Sensitive firm-level or individual-level data are securely protected, and usage complies with contractual licensing and redistribution rules. |
+| **Adequate Coverage & Continuity** | Geographic Coverage | Data covers at least 30 countries, where cross-country analysis is intended, to support meaningful global and regional comparisons. |
+| | Periodic & Continuous | Data is collected and updated at regular intervals to support consistent monitoring over time. |
+| **High Quality** | Accurate | Data reflects intended concepts with minimal measurement or reporting error. |
+| | Comparable | Data follows consistent definitions and standards that allow comparison across geography, income groups, and time. |
+| | Granular | Data is sufficiently detailed to allow disaggregation by geography, sector, industry, and firm size where relevant or necessary. |
+| | Non-Redundant | Data does not duplicate other available indicators without analytical justification, ensuring efficiency and conceptual clarity. |
+
+</div>
+
+:::
 
 While the indicator selection criteria outlined in this framework provide a structured and transparent basis for assessing indicator suitability, they constitute only one component of the Hub’s overall decision-making process. As illustrated in Figure 1, final decisions on the inclusion or exclusion of indicators are reached through a structured consultative process involving the Internal Working Group, the Internal Advisory Group, and the External Advisory Group, complemented by targeted consultations with IFC gender and industry specialists. These deliberations integrate evidence from qualitative and quantitative assessment with expert judgment to ensure technical rigor, operational relevance, and strategic alignment with IFC’s private-sector gender and economic inclusion objectives.
 
@@ -290,13 +312,23 @@ The Hub supports sector, firm-size, and sex-based disaggregation where available
 
 **Table 2. Sector and Firm-Size Classification by Source**
 
-| Source | Sector Classification | Firm-Size Classification |
-|---|---|---|
-| Revelio Labs | ISIC section | Small: 1–4; Medium: 5–49; Large: 50+ |
-| WBES | Available for selected indicators | Small: 5–19; Medium: 20–99; Large: 100+ |
-| Bloomberg | ISIC section | Small: 1–4; Medium: 5–49; Large: 50+ |
-| Equileap | ISIC section | Small: 1–4; Medium: 5–49; Large: 50+ |
-| Tracxn | Not available | Not available |
+::: {#tbl-sector-firm-size}
+
+**Table 2. Sector and Firm-Size Classification by Source**
+
+<div style="overflow-x: auto; width: 100%;">
+
+| Source | Sector (ISIC) | Firm-Size Classification |
+|:---|:---|:---|
+| Revelio Labs | Available for all indicators (ISIC section letter) | ILO-aligned: small (1–4 employees), medium (5–49), large (50+); classification based on observed online professional profiles |
+| World Bank Enterprise Surveys (WBES) | Available for selected indicators | Survey-based: small (5–19 employees), medium (20–99), large (100+) |
+| Bloomberg | Available for all indicators (ISIC section letter) | ILO-based; predominantly large firms (50+), few medium (5–49), and less than 2 percent small (1–4) |
+| Equileap | Available for all indicators (ISIC section letter) | ILO-based; predominantly large firms (50+), few medium (5–49), and less than 2 percent small (1–4) |
+| Tracxn | Not applicable | Not applicable |
+
+</div>
+
+:::
 
 
 ### F. Classification Crosswalks
@@ -333,9 +365,26 @@ Table 3 illustrates how the indicator selection criteria are applied across data
 
 Proprietary indicators illustrate how the Hub balances analytical relevance, coverage, and data availability. The proportion of managers who are women (Equileap) and retention rate of women (Revelio Labs) provide insights into corporate leadership and employment continuity, with sector and firm-size disaggregation. The share of companies with a female founder (Tracxn) contributes entrepreneurship insights but lacks these disaggregations. The percentage of women in the top pay quartile (Bloomberg) is retained for its historical relevance despite discontinued updates. The percentage of female executives (Bloomberg and Equileap) illustrates the harmonization of comparable indicators, with harmonized estimates presented by default and source-specific estimates accessible through a filter. These indicators are available in both Hub components, subject to licensing conditions. In contrast, the proportion of women on boards of IFC client companies, sourced from IFC's AIMM Navigator, illustrates the inclusion of internal operational indicators, with access restricted to the internal-facing Hub due to confidentiality requirements.
 
+::: {#tbl-indicator-assessment}
+
 **Table 3. Indicator Assessment Outcomes Across Data Sources**
 
-[PASTE FINAL TABLE 3]
+<div style="overflow-x: auto; width: 100%;">
+
+| Indicator | Economies Covered | Time Span | Trusted Methodology | Regular Updates | On Gender Portal / Data360 | Hub Availability |
+|:---|:---:|:---:|:---:|:---:|:---:|:---|
+| The law prohibits discrimination in access to credit based on gender [WBL] | 189 | 1994–2024 | Yes | Yes | Yes | Both internal and external |
+| Proportion of managers who are women/female, expressed as a percentage of all managers [Equileap] | 45 | 2019–2024 | Yes | Yes | No | Both internal and external |
+| Proportion of board members who are women among IFC client companies (%) [AIMM Navigator] | 143 | 2005–2024 | Yes | Yes | No | Internal |
+| Percentage of women in the top pay quartile, by total compensation [Bloomberg] | 117 | 2015–2023 | Yes | Discontinued | No | Both internal and external |
+| Percentage of female executives [Bloomberg/Equileap] | 42/47 | 2005–2025 / 2019–2024 | Yes | Yes | No | Both internal and external |
+| Retention rate of women [Revelio Labs] | 218 | 2015–2025 | Yes | Yes | No | Both internal and external |
+| Female-owned firms with a checking or savings account (%) [WBES] | 190 | 2006–2026 | Yes | Yes | No | Both internal and external |
+| Share of companies with female founder [Tracxn] | 125 | 2015–2025 | Yes | Yes | No | Both internal and external |
+
+</div>
+
+:::
 
 
 ## V. Conclusion
@@ -371,7 +420,24 @@ World Bank Group. 2024. World Bank Group Gender Strategy 2024–2030: Accelerate
 
 ## Appendix {.unnumbered}
 
-Table A1: Assessing Indicator Suitability for the Data Hub
+::: {#tbl-appendix-indicator-suitability}
+
+**Table A1. Assessing Indicator Suitability for the Data Hub**
+
+<div style="overflow-x: auto; width: 100%;">
+
+| Area | Qualitative Metrics | Quantitative Metrics |
+|:---|:---|:---|
+| **Relevance** | • Indicators have a clear conceptual link to gender equality and women’s economic inclusion in the private sector and belong to one of the ten thematic categories.<br>• Indicators align with the WBG Gender Strategy 2024–2030, IFC Roadmap 2030, and SDG 5. | |
+| **Ease of Use** | • Data is produced using transparent and clearly documented methodologies, including definitions and construction processes for both official and proprietary indicators.<br>• Data is accompanied by accessible metadata that supports correct interpretation by investors, policymakers, and analysts. | • Availability of open, restricted, or licensed access classification.<br>• Presence of downloadable machine-readable formats (e.g., comma-separated values [CSV], API).<br>• Existence of publicly available or user-accessible methodology documentation. |
+| **Trustworthiness** | • Data production ensures confidentiality, impartiality, and protection of sensitive firm-level or individual-level information.<br>• Data is sourced from reputable public institutions or established commercial providers with documented governance practices.<br>• Data is regularly curated and audited to ensure accuracy and completeness. | • Minimal incidences of restatements. |
+| **Adequate Coverage & Continuity** | • Data values are regularly updated and expected to continue being updated over time.<br>• Data includes relevant subgroup details for comprehensive gender and inclusion analysis, including disaggregation by geography, sector, industry, or firm size where applicable.<br>• Availability of time series data and timely updates. | • Number of countries covered.<br>• Share of countries with non-missing values.<br>• Proportion of low- and middle-income countries covered.<br>• Length of continuous time series.<br>• Most recent year of available data. |
+| **High Quality** | • Data complies with domain-relevant international statistical, financial, or ESG standards.<br>• Consistency in methodology over time is maintained to support comparability.<br>• Data is unique and does not duplicate other available indicators without clear analytical justification.<br>• Gender-disaggregated measures are conceptually consistent across time and geography. | |
+
+</div>
+
+:::
+
 
 <div class="note-footer">
 
