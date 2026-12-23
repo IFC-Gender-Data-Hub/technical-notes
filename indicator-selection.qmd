@@ -19,6 +19,8 @@ format:
     smooth-scroll: true
     anchor-sections: true
     page-layout: article
+
+title-block-style: none
 ---
 
 <style>
@@ -196,25 +198,28 @@ a:hover {
 
 </style>
 
+::: {.note-header}
 
-<div class="note-navigation">
-
-[← Technical Notes Home](index.qmd) |
-[Harmonization and Aggregation](harmonization.qmd)
-
+<div class="note-meta">
+<span class="meta-label">LAST UPDATED</span>
+<span class="meta-date">December 22, 2026</span>
 </div>
 
-
-<div class="pdf-download">
-
-[↓ Download Technical Note (PDF)](files/indicator-selection.pdf)
-
-</div>
-
+:::
 
 ## Abstract {.unnumbered}
 
 The World Bank Group (WBG) Private Sector Gender & Inclusion Data Hub (the Hub) is designed to bring together and disseminate gender-disaggregated and inclusion-relevant indicators focused on private-sector outcomes. The Hub integrates indicators from public sources, including World Bank Enterprise Surveys (WBES), proprietary data providers (e.g., Bloomberg, Equileap, Revelio Labs, and Tracxn), and International Finance Corporation (IFC) internal systems through a hybrid internal–external architecture that balances accessibility, analytical depth, and data governance. This note outlines the indicator selection framework, including the quantitative and qualitative criteria used to assess indicator suitability, the role of consultation in validating selections, and the approaches for linking, internally processing, and harmonizing indicators where appropriate. It also describes the treatment of harmonized and source-specific estimates across the Hub's internal- and external-facing components. The framework supports consistent, transparent, and well-documented indicator selection to inform IFC operations, benchmarking, and broader private-sector gender analysis.
+
+::: {.note-actions}
+
+[← Technical Notes Home](index.qmd)
+
+[Harmonization and Aggregation →](harmonization.qmd)
+
+[↓ Download Technical Note (PDF)](files/indicator-selection.pdf){.btn .btn-primary}
+
+:::
 
 ---
 
@@ -481,8 +486,3 @@ World Bank Group. 2024. *World Bank Group Gender Strategy 2024–2030: Accelerat
 :::
 
 
-<div class="note-footer">
-
-Gender Department, World Bank Group
-
-</div>
