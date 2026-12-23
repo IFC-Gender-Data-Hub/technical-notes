@@ -192,5 +192,5 @@ Read Technical Note →
 </div>
 
 <div class="hub-footer">
-World Bank Group | Private Sector Gender & Inclusion Data Hub
+Gender Department, World Bank Group
 </div>
