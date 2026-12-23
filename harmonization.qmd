@@ -157,6 +157,17 @@ The three datasets differ substantially in company coverage and firm-size distri
 <tbody>
 
 <tr>
+<td><strong>Total companies</strong></td>
+<td><strong>5,160</strong></td>
+<td><strong>5,213</strong></td>
+<td><strong>17,112,450</strong></td>
+</tr>
+
+<tr>
+<td colspan="4"><strong>All country-years</strong></td>
+</tr>
+
+<tr>
 <td>Large (50+ people)</td>
 <td>5,074</td>
 <td>5,153</td>
@@ -170,6 +181,40 @@ The three datasets differ substantially in company coverage and firm-size distri
 <td>3,892,997</td>
 </tr>
 
+<tr>
+<td>Small (1–4 people)</td>
+<td>12</td>
+<td>3</td>
+<td>15,224,287</td>
+</tr>
+
+<tr>
+<td colspan="4">
+<strong>After applying the five-company reporting threshold</strong>
+</td>
+</tr>
+
+<tr>
+<td>Large (50+ people)</td>
+<td>5,007</td>
+<td>5,117</td>
+<td>392,872</td>
+</tr>
+
+<tr>
+<td>Medium (5–49 people)</td>
+<td>24</td>
+<td>47</td>
+<td>3,892,992</td>
+</tr>
+
+<tr>
+<td>Small (1–4 people)</td>
+<td>—</td>
+<td>—</td>
+<td>15,224,286</td>
+</tr>
+
 <tr class="table-note-row">
 <td colspan="4">
 <strong>Note:</strong> Present the number of firms by source and firm-size category before and after applying the five-company reporting threshold. The analysis covers 2019–2025, the common period of data availability across the three sources. Firm-size categories are defined as small (1–4 employees), medium (5–49 employees), and large (50 or more employees). The five-company reporting threshold is applied to country-year reporting groups. A dash indicates that no companies remain in eligible reporting groups.
@@ -177,6 +222,7 @@ The three datasets differ substantially in company coverage and firm-size distri
 </tr>
 
 </tbody>
+
 </table>
 
 </div>
