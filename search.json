@@ -1,12 +1,57 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Gender Data Hub | Technical Notes",
-    "section": "",
-    "text": "Gender Data Hub Technical Notes\n\n\nMethodological documentation supporting the World Bank Group’s Private Sector Gender & Inclusion Data Hub. These notes explain how indicators are selected, assessed, harmonized, and aggregated to support consistent and transparent data analysis.\n\n\n\nMethodological Notes\n\n\n\n\nIndicator Selection\n\n\nDescribes the framework for assessing and selecting indicators, including relevance, data quality, coverage, accessibility, and the approaches used to integrate different data sources into the Hub.\n\n Read Technical Note → \n\n\n\nHarmonization and Aggregation\n\n\nExplains the methodology for combining comparable firm-level gender indicators across data providers, including company matching, source-priority rules, aggregation, and cross-source comparability.\n\n Read Technical Note → \n\n\n\nGender Department, World Bank Group",
+    "objectID": "harmonization.html#source-universe-and-coverage",
+    "href": "harmonization.html#source-universe-and-coverage",
+    "title": "Harmonization and Aggregation",
+    "section": "Source universe and coverage",
+    "text": "Source universe and coverage\nNote that each source (for example Revelio online professional profiles, Bloomberg listed firms) represents a specific universe, and aggregates describe that universe rather than the whole economy.",
     "crumbs": [
-      "Home"
+      "Technical Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#aggregation-rules",
+    "href": "harmonization.html#aggregation-rules",
+    "title": "Harmonization and Aggregation",
+    "section": "Aggregation rules",
+    "text": "Aggregation rules\n\nShares and rates\nPool the weighted numerator and weighted denominator across the covered countries, then divide. This is identical to a denominator-weighted mean of country shares (Mahler et al. 2022).\n\n\nMeans\nWeight country means by the relevant headcount: the group mean equals the sum of country totals over the sum of headcounts.\n\n\nMedians and percentiles\nCompute from the pooled weighted records (or stored weighted bins). Medians cannot be reconstructed from country medians.\n\n\nRepresentation ratios\nDecompose into the four underlying counts, pool each across countries, form the two shares at the target level, then take their ratio.",
+    "crumbs": [
+      "Technical Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#weighting-and-population-coverage-thresholds",
+    "href": "harmonization.html#weighting-and-population-coverage-thresholds",
+    "title": "Harmonization and Aggregation",
+    "section": "Weighting and population coverage thresholds",
+    "text": "Weighting and population coverage thresholds\nMeasure coverage by the share of the aggregate’s denominator (population or employment) covered, not by the count of countries, and apply a minimum coverage threshold per indicator, per year, and per aggregate.",
+    "crumbs": [
+      "Technical Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#time-series-construction",
+    "href": "harmonization.html#time-series-construction",
+    "title": "Harmonization and Aggregation",
+    "section": "Time-series construction",
+    "text": "Time-series construction\nHold the country sample consistent across years, use same-year weights for levels, and flag the most recent years where source coverage is still filling in.",
+    "crumbs": [
+      "Technical Notes",
+      "Harmonization and Aggregation"
+    ]
+  },
+  {
+    "objectID": "harmonization.html#references",
+    "href": "harmonization.html#references",
+    "title": "Harmonization and Aggregation",
+    "section": "References",
+    "text": "References\n\n\nMahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. When Is There Enough Data to Create a Global Statistic? Policy Research Working Paper No. 10034. World Bank.",
+    "crumbs": [
+      "Technical Notes",
+      "Harmonization and Aggregation"
     ]
   },
   {
@@ -14,7 +59,7 @@
     "href": "indicator-selection.html",
     "title": "Choosing Private Sector Gender & Inclusion Data Hub Indicators: A Guide to Indicator Selection",
     "section": "",
-    "text": "Technical note\nGender Department, World Bank Group\n\nDecember 23, 2026\n:::\nWhile the indicator selection criteria outlined in this framework provide a structured and transparent basis for assessing indicator suitability, they constitute only one component of the Hub’s overall decision-making process. As illustrated in Figure 1, final decisions on the inclusion or exclusion of indicators are reached through a structured consultative process involving the Internal Working Group, the Internal Advisory Group, and the External Advisory Group, complemented by targeted consultations with IFC gender and industry specialists. These deliberations integrate evidence from qualitative and quantitative assessment with expert judgment to ensure technical rigor, operational relevance, and strategic alignment with IFC’s private-sector gender and economic inclusion objectives.\nAt the same time, the decision-making sequence depicted in Figure 1 is intended as a guiding framework rather than a rigid workflow and allows flexibility in assessing different data sources. Throughout the process, relevant data providers and data-owning teams are consulted to clarify metadata, methodologies, and identified gaps, regardless of the source. In addition, the criteria outlined in Table 1 are applied iteratively rather than sequentially, with decisions reflecting trade-offs across areas such as relevance, coverage, quality, and usability, informed by expert judgment and operational context.",
+    "text": "Technical note\nGender Department, World Bank Group\n:::\nWhile the indicator selection criteria outlined in this framework provide a structured and transparent basis for assessing indicator suitability, they constitute only one component of the Hub’s overall decision-making process. As illustrated in Figure 1, final decisions on the inclusion or exclusion of indicators are reached through a structured consultative process involving the Internal Working Group, the Internal Advisory Group, and the External Advisory Group, complemented by targeted consultations with IFC gender and industry specialists. These deliberations integrate evidence from qualitative and quantitative assessment with expert judgment to ensure technical rigor, operational relevance, and strategic alignment with IFC’s private-sector gender and economic inclusion objectives.\nAt the same time, the decision-making sequence depicted in Figure 1 is intended as a guiding framework rather than a rigid workflow and allows flexibility in assessing different data sources. Throughout the process, relevant data providers and data-owning teams are consulted to clarify metadata, methodologies, and identified gaps, regardless of the source. In addition, the criteria outlined in Table 1 are applied iteratively rather than sequentially, with decisions reflecting trade-offs across areas such as relevance, coverage, quality, and usability, informed by expert judgment and operational context.",
     "crumbs": [
       "Technical Notes",
       "Indicator Selection"
@@ -109,58 +154,13 @@
     ]
   },
   {
-    "objectID": "harmonization.html#source-universe-and-coverage",
-    "href": "harmonization.html#source-universe-and-coverage",
-    "title": "Harmonization and Aggregation",
-    "section": "Source universe and coverage",
-    "text": "Source universe and coverage\nNote that each source (for example Revelio online professional profiles, Bloomberg listed firms) represents a specific universe, and aggregates describe that universe rather than the whole economy.",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Gender Data Hub | Technical Notes",
+    "section": "",
+    "text": "Gender Data Hub Technical Notes\n\n\nMethodological documentation supporting the World Bank Group’s Private Sector Gender & Inclusion Data Hub. These notes explain how indicators are selected, assessed, harmonized, and aggregated to support consistent and transparent data analysis.\n\n\n\nMethodological Notes\n\n\n\n\nIndicator Selection\n\n\nDescribes the framework for assessing and selecting indicators, including relevance, data quality, coverage, accessibility, and the approaches used to integrate different data sources into the Hub.\n\n Read Technical Note → \n\n\n\nHarmonization and Aggregation\n\n\nExplains the methodology for combining comparable firm-level gender indicators across data providers, including company matching, source-priority rules, aggregation, and cross-source comparability.\n\n Read Technical Note → \n\n\n\nGender Department, World Bank Group",
     "crumbs": [
-      "Technical Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#aggregation-rules",
-    "href": "harmonization.html#aggregation-rules",
-    "title": "Harmonization and Aggregation",
-    "section": "Aggregation rules",
-    "text": "Aggregation rules\n\nShares and rates\nPool the weighted numerator and weighted denominator across the covered countries, then divide. This is identical to a denominator-weighted mean of country shares (Mahler et al. 2022).\n\n\nMeans\nWeight country means by the relevant headcount: the group mean equals the sum of country totals over the sum of headcounts.\n\n\nMedians and percentiles\nCompute from the pooled weighted records (or stored weighted bins). Medians cannot be reconstructed from country medians.\n\n\nRepresentation ratios\nDecompose into the four underlying counts, pool each across countries, form the two shares at the target level, then take their ratio.",
-    "crumbs": [
-      "Technical Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#weighting-and-population-coverage-thresholds",
-    "href": "harmonization.html#weighting-and-population-coverage-thresholds",
-    "title": "Harmonization and Aggregation",
-    "section": "Weighting and population coverage thresholds",
-    "text": "Weighting and population coverage thresholds\nMeasure coverage by the share of the aggregate’s denominator (population or employment) covered, not by the count of countries, and apply a minimum coverage threshold per indicator, per year, and per aggregate.",
-    "crumbs": [
-      "Technical Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#time-series-construction",
-    "href": "harmonization.html#time-series-construction",
-    "title": "Harmonization and Aggregation",
-    "section": "Time-series construction",
-    "text": "Time-series construction\nHold the country sample consistent across years, use same-year weights for levels, and flag the most recent years where source coverage is still filling in.",
-    "crumbs": [
-      "Technical Notes",
-      "Harmonization and Aggregation"
-    ]
-  },
-  {
-    "objectID": "harmonization.html#references",
-    "href": "harmonization.html#references",
-    "title": "Harmonization and Aggregation",
-    "section": "References",
-    "text": "References\n\n\nMahler, Daniel Gerszon, Umar Serajuddin, and Hiroko Maeda. 2022. When Is There Enough Data to Create a Global Statistic? Policy Research Working Paper No. 10034. World Bank.",
-    "crumbs": [
-      "Technical Notes",
-      "Harmonization and Aggregation"
+      "Home"
     ]
   }
 ]
