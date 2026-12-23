@@ -1,38 +1,512 @@
 ---
-title: "Indicator Selection"
+title: "Selecting Indicators for the Gender Data Hub: A Methodological Guide"
 subtitle: "Technical note"
+
 author:
-  - name: "Gender Data Team, World Bank Group / IFC"
+  - name: "Gender Department, World Bank Group"
+
 date: last-modified
-abstract: |
-  One-paragraph summary of the criteria used to select indicators for the
-  Gender Data Hub, and the process for adding or retiring them.
+date-format: "MMMM D, YYYY"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-location: left
+    toc-title: "Contents"
+    toc-depth: 3
+    number-sections: false
+    smooth-scroll: true
+    anchor-sections: true
+    page-layout: article
 ---
 
-## Introduction
+<style>
 
-State the purpose of the note and the scope of the indicator set.
+/* Overall content */
+main.content {
+  max-width: 900px;
+  line-height: 1.75;
+  font-size: 1rem;
+}
 
-## Framework for assessing indicators
+/* Title */
+.quarto-title h1.title {
+  color: #183B68;
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 15px;
+}
 
-### Quantitative criteria
+/* Subtitle */
+.quarto-title .subtitle {
+  color: #526477;
+  font-size: 1.3rem;
+  font-weight: 400;
+}
 
-Coverage, frequency, timeliness, and comparability thresholds an indicator
-must meet before it is published at a given level of aggregation.
+/* Headings */
+main.content h2 {
+  color: #183B68;
+  font-size: 1.65rem;
+  font-weight: 650;
+  margin-top: 2.8rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
 
-### Qualitative criteria
+main.content h3 {
+  color: #007DBA;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 2rem;
+}
 
-Relevance to the private-sector gender agenda, interpretability, and
-source credibility.
+/* Table of contents */
+#TOC {
+  font-size: 0.9rem;
+}
 
-## Sources
+#TOC a {
+  color: #425466;
+  text-decoration: none;
+}
 
-Describe the source universe (for example Revelio, Bloomberg, Enterprise
-Surveys) and what each covers.
+#TOC a:hover,
+#TOC .active {
+  color: #007DBA;
+}
 
-## Conclusion
+/* Tables */
+table {
+  width: 100%;
+  font-size: 0.9rem;
+  border-collapse: collapse;
+}
 
-## References
+thead {
+  background-color: #edf5fa;
+}
 
-::: {#refs}
-:::
+th {
+  color: #183B68;
+  font-weight: 650;
+}
+
+td, th {
+  padding: 10px;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Figures */
+.quarto-figure {
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.quarto-figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Links */
+a {
+  color: #007DBA;
+}
+
+a:hover {
+  color: #005F91;
+}
+
+/* Download button */
+.pdf-download {
+  margin: 25px 0 35px;
+}
+
+.pdf-download a {
+  display: inline-block;
+  background-color: #007DBA;
+  color: #ffffff !important;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.pdf-download a:hover {
+  background-color: #005F91;
+}
+
+/* Navigation links */
+.note-navigation {
+  margin: 30px 0;
+  padding: 15px 0;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+.note-footer {
+  text-align: center;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 50px;
+  padding: 25px 10px;
+  color: #6b7785;
+  font-size: 0.88rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  main.content {
+    font-size: 0.95rem;
+  }
+
+  .quarto-title h1.title {
+    font-size: 1.8rem;
+  }
+
+  main.content h2 {
+    font-size: 1.4rem;
+  }
+}
+
+</style>
+
+
+<div class="note-navigation">
+
+[← Technical Notes Home](index.qmd) |
+[Harmonization and Aggregation](harmonization.qmd)
+
+</div>
+
+
+<div class="pdf-download">
+
+[↓ Download Technical Note (PDF)](files/indicator-selection.pdf)
+
+</div>
+
+
+## Abstract {.unnumbered}
+
+The World Bank Group's Private Sector Gender & Inclusion Data Hub is
+designed to bring together and disseminate gender-disaggregated and
+inclusion-relevant indicators focused on private-sector outcomes.
+
+The Hub integrates indicators from public sources, including World Bank
+Enterprise Surveys (WBES), proprietary data providers such as Bloomberg,
+Equileap, Revelio Labs, and Tracxn, and IFC internal systems through a
+hybrid internal–external architecture that balances accessibility,
+analytical depth, and data governance.
+
+This document outlines the indicator selection framework, including
+the quantitative and qualitative criteria used to assess indicator
+suitability, the role of consultation in validating selections, and
+the approaches for linking, internally processing, and harmonizing
+indicators where appropriate. It also describes the treatment of
+harmonized and source-specific estimates across the Hub's internal-
+and external-facing components.
+
+The framework supports consistent, transparent, and well-documented
+indicator selection to inform IFC operations, benchmarking, and
+broader private-sector gender analysis.
+
+
+## I. Introduction
+
+The World Bank Group's Private Sector Gender & Inclusion Data Hub
+(hereafter, the Hub) is designed to bring together gender-disaggregated
+and inclusion-relevant indicators focused on private-sector outcomes.
+
+The Hub aims to support IFC operational teams and external stakeholders,
+including investors, financial institutions, MSMEs, corporations,
+development partners, and researchers, seeking actionable data for
+decision-making and benchmarking.
+
+By providing country-level indicators with sector, firm-size, and other
+relevant disaggregations where available, the Hub supports more granular
+analysis of gender and economic inclusion in the private sector.
+
+[PASTE REMAINING INTRODUCTION PARAGRAPHS]
+
+
+## II. Framework for Assessing Indicators
+
+The Hub applies a structured indicator assessment framework to support
+consistent and transparent decisions regarding indicator inclusion.
+
+The framework considers quantitative and qualitative criteria,
+recognizing that indicator suitability depends on analytical relevance,
+data availability, methodological quality, and intended use.
+
+
+### 2.1 Quantitative Criteria for Inclusion
+
+[PASTE FINAL QUANTITATIVE CRITERIA]
+
+[INSERT TABLE 1: INDICATOR ASSESSMENT CRITERIA]
+
+
+### 2.2 Qualitative Criteria for Inclusion
+
+[PASTE FINAL QUALITATIVE CRITERIA]
+
+
+### 2.3 Indicator Assessment and Decision-Making Process
+
+The assessment process provides a guiding framework rather than
+a rigid sequence. Relevant data providers and data-owning teams
+may be consulted to clarify metadata, methodologies, and identified
+gaps across data sources.
+
+The criteria are considered iteratively, with decisions informed
+by analytical relevance, data availability, technical review,
+and expert judgment.
+
+[PASTE REMAINING ASSESSMENT PROCESS]
+
+
+![Figure 1. Indicator Assessment Framework](images/figure1-indicator-assessment.png){#fig-indicator-assessment fig-align="center" width="90%"}
+
+
+## III. Data Integration and Indicator Presentation
+
+The Hub uses different integration approaches depending on the
+underlying data source, methodological characteristics, and applicable
+licensing and confidentiality requirements.
+
+
+### 3.1 Linked Indicators
+
+Indicators already maintained, quality-assured, and regularly
+updated within the World Bank Gender Data Portal or Data360
+are linked through embedded references or API-based connections,
+where feasible, rather than replicated within the Hub.
+
+This approach provides access to current official estimates
+while preserving transparency regarding data ownership,
+methodology, and revisions.
+
+
+### 3.2 Public Indicators Processed Internally
+
+This category currently comprises indicators constructed from
+World Bank Enterprise Surveys (WBES) microdata.
+
+The Hub processes cleaned WBES microdata to construct, harmonize,
+and visualize indicators that meet its inclusion criteria,
+supporting integration with other Hub indicators and country-
+and sector-level analysis relevant to IFC operational needs.
+
+
+### 3.3 Internally Processed Proprietary Indicators
+
+Indicators from proprietary sources, including Bloomberg,
+Equileap, Revelio Labs, and Tracxn, are ingested, cleaned,
+standardized, and processed within the Hub.
+
+Processing includes harmonizing sector classifications and
+geographic identifiers to support consistency and
+comparability across sources.
+
+Where conceptually similar indicators are available from
+multiple sources, their definitions, methodologies, and
+coverage are assessed to determine comparability.
+
+Where appropriate, the Hub combines observations into a
+harmonized estimate presented by default, while retaining
+source-specific estimates through a filter option.
+
+Source selection follows established priority rules informed
+by methodological comparability, coverage, and data availability.
+
+Indicators with materially different definitions or analytical
+purposes remain separate, with appropriate documentation.
+
+For further details, see the
+[Harmonization and Aggregation Methodology](harmonization.qmd).
+
+
+### 3.4 Indicators for Country and Sector Pages
+
+Building on this multi-track integration approach, the Hub
+organizes a subset of curated indicators into two dedicated
+analytical pages: the Country Page and the Sector Page.
+
+Each page features approximately 10–20 indicators selected
+for their relevance to gender and economic inclusion in
+the private sector and data availability at appropriate
+levels of disaggregation for meaningful analysis and
+benchmarking.
+
+[PASTE REMAINING COUNTRY AND SECTOR PAGE TEXT]
+
+
+### 3.5 Sector and Firm-Size Classification
+
+The Hub supports sector, firm-size, and sex-based
+disaggregation where available in the underlying data.
+
+Indicators from Bloomberg, Equileap, and Revelio Labs include
+sector classifications based on ISIC sections and firm-size
+categories aligned with those used in ILOSTAT.
+
+World Bank Enterprise Surveys indicators use different
+firm-size thresholds, with sector breakdowns available
+for selected indicators.
+
+Some Hub indicators also allow users to filter estimates
+by female and male categories, depending on the underlying
+source.
+
+Firm-size categories are labeled according to their
+source-specific definitions and measurement approaches
+and should not be interpreted as equivalent across sources.
+
+
+**Table 2. Sector and Firm-Size Classification by Source**
+
+| Source | Sector Classification | Firm-Size Classification |
+|---|---|---|
+| Revelio Labs | ISIC section | Small: 1–4; Medium: 5–49; Large: 50+ |
+| WBES | Available for selected indicators | Small: 5–19; Medium: 20–99; Large: 100+ |
+| Bloomberg | ISIC section | Small: 1–4; Medium: 5–49; Large: 50+ |
+| Equileap | ISIC section | Small: 1–4; Medium: 5–49; Large: 50+ |
+| Tracxn | Not available | Not available |
+
+
+### 3.6 Classification Crosswalks
+
+To support consistent sectoral and occupational reporting
+across sources, the Hub applies classification crosswalks
+where necessary.
+
+For Revelio Labs, industries classified using six-digit
+North American Industry Classification System (NAICS)
+codes are mapped to International Standard Industrial
+Classification (ISIC) sections.
+
+For Bloomberg and Equileap, industries classified using
+NACE sections are similarly mapped to ISIC sections.
+
+For occupational indicators from Revelio Labs,
+approximately 1,007 occupations classified using
+O*NET-SOC codes are mapped to International Standard
+Classification of Occupations (ISCO) major (one-digit)
+and sub-major (two-digit) groups.
+
+Tracxn indicators do not require classification
+crosswalks because sector, firm-size, and occupation
+information is unavailable.
+
+
+### 3.7 Internal- and External-Facing Components
+
+[PASTE FINAL INTERNAL-FACING HUB DESCRIPTION]
+
+[PASTE FINAL EXTERNAL-FACING HUB DESCRIPTION]
+
+
+### 3.8 Governance, Quality Assurance, and Transparency
+
+Indicators linked to the World Bank Gender Data Portal
+or Data360 remain subject to the governance, revision
+schedules, and metadata standards of their respective
+source systems.
+
+Indicators processed within the Hub, including those
+from public, proprietary, and IFC internal sources,
+follow the Hub's quality assurance procedures.
+
+These procedures cover version control, documentation
+of data transformations, methodological validation,
+and periodic technical review.
+
+To support transparency and informed use, the Hub
+provides clear source attribution, indicator definitions,
+methodological documentation, and relevant limitations.
+
+Access controls distinguish the internal- and
+external-facing components.
+
+
+![Figure 2. Data Integration Decision-Making Process](images/figure2-data-integration.png){#fig-data-integration fig-align="center" width="95%"}
+
+
+## IV. Applications of the Indicator Selection Criteria
+
+Table 3 illustrates how the indicator selection criteria
+are applied across data sources within the World Bank
+Group's Private Sector Gender & Inclusion Data Hub.
+
+The examples demonstrate how relevance, coverage,
+methodological quality, update continuity, and data
+accessibility inform indicator inclusion and treatment
+across the Hub's internal- and external-facing components.
+
+The indicator *The law prohibits discrimination in access
+to credit based on gender*, sourced from Women, Business
+and the Law (WBL), illustrates the treatment of established
+World Bank indicators linked through the Gender Data
+Portal or Data360.
+
+In contrast, the percentage of female-owned firms with
+a checking or savings account, constructed from World
+Bank Enterprise Surveys microdata, demonstrates the
+internal processing of public survey data to support
+country- and sector-level analysis.
+
+[PASTE SECOND PARAGRAPH FROM FINAL SECTION IV]
+
+
+**Table 3. Indicator Assessment Outcomes Across Data Sources**
+
+[PASTE FINAL TABLE 3]
+
+
+## V. Conclusion
+
+The World Bank Group's Private Sector Gender & Inclusion
+Data Hub is designed to bring together public, proprietary,
+and IFC internal data to support analysis of gender and
+economic inclusion in the private sector.
+
+The Hub applies a structured indicator selection framework
+grounded in internationally recognized data quality
+principles, considering relevance, coverage, methodological
+quality, update continuity, and usability.
+
+Indicators are linked, processed, or harmonized as
+appropriate, with source-specific estimates and relevant
+disaggregations available where supported by the data.
+
+This note outlines the selection criteria, assessment
+process, data integration approaches, and illustrative
+applications across the Hub's internal- and
+external-facing components.
+
+Through consistent assessment, consultation, and quality
+assurance, the framework supports transparent and reliable
+indicator selection, enabling the Hub to inform IFC
+operations, benchmarking, policy engagement, and
+broader private-sector gender analysis.
+
+
+## References {.unnumbered}
+
+[PASTE FINAL REFERENCES]
+
+
+<div class="note-footer">
+
+Gender Department, World Bank Group
+
+</div>
