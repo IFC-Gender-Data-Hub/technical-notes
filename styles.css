@@ -1,8 +1,160 @@
-/* Light touch to echo a World Bank look. Edit freely. */
-h1, h2, h3, h4 {
-  color: #002244; /* navy */
+/* =========================================================
+   GENDER DATA HUB TECHNICAL NOTES
+   Gender Department, World Bank Group
+   ========================================================= */
+
+
+/* ---------------------------------------------------------
+   1. COLOR PALETTE
+   --------------------------------------------------------- */
+
+:root {
+  --hub-navy: #183B68;
+  --hub-blue: #007DBA;
+  --hub-blue-dark: #005F91;
+  --hub-text: #374151;
+  --hub-muted: #64748b;
+  --hub-border: #e2e8f0;
+  --hub-light: #f8fafc;
+  --hub-table-header: #edf5fa;
 }
 
-a {
-  color: #0d6efd;
+
+/* ---------------------------------------------------------
+   2. GENERAL PAGE STYLING
+   --------------------------------------------------------- */
+
+body {
+  color: var(--hub-text);
+  font-size: 1rem;
+  line-height: 1.75;
+  background-color: #ffffff;
 }
+
+main.content {
+  line-height: 1.75;
+}
+
+/* Headings */
+
+h1, h2, h3, h4 {
+  color: var(--hub-navy);
+  font-weight: 650;
+}
+
+h1 {
+  line-height: 1.25;
+}
+
+h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  margin-top: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+/* Paragraphs */
+
+p {
+  margin-bottom: 1.1rem;
+}
+
+/* Links */
+
+a {
+  color: var(--hub-blue);
+}
+
+a:hover {
+  color: var(--hub-blue-dark);
+}
+
+
+/* ---------------------------------------------------------
+   3. TECHNICAL NOTE TITLE
+   --------------------------------------------------------- */
+
+.quarto-title h1.title {
+  color: var(--hub-navy);
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+.quarto-title .subtitle {
+  color: #526477;
+  font-size: 1.3rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+/* Author and date information */
+
+.quarto-title-meta {
+  color: var(--hub-muted);
+  font-size: 0.9rem;
+}
+
+.quarto-title-meta-heading {
+  color: var(--hub-navy);
+  font-weight: 650;
+}
+
+
+/* ---------------------------------------------------------
+   4. LAST UPDATED INFORMATION
+   --------------------------------------------------------- */
+
+.note-header {
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.note-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1.5rem;
+  color: var(--hub-muted);
+  font-size: 0.9rem;
+}
+
+.meta-label {
+  color: var(--hub-navy);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.meta-date {
+  color: #526477;
+}
+
+
+/* ---------------------------------------------------------
+   5. ABSTRACT
+   --------------------------------------------------------- */
+
+#abstract {
+  color: var(--hub-navy);
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--hub-border);
+}
+
+#abstract + p {
+  color: var(--hub-text);
+  font-size: 1.04rem;
+  line-height: 1.8;
+}
+
+
+/* ---------------------------------------------------------
+   6. SECTION HEADINGS
+   -----------------------------------------------
