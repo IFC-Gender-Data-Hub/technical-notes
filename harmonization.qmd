@@ -98,6 +98,8 @@ The harmonization exercise covers 11 overlapping gender indicators available in 
 | Proportion of companies with a woman CFO or equivalent | Companies whose chief financial officer is a woman | Bloomberg; Equileap |
 | Proportion of companies with a woman board chair or equivalent | Companies whose board chair is a woman | Bloomberg; Equileap |
 
+:::
+
 ### 2.3 Company Matching and Source Selection
 The harmonization process begins by identifying companies represented in multiple datasets through company-name matching. The analysis covers 2019–2025, the common period for which data are available from all three sources. Company names are compared across Revelio Labs, Bloomberg, and Equileap, and companies identified as referring to the same entity are classified as overlapping. This procedure is intended to prevent duplicate company observations in the harmonized dataset while retaining companies represented in only one source. Matching is based on company names and may be affected by differences in naming conventions, subsidiaries, and reporting entities. Following matching, a predefined source-priority hierarchy determines which observation is retained for each overlapping company, indicator, and year.
 
