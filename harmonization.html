@@ -182,6 +182,23 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#data-sources" id="toc-data-sources" class="nav-link" data-scroll-target="#data-sources">2.1 Data Sources</a></li>
   <li><a href="#overlapping-indicators" id="toc-overlapping-indicators" class="nav-link" data-scroll-target="#overlapping-indicators">2.2 Overlapping Indicators</a></li>
+  <li><a href="#company-matching-and-source-selection" id="toc-company-matching-and-source-selection" class="nav-link" data-scroll-target="#company-matching-and-source-selection">2.3 Company Matching and Source Selection</a></li>
+  <li><a href="#aggregation-of-overlapping-indicators" id="toc-aggregation-of-overlapping-indicators" class="nav-link" data-scroll-target="#aggregation-of-overlapping-indicators">2.4 Aggregation of Overlapping Indicators</a></li>
+  <li><a href="#cross-source-comparison-and-robustness-methods" id="toc-cross-source-comparison-and-robustness-methods" class="nav-link" data-scroll-target="#cross-source-comparison-and-robustness-methods">2.5 Cross-Source Comparison and Robustness Methods</a></li>
+  </ul></li>
+  <li><a href="#data-coverage-cross-source-comparability-and-robustness" id="toc-data-coverage-cross-source-comparability-and-robustness" class="nav-link" data-scroll-target="#data-coverage-cross-source-comparability-and-robustness">3. Data Coverage, Cross-Source Comparability, and Robustness</a>
+  <ul class="collapse">
+  <li><a href="#firm-coverage-and-overlap-across-sources" id="toc-firm-coverage-and-overlap-across-sources" class="nav-link" data-scroll-target="#firm-coverage-and-overlap-across-sources">3.1 Firm Coverage and Overlap Across Sources</a></li>
+  <li><a href="#cross-source-comparability" id="toc-cross-source-comparability" class="nav-link" data-scroll-target="#cross-source-comparability">3.2 Cross-Source Comparability</a></li>
+  <li><a href="#robustness-and-sensitivity-analysis" id="toc-robustness-and-sensitivity-analysis" class="nav-link" data-scroll-target="#robustness-and-sensitivity-analysis">3.3 Robustness and Sensitivity Analysis</a></li>
+  <li><a href="#limitations-and-interpretation" id="toc-limitations-and-interpretation" class="nav-link" data-scroll-target="#limitations-and-interpretation">3.4 Limitations and Interpretation</a></li>
+  </ul></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">4. Conclusion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  <li><a href="#references-1" id="toc-references-1" class="nav-link" data-scroll-target="#references-1">References</a></li>
+  <li><a href="#appendix" id="toc-appendix" class="nav-link" data-scroll-target="#appendix">Appendix</a>
+  <ul class="collapse">
+  <li><a href="#appendix-a.-source-specific-definitions-of-overlapping-gender-indicators" id="toc-appendix-a.-source-specific-definitions-of-overlapping-gender-indicators" class="nav-link" data-scroll-target="#appendix-a.-source-specific-definitions-of-overlapping-gender-indicators">Appendix A. Source-Specific Definitions of Overlapping Gender Indicators</a></li>
   <li><a href="#appendix-b.-supplementary-methodological-results" id="toc-appendix-b.-supplementary-methodological-results" class="nav-link" data-scroll-target="#appendix-b.-supplementary-methodological-results">Appendix B. Supplementary Methodological Results</a></li>
   <li><a href="#appendix-c.-additional-robustness-results" id="toc-appendix-c.-additional-robustness-results" class="nav-link" data-scroll-target="#appendix-c.-additional-robustness-results">Appendix C. Additional Robustness Results</a></li>
   </ul></li>
@@ -241,7 +258,7 @@ window.Quarto = {
 <p>Similarly, Equileap compiles company-level gender equality indicators from publicly available corporate disclosures, supplemented by direct company engagement. The dataset primarily covers mid- and large-cap publicly listed companies and measures women’s representation in employment and leadership, equal compensation, workplace policies, and corporate commitments to gender equality. Data are collected manually and undergo a three-stage quality assurance process. Coverage expanded from developed markets to include emerging markets in 2023, and annual datasets are maintained as point-in-time observations. Consequently, changes over time may partly reflect changes in the companies covered .</p>
 </section>
 <section id="overlapping-indicators" class="level3">
-<h3 class="anchored">2.2 Overlapping Indicators</h3>
+<h3 class="anchored" data-anchor-id="overlapping-indicators">2.2 Overlapping Indicators</h3>
 <p>The harmonization exercise covers 11 overlapping gender indicators available in more than one data source during 2019–2025. These indicators measure women’s representation in employment and leadership, as well as the prevalence of selected corporate policies and disclosures related to gender equality. Table 1 presents the overlapping indicators, their working definitions, and the contributing data sources. The original source-specific definitions and methodological descriptions are provided in Appendix A (Tables A.1–A.6). Across the Data Hub, estimates are presented for reporting groups with at least five companies, with the number of contributing companies provided alongside each estimate.</p>
 <p><strong>Table 1. Overlapping gender indicators across data sources </strong></p>
 <div class="table-responsive">
@@ -316,6 +333,8 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
+</div>
+</section>
 <section id="company-matching-and-source-selection" class="level3">
 <h3 class="anchored" data-anchor-id="company-matching-and-source-selection">2.3 Company Matching and Source Selection</h3>
 <p>The harmonization process begins by identifying companies represented in multiple datasets through company-name matching. The analysis covers 2019–2025, the common period for which data are available from all three sources. Company names are compared across Revelio Labs, Bloomberg, and Equileap, and companies identified as referring to the same entity are classified as overlapping. This procedure is intended to prevent duplicate company observations in the harmonized dataset while retaining companies represented in only one source. Matching is based on company names and may be affected by differences in naming conventions, subsidiaries, and reporting entities. Following matching, a predefined source-priority hierarchy determines which observation is retained for each overlapping company, indicator, and year.</p>
@@ -340,6 +359,7 @@ P = \frac{\sum_{i=1}^{N} I_i}{N} \times 100
 <p>To assess the comparability of overlapping indicators and the sensitivity of harmonized estimates to source selection, the analysis examines firm-level observations reported by multiple sources. The comparisons focus on large firms with 50 or more employees in 2025, including selected indicators in China, India, and Brazil, where substantial cross-source overlap is observed. The analysis also extends to the broader 2025 large-firm dataset for women’s share of employment.</p>
 <p>For continuous indicators, paired comparisons examine differences in values reported for the same companies across sources. Mean and median paired differences are calculated to assess the magnitude and direction of cross-source discrepancies, while the Wilcoxon signed-rank test, a nonparametric test of paired differences (Wilcoxon 1945), evaluates systematic differences between paired observations. Agreement is assessed using intraclass correlation coefficients (ICC), which measure the reliability or agreement of measurements across observers or sources (Shrout and Fleiss 1979). For binary indicators, comparisons examine whether sources consistently report the presence or absence of a particular company characteristic. Percentage agreement and Cohen’s kappa, a measure of categorical agreement that accounts for agreement expected by chance (Cohen 1960), assess consistency between sources. These analyses assess both the consistency of firm-level classifications and systematic differences in reporting between sources.</p>
 <p>Sensitivity analysis evaluates alternative source-priority hierarchies while holding company matching constant. For indicators shared by Bloomberg and Equileap, the analysis compares harmonized estimates under alternative specifications that reverse the source-priority order. Changes in aggregate means, medians, and reporting distributions are examined to assess the influence of source selection. Additional distributional analysis compares cumulative distribution functions and assesses first-order stochastic dominance across alternative specifications . These analyses distinguish between the stability of aggregate estimates and agreement in firm-level observations, recognizing that small differences between aggregates may overlook substantial company-level discrepancies and that statistical agreement does not necessarily establish the accuracy of either source.</p>
+</section>
 </section>
 <section id="data-coverage-cross-source-comparability-and-robustness" class="level2">
 <h2 class="anchored" data-anchor-id="data-coverage-cross-source-comparability-and-robustness">3. Data Coverage, Cross-Source Comparability, and Robustness</h2>
@@ -1683,9 +1703,7 @@ Brazil
 </tr>
 </tbody>
 </table>
-</section>
-</section>
-</div>
+<p>:::</p>
 <p><strong>Table A.2. Women’s Leadership Representation</strong></p>
 <div class="table-responsive">
 <table class="caption-top table">
