@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -191,9 +220,11 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <hr>
 <p><strong>Suggested citation:</strong></p>
-<p>[INSERT FINAL CHICAGO-STYLE CITATION FOR THE HARMONIZATION NOTE]</p>
+<p>Gbadegesin, Tosin Kolajo. 2026. <em>Harmonizing Gender Indicators: A Methodological Guide</em>. Technical Note. Gender Department, World Bank Group.</p>
 <p><strong>Prepared by:</strong></p>
-<p>[INSERT FINAL AUTHOR NAMES]</p>
+<p>Tosin Kolajo Gbadegesin</p>
+<p><strong>Acknowledgments:</strong></p>
+<p>I am grateful to Namita Datta, Manjula Nettikumara, Natnael Nigatu, and Urvashi Chopra for their valuable comments and suggestions.</p>
 <hr>
 </section>
 <section id="introduction" class="level2">
@@ -292,8 +323,16 @@ ul.task-list li input[type="checkbox"] {
 <section id="aggregation-of-overlapping-indicators" class="level3">
 <h3 class="anchored" data-anchor-id="aggregation-of-overlapping-indicators">2.4 Aggregation of Overlapping Indicators</h3>
 <p>Following company matching, harmonized estimates are constructed by selecting one valid observation per company, indicator, and year according to predefined source-priority rules (Figure 1). For women’s share of employment, Revelio Labs is prioritized, followed by Bloomberg and Equileap; for the remaining ten overlapping indicators, Bloomberg takes priority over Equileap. Where the preferred source has no valid observation, the next available source is used, while companies appearing in only one source are retained. The selected observations are then aggregated to produce country-level estimates, using the country of operation reported by Bloomberg and Equileap and the country where individuals are designated as working in Revelio Labs. Percentage indicators are calculated as unweighted arithmetic averages of valid firm-level percentages, while binary indicators are expressed as the percentage of reporting companies meeting the specified criterion.</p>
-<p>‾P=1/N ∑_(i=1)^N▒P_i where P_irepresents the firm-level percentage and Nis the number of reporting companies.</p>
-<p>For binary indicators measuring corporate policies and leadership characteristics, the aggregate is calculated as the percentage of reporting companies for which the relevant characteristic is recorded as present: P=(∑_(i=1)^N▒I_i )/N×100 where I_iequals 1 when the company reports the relevant characteristic and 0 otherwise.</p>
+<p>For continuous percentage indicators, the country-level estimate is calculated as:</p>
+<p><span class="math display">\[
+\bar{P} = \frac{1}{N}\sum_{i=1}^{N} P_i
+\]</span></p>
+<p>where <span class="math inline">\(P_i\)</span> represents the firm-level percentage and <span class="math inline">\(N\)</span> is the number of companies with valid observations for the indicator in the relevant country and year.</p>
+<p>For binary indicators measuring corporate policies and leadership characteristics, the aggregate is calculated as the percentage of reporting companies for which the relevant characteristic is recorded as present:</p>
+<p><span class="math display">\[
+P = \frac{\sum_{i=1}^{N} I_i}{N} \times 100
+\]</span></p>
+<p>where <span class="math inline">\(I_i\)</span> equals 1 when the company reports the relevant characteristic and 0 otherwise, and <span class="math inline">\(N\)</span> is the number of companies with valid observations for the indicator in the relevant country and year.</p>
 <p><strong>Figure 1. Overview of the Firm-Level Data Harmonization Process</strong></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
