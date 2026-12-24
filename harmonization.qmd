@@ -98,12 +98,6 @@ The harmonization exercise covers 11 overlapping gender indicators available in 
 
 The harmonization process begins by identifying companies represented in multiple datasets through company-name matching. The analysis covers 2019–2025, the common period for which data are available from all three sources. Company names are compared across Revelio Labs, Bloomberg, and Equileap, and companies identified as referring to the same entity are classified as overlapping. This procedure is intended to prevent duplicate company observations in the harmonized dataset while retaining companies represented in only one source. Matching is based on company names and may be affected by differences in naming conventions, subsidiaries, and reporting entities. Following matching, a predefined source-priority hierarchy determines which observation is retained for each overlapping company, indicator, and year.
 
-**Figure 2. [Insert Exact Figure 2 Title]**
-
-![Figure 2 placeholder](images/harmonization-figure2.png){#fig-harmonization-2 width="95%" fig-align="center"}
-
-[INSERT FIGURE 2 SOURCE AND NOTES.]
-
 ### 2.4 Aggregation of Overlapping Indicators
 Following company matching, harmonized estimates are constructed by selecting one valid observation per company, indicator, and year according to predefined source-priority rules (Figure 1). For women's share of employment, Revelio Labs is prioritized, followed by Bloomberg and Equileap; for the remaining ten overlapping indicators, Bloomberg takes priority over Equileap. Where the preferred source has no valid observation, the next available source is used, while companies appearing in only one source are retained. The selected observations are then aggregated to produce country-level estimates, using the country of operation reported by Bloomberg and Equileap and the country where individuals are designated as working in Revelio Labs. Percentage indicators are calculated as unweighted arithmetic averages of valid firm-level percentages, while binary indicators are expressed as the percentage of reporting companies meeting the specified criterion.
 
@@ -116,7 +110,7 @@ where I_iequals 1 when the company reports the relevant characteristic and 0 oth
 
 **Figure 1. Overview of the Firm-Level Data Harmonization Process**
 
-![Figure 1 placeholder](images/harmonization-figure1.png){#fig-harmonization-1 width="95%" fig-align="center"}
+![](images/harmonization-figure1.png){width="95%" fig-align="center"}
 
 ### 2.5 Cross-Source Comparison and Robustness Methods
 
@@ -497,13 +491,13 @@ Although the overlapping indicators measure broadly similar aspects of women's r
 
 **Figure 2. Overlapping-Company Distributions and Cross-Source Agreement: China, 2025**
 
-![Figure 2 placeholder](images/harmonization-figure2.png){#fig-harmonization-2 width="95%" fig-align="center"}
+![](images/harmonization-figure2.png){width="95%" fig-align="center"}
 
 The analysis then compares country-level aggregates calculated separately from each source with those obtained after harmonization. Figure 3 presents women's executive representation and equal opportunity policy estimates for China, using all reporting companies, including overlapping and non-overlapping firms. The harmonized dataset retains one observation per company according to the source-priority rules, illustrating how differences in reported values and company coverage are reflected in the resulting estimates. Additional comparisons of company-level distributions and corresponding country-level aggregates for women's executive representation in India and women's employment share in China are presented in Appendix C (Figures C.1 and C.2).
 
 **Figure 3. Source-specific and harmonized country aggregates: China, 2025**
 
-![Figure 3 placeholder](images/harmonization-figure3.png){#fig-harmonization-3 width="95%" fig-align="center"}
+![](images/harmonization-figure3.png){width="95%" fig-align="center"}
 
 Statistical comparisons further assess differences and agreement between Bloomberg and Equileap among overlapping large firms across six selected indicators (Table 5). For continuous indicators, differences are generally small, with relatively high agreement for women's senior management and board representation, particularly in India and Brazil. Binary indicators also show generally high agreement, especially for women holding CFO and chairperson positions, although agreement varies across indicators and countries. Additional comparisons of pooled three-source agreement for women's employment share and distributional differences between Bloomberg and Equileap are presented in Appendix C (Tables C.1 and C.2)
 
@@ -977,13 +971,11 @@ Wilcoxon, Frank. 1945. “Individual Comparisons by Ranking Methods.” *Biometr
 
 **Figure C.1. Distribution and country-level aggregate of the share of women executives: India, 2025**
 
-![Figure 4 placeholder](images/harmonization-figure4.png){#fig-harmonization-4 width="95%" fig-align="center"}
-
+images/harmonization-figure4.png{width="95%" fig-align="center"}
 
 **Figure C.2. Distribution and country-level aggregate of the share of women employees: China, 2025**
 
-![Figure 5 placeholder](images/harmonization-figure5.png){#fig-harmonization-5 width="95%" fig-align="center"}
-
+images/harmonization-figure5.png{width="95%" fig-align="center"}
 
 **Table C.1: Pooled Cross-Source Agreement for Women's Employment Share, 2025**
 
