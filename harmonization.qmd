@@ -854,9 +854,19 @@ This note documents the methodology for harmonizing 11 overlapping gender indica
 
 ## References {.unnumbered}
 
+## References {.unnumbered}
+
 ::: {.references-list}
 
-[PASTE YOUR FINAL REFERENCES HERE, ONE REFERENCE PER PARAGRAPH.]
+Cohen, Jacob. 1960. “A Coefficient of Agreement for Nominal Scales.” *Educational and Psychological Measurement* 20 (1): 37–46. [https://doi.org/10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104).
+
+Davidson, Russell. 2006. “Stochastic Dominance.” Discussion paper prepared for *The New Palgrave Dictionary of Economics*. [https://www.russell-davidson.research.mcgill.ca/articles/stochdomdp.pdf](https://www.russell-davidson.research.mcgill.ca/articles/stochdomdp.pdf).
+
+International Finance Corporation (IFC). 2025. *Closing the Gap: A Data Outlook on Women’s Economic Opportunities*. Washington, DC: International Finance Corporation. [https://www.ifc.org/en/insights-reports/2025/closing-the-gap](https://www.ifc.org/en/insights-reports/2025/closing-the-gap).
+
+Shrout, Patrick E., and Joseph L. Fleiss. 1979. “Intraclass Correlations: Uses in Assessing Rater Reliability.” *Psychological Bulletin* 86 (2): 420–428. [https://doi.org/10.1037/0033-2909.86.2.420](https://doi.org/10.1037/0033-2909.86.2.420).
+
+Wilcoxon, Frank. 1945. “Individual Comparisons by Ranking Methods.” *Biometrics Bulletin* 1 (6): 80–83. [https://doi.org/10.2307/3001968](https://doi.org/10.2307/3001968).
 
 :::
 
