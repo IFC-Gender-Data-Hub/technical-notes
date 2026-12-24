@@ -51,11 +51,15 @@ This note documents the methodology for harmonizing 11 overlapping gender indica
 
 **Suggested citation:**
 
-[INSERT FINAL CHICAGO-STYLE CITATION FOR THE HARMONIZATION NOTE]
+Gbadegesin, Tosin Kolajo. 2026. *Harmonizing Gender Indicators: A Methodological Guide*. Technical Note. Gender Department, World Bank Group.
 
 **Prepared by:**
 
-[INSERT FINAL AUTHOR NAMES]
+Tosin Kolajo Gbadegesin
+
+**Acknowledgments:**
+
+I am grateful to Namita Datta, Manjula Nettikumara, Natnael Nigatu, and Urvashi Chopra for their valuable comments and suggestions.
 
 ---
 
@@ -95,18 +99,27 @@ The harmonization exercise covers 11 overlapping gender indicators available in 
 | Proportion of companies with a woman board chair or equivalent | Companies whose board chair is a woman | Bloomberg; Equileap |
 
 ### 2.3 Company Matching and Source Selection
-
 The harmonization process begins by identifying companies represented in multiple datasets through company-name matching. The analysis covers 2019–2025, the common period for which data are available from all three sources. Company names are compared across Revelio Labs, Bloomberg, and Equileap, and companies identified as referring to the same entity are classified as overlapping. This procedure is intended to prevent duplicate company observations in the harmonized dataset while retaining companies represented in only one source. Matching is based on company names and may be affected by differences in naming conventions, subsidiaries, and reporting entities. Following matching, a predefined source-priority hierarchy determines which observation is retained for each overlapping company, indicator, and year.
 
 ### 2.4 Aggregation of Overlapping Indicators
 Following company matching, harmonized estimates are constructed by selecting one valid observation per company, indicator, and year according to predefined source-priority rules (Figure 1). For women's share of employment, Revelio Labs is prioritized, followed by Bloomberg and Equileap; for the remaining ten overlapping indicators, Bloomberg takes priority over Equileap. Where the preferred source has no valid observation, the next available source is used, while companies appearing in only one source are retained. The selected observations are then aggregated to produce country-level estimates, using the country of operation reported by Bloomberg and Equileap and the country where individuals are designated as working in Revelio Labs. Percentage indicators are calculated as unweighted arithmetic averages of valid firm-level percentages, while binary indicators are expressed as the percentage of reporting companies meeting the specified criterion.
 
-‾P=1/N ∑_(i=1)^N▒P_i 
-where P_irepresents the firm-level percentage and Nis the number of reporting companies. 
+For continuous percentage indicators, the country-level estimate is calculated as:
+
+$$
+\bar{P} = \frac{1}{N}\sum_{i=1}^{N} P_i
+$$
+
+where $P_i$ represents the firm-level percentage and $N$ is the number of companies with valid observations for the indicator in the relevant country and year.
 
 For binary indicators measuring corporate policies and leadership characteristics, the aggregate is calculated as the percentage of reporting companies for which the relevant characteristic is recorded as present:
-P=(∑_(i=1)^N▒I_i )/N×100
-where I_iequals 1 when the company reports the relevant characteristic and 0 otherwise. 
+
+$$
+P = \frac{\sum_{i=1}^{N} I_i}{N} \times 100
+$$
+
+where $I_i$ equals 1 when the company reports the relevant characteristic and 0 otherwise, and $N$ is the number of companies with valid observations for the indicator in the relevant country and year.
+
 
 **Figure 1. Overview of the Firm-Level Data Harmonization Process**
 
