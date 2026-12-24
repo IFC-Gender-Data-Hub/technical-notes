@@ -479,6 +479,18 @@ figcaption {
   white-space: normal;
 }
 
+/* Figure formatting */
+
+.quarto-figure {
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.quarto-figure img {
+  max-width: 100%;
+  height: auto;
+}
+
 .table-note-row strong {
   color: var(--hub-text);
   font-weight: 650;
